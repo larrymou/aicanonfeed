@@ -1,0 +1,40 @@
+{
+  "runId": "run-1795957488334-0qm77g",
+  "urlHash": "8dcc9e9f44f4dd88",
+  "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+  "sourceName": "Hacker News Front Page",
+  "title": "Get a Cable Modem Go to Jail (1999)",
+  "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 52 # Comments: 10",
+  "pubDate": "2026-11-29T08:37:49.000Z",
+  "decidedAt": "2026-11-29T13:04:56.694Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a 1999 article about a cable modem legal case; it is not an AI model release, research result, industry business event, AI policy action, or open-source AI tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 52 # Comments: 10",
+    "summaryChars": 144,
+    "summarySource": "summary",
+    "link": "http://telecom.csail.mit.edu/judy-sammel.html",
+    "linkHost": "telecom.csail.mit.edu",
+    "pubDate": "2026-11-29T08:37:49.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
