@@ -1,0 +1,42 @@
+{
+  "runId": "run-1795991699211-kp9bt1",
+  "urlHash": "8fa5f60640b0a7ac",
+  "url": "https://www.techmeme.com/261129/p12#a261129p12",
+  "sourceName": "Techmeme",
+  "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
+  "summary": "Kashmir Hill / New York Times: Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflame user emotions — Kyle wanted to meet the woman he could spend the rest of his life with. He thought A.I",
+  "pubDate": "2026-11-29T18:50:01.000Z",
+  "decidedAt": "2026-11-29T22:35:07.082Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports an internal OpenAI doc on how users seek life/relationship advice in ChatGPT — commentary on usage behavior, not a model release, research paper, industry business event (financing/M&A/partnership/revenue), policy action, or OSS tool release. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Kashmir Hill / New York Times: Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflame user emotions — Kyle wanted to meet the woman he could spend the rest of his life with. He thought A.I",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261129/p12#a261129p12",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-11-29T18:50:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
