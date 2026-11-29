@@ -1,0 +1,42 @@
+{
+  "runId": "run-1795957488334-0qm77g",
+  "urlHash": "5e3b6c9f20fc1150",
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "sourceName": "Hacker News Front Page",
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 126 # Comments: 39",
+  "pubDate": "2026-11-29T10:46:31.000Z",
+  "decidedAt": "2026-11-29T13:04:56.694Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "GitHub issue reporting a quota/pricing bug in Antigravity CLI. Not a named model release, research artifact, business event, policy action, or new OSS tool/framework announcement; no rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 126 # Comments: 39",
+    "summaryChars": 165,
+    "summarySource": "summary",
+    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "linkHost": "github.com",
+    "pubDate": "2026-11-29T10:46:31.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
