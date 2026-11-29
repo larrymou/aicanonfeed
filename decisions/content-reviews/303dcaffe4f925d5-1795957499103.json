@@ -1,0 +1,41 @@
+{
+  "runId": "run-1795957488334-0qm77g",
+  "urlHash": "303dcaffe4f925d5",
+  "url": "https://www.techmeme.com/261129/p8#a261129p8",
+  "sourceName": "Techmeme",
+  "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
+  "summary": "Stephanie Findlay / Financial Times: The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs — Artificial intelligence is helping to drill wells faster and replacing workers in s",
+  "pubDate": "2026-11-29T12:01:38.000Z",
+  "decidedAt": "2026-11-29T13:04:56.694Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Feature on oil and gas AI adoption and workforce automation; no named model release, research artifact, business event (financing/M&A/partnership/market data/product launch), policy action, or open-source tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Stephanie Findlay / Financial Times: The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs — Artificial intelligence is helping to drill wells faster and replacing workers in s",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261129/p8#a261129p8",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-11-29T12:01:38.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
