@@ -1,0 +1,41 @@
+{
+  "runId": "run-1795914310279-iuulpq",
+  "urlHash": "2b64f422fe087af0",
+  "url": "https://github.com/Zabaca/peat",
+  "sourceName": "Hacker News Front Page",
+  "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+  "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 22 # Comments: 5",
+  "pubDate": "2026-11-28T22:39:20.000Z",
+  "decidedAt": "2026-11-29T01:05:19.026Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a Show HN for Peat, a fork of Neon's serverless Postgres, i.e. a database project. No AI model, research artifact, industry business event, policy action, or AI-focused open-source tool/framework is identified in the Content.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 22 # Comments: 5",
+    "summaryChars": 128,
+    "summarySource": "summary",
+    "link": "https://github.com/Zabaca/peat",
+    "linkHost": "github.com",
+    "pubDate": "2026-11-28T22:39:20.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
