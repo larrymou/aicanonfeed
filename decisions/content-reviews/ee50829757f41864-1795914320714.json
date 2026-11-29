@@ -1,0 +1,41 @@
+{
+  "runId": "run-1795914310279-iuulpq",
+  "urlHash": "ee50829757f41864",
+  "url": "https://remy.wang/blog/lua-ql.html",
+  "sourceName": "Hacker News Front Page",
+  "title": "Lua as a Query Language",
+  "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 6 # Comments: 2",
+  "pubDate": "2026-11-29T00:09:06.000Z",
+  "decidedAt": "2026-11-29T01:05:19.026Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Blog post titled 'Lua as a Query Language' with no evidence of an AI model release, research paper, industry business event, policy action, or open-source AI tool/repository announcement. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 6 # Comments: 2",
+    "summaryChars": 131,
+    "summarySource": "summary",
+    "link": "https://remy.wang/blog/lua-ql.html",
+    "linkHost": "remy.wang",
+    "pubDate": "2026-11-29T00:09:06.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
