@@ -1,0 +1,42 @@
+{
+  "runId": "run-1795991699211-kp9bt1",
+  "urlHash": "9c6bda49bb78ce9d",
+  "url": "https://economy.fogpier.com/",
+  "sourceName": "Hacker News Front Page",
+  "title": "How the US Economy Works – an interactive map",
+  "summary": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 80 # Comments: 26",
+  "pubDate": "2026-11-29T20:16:21.000Z",
+  "decidedAt": "2026-11-29T22:35:07.082Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is an interactive map of the US economy from Hacker News; it contains no AI model release, research artifact, AI business event, policy action, or open-source AI tool, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 80 # Comments: 26",
+    "summaryChars": 127,
+    "summarySource": "summary",
+    "link": "https://economy.fogpier.com/",
+    "linkHost": "economy.fogpier.com",
+    "pubDate": "2026-11-29T20:16:21.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
