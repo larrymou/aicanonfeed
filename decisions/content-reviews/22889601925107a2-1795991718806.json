@@ -1,0 +1,42 @@
+{
+  "runId": "run-1795991699211-kp9bt1",
+  "urlHash": "22889601925107a2",
+  "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+  "sourceName": "Hacker News Front Page",
+  "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+  "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 74 # Comments: 18",
+  "pubDate": "2026-11-29T21:46:02.000Z",
+  "decidedAt": "2026-11-29T22:35:07.082Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "HN item about a workshop panel discussing Anthropic results; the link is a GitHub commit, not a model release, paper/benchmark, business event, policy action, or OSS tool release. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 74 # Comments: 18",
+    "summaryChars": 193,
+    "summarySource": "summary",
+    "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+    "linkHost": "github.com",
+    "pubDate": "2026-11-29T21:46:02.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
