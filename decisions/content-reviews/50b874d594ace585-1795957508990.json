@@ -1,0 +1,42 @@
+{
+  "runId": "run-1795957488334-0qm77g",
+  "urlHash": "50b874d594ace585",
+  "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+  "sourceName": "Hacker News Front Page",
+  "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+  "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 205 # Comments: 113",
+  "pubDate": "2026-11-29T08:41:43.000Z",
+  "decidedAt": "2026-11-29T13:04:56.694Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Non-AI news item: a scientist's immigration arrest reported by Science. Not a model release, AI research artifact, AI business event, AI policy action, or open-source AI tool, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 205 # Comments: 113",
+    "summaryChars": 211,
+    "summarySource": "summary",
+    "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+    "linkHost": "www.science.org",
+    "pubDate": "2026-11-29T08:41:43.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
