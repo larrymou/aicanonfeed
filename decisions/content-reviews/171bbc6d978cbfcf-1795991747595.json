@@ -1,0 +1,44 @@
+{
+  "runId": "run-1795991699211-kp9bt1",
+  "urlHash": "171bbc6d978cbfcf",
+  "url": "https://www.techmeme.com/261129/p11#a261129p11",
+  "sourceName": "Techmeme",
+  "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
+  "summary": "The Information: Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late — Good morning! Phoebe and Qianer here. As Nvidia CEO, Jensen Huang has always kept a close eye on how",
+  "pubDate": "2026-11-29T18:10:00.000Z",
+  "decidedAt": "2026-11-29T22:35:07.082Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Reported AI industry business/market news: Nvidia's chip allocation practices with neocloud customers, sourced to The Information via Techmeme (reputable media report). No model release, research artifact, policy action, or OSS tooling involved.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The Information: Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late — Good morning! Phoebe and Qianer here. As Nvidia CEO, Jensen Huang has always kept a close eye on how",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261129/p11#a261129p11",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-11-29T18:10:00.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
