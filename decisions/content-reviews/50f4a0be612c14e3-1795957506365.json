@@ -1,0 +1,42 @@
+{
+  "runId": "run-1795957488334-0qm77g",
+  "urlHash": "50f4a0be612c14e3",
+  "url": "https://www.shelterpub.com/domes",
+  "sourceName": "Hacker News Front Page",
+  "title": "Domes",
+  "summary": "Article URL: https://www.shelterpub.com/domes Comments URL: https://news.ycombinator.com/item?id=50686603 Points: 10 # Comments: 1",
+  "pubDate": "2026-11-29T10:27:46.000Z",
+  "decidedAt": "2026-11-29T13:04:56.694Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is 'Domes' linking to shelterpub.com book page; no AI model release, research artifact, industry business event, policy action, or open-source tool. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.shelterpub.com/domes Comments URL: https://news.ycombinator.com/item?id=50686603 Points: 10 # Comments: 1",
+    "summaryChars": 130,
+    "summarySource": "summary",
+    "link": "https://www.shelterpub.com/domes",
+    "linkHost": "www.shelterpub.com",
+    "pubDate": "2026-11-29T10:27:46.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
