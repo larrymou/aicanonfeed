@@ -1,0 +1,42 @@
+{
+  "runId": "run-1795914310279-iuulpq",
+  "urlHash": "76cb8a6d545b0cd1",
+  "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+  "sourceName": "Hacker News Front Page",
+  "title": "PocketBase has moved off GitHub",
+  "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 130 # Comments: 53",
+  "pubDate": "2026-11-28T22:12:15.000Z",
+  "decidedAt": "2026-11-29T01:05:19.026Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports PocketBase leaving GitHub. It is not an AI model release, research result, industry business event, policy action, or new open-source AI tool/framework, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 130 # Comments: 53",
+    "summaryChars": 152,
+    "summarySource": "summary",
+    "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "linkHost": "github.com",
+    "pubDate": "2026-11-28T22:12:15.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
