@@ -1,0 +1,40 @@
+{
+  "runId": "run-1795914310279-iuulpq",
+  "urlHash": "70e5df92cf685643",
+  "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+  "sourceName": "Hacker News Front Page",
+  "title": "Leaked Rosstat data reveals 500k Russian war dead",
+  "summary": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 93 # Comments: 57",
+  "pubDate": "2026-11-28T22:36:06.000Z",
+  "decidedAt": "2026-11-29T01:05:19.026Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a news report about leaked Russian casualty statistics; it involves no AI model release, research, industry business event, policy action, or open-source tool, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 93 # Comments: 57",
+    "summaryChars": 154,
+    "summarySource": "summary",
+    "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+    "linkHost": "en.zona.media",
+    "pubDate": "2026-11-28T22:36:06.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
