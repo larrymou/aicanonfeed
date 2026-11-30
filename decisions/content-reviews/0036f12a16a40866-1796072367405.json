@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796072324731-j6yle7",
+  "urlHash": "0036f12a16a40866",
+  "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+  "sourceName": "TechCrunch AI",
+  "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+  "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+  "pubDate": "2026-11-30T20:09:28.000Z",
+  "decidedAt": "2026-11-30T20:58:53.687Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "No named model is given (only 'latest model'), and the TechCrunch link has no observed named author, so rule 1-1 is unmet. It is commentary on a model use, not a research artifact, business event, policy action, or OSS release.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "linked_page_author"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+    "summaryChars": 92,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-11-30T20:09:28.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
