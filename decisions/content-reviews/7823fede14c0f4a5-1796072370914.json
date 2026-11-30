@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796072324731-j6yle7",
+  "urlHash": "7823fede14c0f4a5",
+  "url": "https://www.crowdgpt.net/",
+  "sourceName": "Hacker News Front Page",
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 21 # Comments: 4",
+  "pubDate": "2026-11-30T19:48:01.000Z",
+  "decidedAt": "2026-11-30T20:58:53.687Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "HN submission titled 'CrowdGPT – A Collaboratively Trained AI' linking to crowdgpt.net. No named lab model release with official owner announcement, no paper/preprint/benchmark artifact, no business/policy event, and no evidence of an open-source repo or framework release.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 21 # Comments: 4",
+    "summaryChars": 123,
+    "summarySource": "summary",
+    "link": "https://www.crowdgpt.net/",
+    "linkHost": "www.crowdgpt.net",
+    "pubDate": "2026-11-30T19:48:01.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
