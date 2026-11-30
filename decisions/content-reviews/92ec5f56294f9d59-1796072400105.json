@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796072324731-j6yle7",
+  "urlHash": "92ec5f56294f9d59",
+  "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+  "sourceName": "Wired AI",
+  "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+  "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+  "pubDate": "2026-11-30T18:02:03.000Z",
+  "decidedAt": "2026-11-30T20:58:53.687Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Wired commentary on rumors about forthcoming Anthropic cryptography research; no named model release, no link to an original paper or official source, and no business/policy action, so no rule's conditions are met.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+    "summaryChars": 175,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-11-30T18:02:03.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
