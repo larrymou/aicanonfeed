@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796022830435-3ldbzh",
+  "urlHash": "736bcfb92a8cdfb0",
+  "url": "https://arxiv.org/abs/2611.33896",
+  "sourceName": "Hacker News Front Page",
+  "title": "Looped Models are Fast Multi-Token Predictors",
+  "summary": "Article URL: https://arxiv.org/abs/2611.33896 Comments URL: https://news.ycombinator.com/item?id=50694426 Points: 88 # Comments: 14",
+  "pubDate": "2026-11-30T01:08:47.000Z",
+  "decidedAt": "2026-11-30T07:13:58.301Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R2)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://arxiv.org/abs/2611.33896 Comments URL: https://news.ycombinator.com/item?id=50694426 Points: 88 # Comments: 14",
+    "summaryChars": 131,
+    "summarySource": "summary",
+    "link": "https://arxiv.org/abs/2611.33896",
+    "linkHost": "arxiv.org",
+    "pubDate": "2026-11-30T01:08:47.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
