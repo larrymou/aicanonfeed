@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796072324731-j6yle7",
+  "urlHash": "a5b261eb143af56b",
+  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "sourceName": "Google AI Blog",
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+  "pubDate": "2026-11-30T15:00:00.000Z",
+  "decidedAt": "2026-11-30T20:58:53.687Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item describes a user data/privacy setting for opting out of AI training—a generic product feature, not a named model release, research artifact, business event, government policy action, or open-source tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "summaryChars": 148,
+    "summarySource": "summary",
+    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "linkHost": "blog.google",
+    "pubDate": "2026-11-30T15:00:00.000Z",
+    "sourceName": "Google AI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
