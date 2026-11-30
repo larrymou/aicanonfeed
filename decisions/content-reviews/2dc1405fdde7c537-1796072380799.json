@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796072324731-j6yle7",
+  "urlHash": "2dc1405fdde7c537",
+  "url": "https://devicedaw.github.io/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+  "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 15 # Comments: 3",
+  "pubDate": "2026-11-30T19:18:14.000Z",
+  "decidedAt": "2026-11-30T20:58:53.687Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Show HN item is a free open-source DAW (music production software) with no stated AI capability or AI research artifact. No rule covers non-AI open-source software, so it is rejected.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 15 # Comments: 3",
+    "summaryChars": 126,
+    "summarySource": "summary",
+    "link": "https://devicedaw.github.io/",
+    "linkHost": "devicedaw.github.io",
+    "pubDate": "2026-11-30T19:18:14.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
