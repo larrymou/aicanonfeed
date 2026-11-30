@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796022830435-3ldbzh",
+  "urlHash": "efec9a5ccc1e4243",
+  "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+  "sourceName": "Hacker News Front Page",
+  "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+  "summary": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech Comments URL: https://news.ycombinator.com/item?id=50694650 Points: 57 # Comments: 10",
+  "pubDate": "2026-11-30T01:40:11.000Z",
+  "decidedAt": "2026-11-30T07:13:58.301Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a blog post about Charlie Munger's Harvard commencement speech; it reports no AI model release, research artifact, industry business event, policy action, or open-source AI tool, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech Comments URL: https://news.ycombinator.com/item?id=50694650 Points: 57 # Comments: 10",
+    "summaryChars": 152,
+    "summarySource": "summary",
+    "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+    "linkHost": "www.umr.io",
+    "pubDate": "2026-11-30T01:40:11.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
