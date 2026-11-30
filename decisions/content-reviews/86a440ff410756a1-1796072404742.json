@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796072324731-j6yle7",
+  "urlHash": "86a440ff410756a1",
+  "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+  "sourceName": "Ars Technica AI",
+  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+  "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+  "pubDate": "2026-11-30T17:22:08.000Z",
+  "decidedAt": "2026-11-30T20:58:53.687Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports Anthropic delaying model training over safety concerns — not a model release (no named model availability/version/capability launch), not research, not financing/M&A/partnership/market data/product launch, not policy/government action, and not OSS tooling. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+    "summaryChars": 92,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-11-30T17:22:08.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
