@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796072324731-j6yle7",
+  "urlHash": "03f5a2031dd52d2c",
+  "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+  "sourceName": "TechCrunch AI",
+  "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+  "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+  "pubDate": "2026-11-30T15:59:45.000Z",
+  "decidedAt": "2026-11-30T20:58:53.687Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "No specific model name or release action (a delay, not availability), no official owner link, so R1-1 fails; a delay plus lobbying/draft-bill commentary is neither a listed business event (R3-1) nor an official policy action (R4-1).",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+    "summaryChars": 144,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-11-30T15:59:45.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
