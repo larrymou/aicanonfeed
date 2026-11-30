@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796072324731-j6yle7",
+  "urlHash": "e60770b54d0a163e",
+  "url": "https://scottaaronson.blog/?p=10405",
+  "sourceName": "Hacker News Front Page",
+  "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+  "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 31 # Comments: 8",
+  "pubDate": "2026-11-30T19:38:04.000Z",
+  "decidedAt": "2026-11-30T20:58:53.687Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Blog post on quantum quasi-polynomial algorithms for lattice problems; not an AI model release, AI research paper/preprint/benchmark, industry business event, policy action, or open-source AI tool. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 31 # Comments: 8",
+    "summaryChars": 133,
+    "summarySource": "summary",
+    "link": "https://scottaaronson.blog/?p=10405",
+    "linkHost": "scottaaronson.blog",
+    "pubDate": "2026-11-30T19:38:04.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
