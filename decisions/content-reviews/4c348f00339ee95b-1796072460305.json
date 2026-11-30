@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796072324731-j6yle7",
+  "urlHash": "4c348f00339ee95b",
+  "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+  "sourceName": "Ars Technica AI",
+  "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+  "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+  "pubDate": "2026-11-30T14:40:03.000Z",
+  "decidedAt": "2026-11-30T20:58:53.687Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a legal/business dispute between OpenAI and Apple over hardware competition. It reports no named model release, research artifact, financing/M&A/partnership/market-data or non-model product launch, policy action, or open-source tooling, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+    "summaryChars": 86,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-11-30T14:40:03.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
