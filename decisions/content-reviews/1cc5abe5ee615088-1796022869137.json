@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796022830435-3ldbzh",
+  "urlHash": "1cc5abe5ee615088",
+  "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Sudoku's Hidden Rule",
+  "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/ Comments URL: https://news.ycombinator.com/item?id=50695539 Points: 121 # Comments: 53",
+  "pubDate": "2026-11-30T03:49:48.000Z",
+  "decidedAt": "2026-11-30T07:13:58.301Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a Sudoku puzzle-solving article; it reports no AI model release, research result, industry business event, policy action, or open-source AI tooling. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/ Comments URL: https://news.ycombinator.com/item?id=50695539 Points: 121 # Comments: 53",
+    "summaryChars": 153,
+    "summarySource": "summary",
+    "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+    "linkHost": "cyrusjavan.com",
+    "pubDate": "2026-11-30T03:49:48.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
