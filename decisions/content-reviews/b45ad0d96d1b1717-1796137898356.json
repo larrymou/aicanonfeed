@@ -1,0 +1,44 @@
+{
+  "runId": "run-1796137800409-41bpua",
+  "urlHash": "b45ad0d96d1b1717",
+  "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+  "sourceName": "Ars Technica AI",
+  "title": "China’s new export rules may block US access to robotics hardware",
+  "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+  "pubDate": "2026-11-30T22:07:30.000Z",
+  "decidedAt": "2026-12-01T15:10:12.829Z",
+  "include": true,
+  "categoryId": "policy",
+  "matchedRuleId": "4-1",
+  "reason": "Item reports a new Chinese government export-control action affecting robotics hardware access, a regulatory/government policy action, covered by reputable outlet Ars Technica with a dated article link.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+    "summaryChars": 78,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-11-30T22:07:30.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
