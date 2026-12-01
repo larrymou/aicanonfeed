@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796137800409-41bpua",
+  "urlHash": "6855631a00d3def1",
+  "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+  "sourceName": "TechCrunch AI",
+  "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+  "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+  "pubDate": "2026-11-30T13:47:50.000Z",
+  "decidedAt": "2026-12-01T15:10:12.829Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+    "summaryChars": 94,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-11-30T13:47:50.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
