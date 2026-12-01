@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796137800409-41bpua",
+  "urlHash": "b0631404b1ba2908",
+  "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+  "sourceName": "Wired AI",
+  "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+  "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+  "pubDate": "2026-12-01T11:00:00.000Z",
+  "decidedAt": "2026-12-01T15:10:12.829Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Wired behind-the-scenes entertainment story about Blade Runner 2099's visual style; no model release, research artifact, industry business event, policy action, or open-source tool. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+    "summaryChars": 182,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-01T11:00:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
