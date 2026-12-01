@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796137800409-41bpua",
+  "urlHash": "551c14c19c8e27ad",
+  "url": "https://hugo0.com/micromorts",
+  "sourceName": "Hacker News Front Page",
+  "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+  "summary": "Article URL: https://hugo0.com/micromorts Comments URL: https://news.ycombinator.com/item?id=50715275 Points: 25 # Comments: 11",
+  "pubDate": "2026-12-01T14:13:59.000Z",
+  "decidedAt": "2026-12-01T15:10:12.829Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a general data visualization about micromorts (risk of dying), not AI. It is not a model release, AI research paper, AI industry event, AI policy action, or open-source AI tool, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://hugo0.com/micromorts Comments URL: https://news.ycombinator.com/item?id=50715275 Points: 25 # Comments: 11",
+    "summaryChars": 127,
+    "summarySource": "summary",
+    "link": "https://hugo0.com/micromorts",
+    "linkHost": "hugo0.com",
+    "pubDate": "2026-12-01T14:13:59.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
