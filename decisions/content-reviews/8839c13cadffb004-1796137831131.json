@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796137800409-41bpua",
+  "urlHash": "8839c13cadffb004",
+  "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+  "sourceName": "Wired AI",
+  "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+  "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+  "pubDate": "2026-12-01T14:00:00.000Z",
+  "decidedAt": "2026-12-01T15:10:12.829Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Wired commentary on how YouTube built year-end recaps with AI. No named model or release action (1-1), no research artifact (2-1), no financing/deal/market data or launch announcement (3-1), no policy action (4-1), no OSS tool/repo (5-1). Media link lacks an observed named author.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "linked_page_author"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+    "summaryChars": 178,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-01T14:00:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
