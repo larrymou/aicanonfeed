@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796137800409-41bpua",
+  "urlHash": "d821daf926240172",
+  "url": "https://adventofcode.com/2026",
+  "sourceName": "Hacker News Front Page",
+  "title": "Advent of Code 2026",
+  "summary": "Article URL: https://adventofcode.com/2026 Comments URL: https://news.ycombinator.com/item?id=50714945 Points: 217 # Comments: 95",
+  "pubDate": "2026-12-01T13:47:57.000Z",
+  "decidedAt": "2026-12-01T15:10:12.829Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Advent of Code is a general programming puzzle event; no AI model release, research artifact, industry business event, policy action, or AI OSS tool is reported. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://adventofcode.com/2026 Comments URL: https://news.ycombinator.com/item?id=50714945 Points: 217 # Comments: 95",
+    "summaryChars": 129,
+    "summarySource": "summary",
+    "link": "https://adventofcode.com/2026",
+    "linkHost": "adventofcode.com",
+    "pubDate": "2026-12-01T13:47:57.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
