@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796137800409-41bpua",
+  "urlHash": "785781b940289d4b",
+  "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+  "sourceName": "Hacker News Front Page",
+  "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+  "summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 163 # Comments: 105",
+  "pubDate": "2026-12-01T12:13:00.000Z",
+  "decidedAt": "2026-12-01T15:10:12.829Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "LKML kernel patch for Squashfs mentioning 'AI style issues' is not an AI model release, research paper, industry business event, policy action, or open-source AI tool/framework. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 163 # Comments: 105",
+    "summaryChars": 161,
+    "summarySource": "summary",
+    "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "linkHost": "lkml.iu.edu",
+    "pubDate": "2026-12-01T12:13:00.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
