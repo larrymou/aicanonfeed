@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796137800409-41bpua",
+  "urlHash": "47b335b0ec6b5a99",
+  "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+  "sourceName": "TechCrunch AI",
+  "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+  "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+  "pubDate": "2026-11-30T14:11:43.000Z",
+  "decidedAt": "2026-12-01T15:10:12.829Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Reports an AI-adjacent chip startup financing event: Nuvacore raised a $200M Series A at a $2.2B valuation, covered by TechCrunch, a reputable media outlet. This is an industry business event (financing), not a model release, research paper, policy action, or OSS tool.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "sourceName",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "summaryChars": 73,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-11-30T14:11:43.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
