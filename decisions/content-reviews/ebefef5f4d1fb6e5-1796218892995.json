@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "ebefef5f4d1fb6e5",
+  "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+  "sourceName": "Hacker News Front Page",
+  "title": "Don't Trust People Who Talk Like This",
+  "summary": "Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this Comments URL: https://news.ycombinator.com/item?id=50728302 Points: 43 # Comments: 6",
+  "pubDate": "2026-12-02T12:37:23.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Opinion/essay piece on a personal Substack-style site; no named model release, research artifact, business event, policy action, or OSS tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this Comments URL: https://news.ycombinator.com/item?id=50728302 Points: 43 # Comments: 6",
+    "summaryChars": 166,
+    "summarySource": "summary",
+    "link": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "linkHost": "www.honest-broker.com",
+    "pubDate": "2026-12-02T12:37:23.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
