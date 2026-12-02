@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "07996c4d4446582d",
+  "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+  "sourceName": "Wired AI",
+  "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+  "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
+  "pubDate": "2026-12-02T11:00:00.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Wired commentary/opinion piece arguing local AI avoids corporate control; no named model release, no research artifact, no business event, no policy action, and no OSS tool launch. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
+    "summaryChars": 150,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-02T11:00:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
