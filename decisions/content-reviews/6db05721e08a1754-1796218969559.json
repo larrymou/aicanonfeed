@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "6db05721e08a1754",
+  "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
+  "sourceName": "vLLM releases",
+  "title": "v0.35.0rc0",
+  "summary": "[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…",
+  "pubDate": "2026-12-01T18:27:20.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": true,
+  "categoryId": "tools-oss",
+  "matchedRuleId": "5-1",
+  "reason": "vLLM release v0.35.0rc0 on its GitHub releases page is an open-source framework release/update with a direct link to the repository release, matching the tools-oss rule.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…",
+    "summaryChars": 70,
+    "summarySource": "summary",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-01T18:27:20.000Z",
+    "sourceName": "vLLM releases",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
