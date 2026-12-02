@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "168bf55a76147ee1",
+  "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+  "sourceName": "The Verge AI",
+  "title": "Google will allow you to opt out of AI training without losing your search history",
+  "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search",
+  "pubDate": "2026-12-01T22:15:33.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Google's opt-out setting for AI training is a privacy/product feature change, not a named model release, research artifact, financing/M&A/partnership, government policy action, or open-source tool. Rule 4 excludes industry self-regulation; no rule covers this.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-01T22:15:33.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
