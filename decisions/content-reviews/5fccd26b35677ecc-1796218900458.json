@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "5fccd26b35677ecc",
+  "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+  "sourceName": "Hacker News Front Page",
+  "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+  "summary": "Article URL: https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244 Comments URL: https://news.ycombinator.com/item?id=50727977 Points: 0 # Comments: 0",
+  "pubDate": "2026-12-02T12:00:58.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a job posting (hiring an AI/software contractor), not a model release, research result, industry business event (financing/M&A/partnership/market data/product launch), policy action, or OSS tool release. No active rule covers hiring posts.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244 Comments URL: https://news.ycombinator.com/item?id=50727977 Points: 0 # Comments: 0",
+    "summaryChars": 165,
+    "summarySource": "summary",
+    "link": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+    "linkHost": "jobs.dover.com",
+    "pubDate": "2026-12-02T12:00:58.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
