@@ -1,0 +1,44 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "1516c44e0e85458b",
+  "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+  "sourceName": "Ollama releases",
+  "title": "v0.40.20",
+  "summary": "What's Changed bump llama-server by @pdevine in #19953 Full Changelog: v0.40.19...v0.40.20-rc0",
+  "pubDate": "2026-12-02T03:37:31.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": true,
+  "categoryId": "tools-oss",
+  "matchedRuleId": "5-1",
+  "reason": "Ollama open-source runtime release v0.40.20-rc1 published on its GitHub repository releases page; a library/framework release link to the official repo, matching the open-source tools rule.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName",
+    "summary",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "What's Changed bump llama-server by @pdevine in #19953 Full Changelog: v0.40.19...v0.40.20-rc0",
+    "summaryChars": 94,
+    "summarySource": "summary",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-02T03:37:31.000Z",
+    "sourceName": "Ollama releases",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
