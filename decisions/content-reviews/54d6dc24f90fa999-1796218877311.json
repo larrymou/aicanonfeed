@@ -1,0 +1,44 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "54d6dc24f90fa999",
+  "url": "https://www.techmeme.com/261202/p13#a261202p13",
+  "sourceName": "Techmeme",
+  "title": "Census Bureau data: monthly US construction spending on data centers reached an annualized $105.2B in October, surpassing the $100B milestone for the first time (Matthew Boesler/Bloomberg)",
+  "summary": "Matthew Boesler / Bloomberg: Census Bureau data: monthly US construction spending on data centers reached an annualized $105.2B in October, surpassing the $100B milestone for the first time — Monthly US construction spending on data centers exceeded $100 billion on an annualized ",
+  "pubDate": "2026-12-02T13:01:44.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Bloomberg report (via Techmeme) on Census Bureau data: annualized US data-center construction spending reached $105.2B in October, passing $100B — AI infrastructure market data from a reputable media source, not a model/capability release.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "pubDate",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Matthew Boesler / Bloomberg: Census Bureau data: monthly US construction spending on data centers reached an annualized $105.2B in October, surpassing the $100B milestone for the first time — Monthly US construction spending on data centers exceeded $100 billion on an annualized ",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261202/p13#a261202p13",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-02T13:01:44.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
