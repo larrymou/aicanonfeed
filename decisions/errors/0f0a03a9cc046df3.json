@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "0f0a03a9cc046df3",
+  "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+  "sourceName": "TechCrunch AI",
+  "title": "You can now use Claude by talking to your Apple Watch",
+  "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+  "pubDate": "2026-12-01T23:25:16.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3-1)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+    "summaryChars": 117,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-01T23:25:16.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
