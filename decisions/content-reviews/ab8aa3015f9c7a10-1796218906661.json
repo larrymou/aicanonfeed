@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "ab8aa3015f9c7a10",
+  "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+  "sourceName": "Hacker News Front Page",
+  "title": "The Bitter Lesson Ate Your AI Factory",
+  "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 70 # Comments: 69",
+  "pubDate": "2026-12-02T11:52:13.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Opinion/commentary essay on a personal blog about the 'bitter lesson' and AI factories. No named model release, no research artifact (paper/preprint/benchmark), no business or policy event, and no open-source tool release. No rule covers commentary.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 70 # Comments: 69",
+    "summaryChars": 163,
+    "summarySource": "summary",
+    "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "linkHost": "zmievsa.org",
+    "pubDate": "2026-12-02T11:52:13.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
