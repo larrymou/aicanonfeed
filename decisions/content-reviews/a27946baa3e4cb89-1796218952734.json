@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "a27946baa3e4cb89",
+  "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+  "sourceName": "The Verge AI",
+  "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+  "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wan",
+  "pubDate": "2026-12-01T20:45:10.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Reported internal roadmap about future Google Search plans. No named model or release action (R1), no research artifact (R2), no financing/M&A/partnership/revenue or actual product launch (R3), no policy action (R4), no open-source tool (R5). No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wan",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-01T20:45:10.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
