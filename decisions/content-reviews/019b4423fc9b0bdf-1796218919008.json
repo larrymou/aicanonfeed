@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "019b4423fc9b0bdf",
+  "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+  "sourceName": "TechCrunch AI",
+  "title": "The unfolding Jensen Huang scandal: a timeline",
+  "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+  "pubDate": "2026-12-01T23:45:58.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Timeline of a CEO personal/legal scandal and resignation; no named model release, research artifact, business event (financing/M&A/partnership/market data), policy action, or OSS tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "summaryChars": 117,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-01T23:45:58.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
