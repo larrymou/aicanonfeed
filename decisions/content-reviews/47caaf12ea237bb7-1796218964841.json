@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796218845521-oyye95",
+  "urlHash": "47caaf12ea237bb7",
+  "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+  "sourceName": "Ars Technica AI",
+  "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+  "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+  "pubDate": "2026-12-01T19:17:08.000Z",
+  "decidedAt": "2026-12-02T13:40:54.298Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Ars Technica commentary piece on Anthropic's encryption paper; link is a media article, not the original paper or official source, so R2 research-artifact condition is unmet. No model release, business event, policy action, or OSS tool.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+    "summaryChars": 66,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-01T19:17:08.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
