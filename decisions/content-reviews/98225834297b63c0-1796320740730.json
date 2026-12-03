@@ -1,0 +1,44 @@
+{
+  "runId": "run-1796320641330-mmt38a",
+  "urlHash": "98225834297b63c0",
+  "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+  "sourceName": "TechCrunch AI",
+  "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+  "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+  "pubDate": "2026-12-03T02:10:36.000Z",
+  "decidedAt": "2026-12-03T17:57:29.623Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Reports an AI industry business/deal event: OpenAI reversing its Cursor cutoff after a new deal with SpaceX, covered by TechCrunch, a reputable media outlet. Not a named model release, research artifact, or OSS tool launch.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "pubDate",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "summaryChars": 123,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-03T02:10:36.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
