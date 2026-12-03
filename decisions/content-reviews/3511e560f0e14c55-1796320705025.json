@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796320641330-mmt38a",
+  "urlHash": "3511e560f0e14c55",
+  "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+  "sourceName": "IEEE Spectrum AI",
+  "title": "AI Safety Has a Lot to Learn From Aviation",
+  "summary": "In a post on X (formerly Twitter) on 1 October, AI pioneer Andrej Karpathy listed “thoughts, tips and tricks” for “trying to understand the outputs of language models.” Among the tricks, Karpathy said he told large language models (LLMs) he was working with to answer prompts usin",
+  "pubDate": "2026-12-03T16:00:02.000Z",
+  "decidedAt": "2026-12-03T17:57:29.623Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Commentary/opinion piece on AI safety lessons from aviation; no research artifact, model release, business event, policy action, or OSS tool launch to match any rule.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "In a post on X (formerly Twitter) on 1 October, AI pioneer Andrej Karpathy listed “thoughts, tips and tricks” for “trying to understand the outputs of language models.” Among the tricks, Karpathy said he told large language models (LLMs) he was working with to answer prompts usin",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+    "linkHost": "spectrum.ieee.org",
+    "pubDate": "2026-12-03T16:00:02.000Z",
+    "sourceName": "IEEE Spectrum AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
