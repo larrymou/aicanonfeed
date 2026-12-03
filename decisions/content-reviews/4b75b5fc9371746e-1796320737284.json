@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796320641330-mmt38a",
+  "urlHash": "4b75b5fc9371746e",
+  "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+  "sourceName": "Wired AI",
+  "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+  "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+  "pubDate": "2026-12-03T10:00:00.000Z",
+  "decidedAt": "2026-12-03T17:57:29.623Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a Wired report on a scandal and congressional testimony involving Nvidia's CEO; it announces no model release, research artifact, business event (financing/M&A/partnership/revenue/product launch), policy action, or OSS tool. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+    "summaryChars": 136,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-03T10:00:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
