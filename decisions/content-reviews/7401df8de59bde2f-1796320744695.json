@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796320641330-mmt38a",
+  "urlHash": "7401df8de59bde2f",
+  "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+  "sourceName": "Wired AI",
+  "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+  "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+  "pubDate": "2026-12-03T00:00:00.000Z",
+  "decidedAt": "2026-12-03T17:57:29.623Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item describes an NGO human rights complaint filed to the UN over OpenAI's emissions. It is not a model release, research artifact, business event (financing/M&A/partnership/product), government policy action, or open-source tool, so no active rule matches.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+    "summaryChars": 149,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-03T00:00:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
