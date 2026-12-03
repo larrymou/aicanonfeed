@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796320641330-mmt38a",
+  "urlHash": "cc81c93ee0e11daa",
+  "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+  "sourceName": "The Verge AI",
+  "title": "My AI shopping agent failed me on Black Friday",
+  "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailer",
+  "pubDate": "2026-12-03T17:42:52.000Z",
+  "decidedAt": "2026-12-03T17:57:29.623Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Verge first-person report testing existing consumer AI shopping agents; no named model release, research artifact, business event (financing/M&A/partnership/market data), policy action, or open-source tool launch. No active rule covers commentary.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailer",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-03T17:42:52.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
