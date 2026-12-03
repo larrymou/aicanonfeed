@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796320641330-mmt38a",
+  "urlHash": "6a21788efd8db651",
+  "url": "https://github.com/pihedy/laravel-cobol",
+  "sourceName": "Hacker News Front Page",
+  "title": "Laravel for COBOL",
+  "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 112 # Comments: 34",
+  "pubDate": "2026-12-03T16:37:44.000Z",
+  "decidedAt": "2026-12-03T17:57:29.623Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a GitHub repo 'Laravel for COBOL' with no indication of being an AI model, research result, AI business event, policy action, or AI developer tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 112 # Comments: 34",
+    "summaryChars": 139,
+    "summarySource": "summary",
+    "link": "https://github.com/pihedy/laravel-cobol",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-03T16:37:44.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
