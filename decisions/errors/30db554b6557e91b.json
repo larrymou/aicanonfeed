@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796320641330-mmt38a",
+  "urlHash": "30db554b6557e91b",
+  "url": "https://openeurollm.eu/blog/prelude-announcement",
+  "sourceName": "Hacker News Front Page",
+  "title": "Prelude 9B open European model",
+  "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 15 # Comments: 1",
+  "pubDate": "2026-12-03T17:32:51.000Z",
+  "decidedAt": "2026-12-03T17:57:29.623Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R1)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 15 # Comments: 1",
+    "summaryChars": 146,
+    "summarySource": "summary",
+    "link": "https://openeurollm.eu/blog/prelude-announcement",
+    "linkHost": "openeurollm.eu",
+    "pubDate": "2026-12-03T17:32:51.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
