@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796320641330-mmt38a",
+  "urlHash": "ba70fe8a3d568fa4",
+  "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+  "sourceName": "The Verge AI",
+  "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+  "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to",
+  "pubDate": "2026-12-03T15:16:24.000Z",
+  "decidedAt": "2026-12-03T17:57:29.623Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Reports a Bitcoin price drop and companies backing government cryptography guidance; no named model release, research artifact, AI business event, official policy action, or OSS tool launch is established.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-03T15:16:24.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
