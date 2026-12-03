@@ -1,0 +1,40 @@
+{
+  "runId": "run-1796320641330-mmt38a",
+  "urlHash": "3a47efc224fae441",
+  "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+  "sourceName": "Wired AI",
+  "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+  "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+  "pubDate": "2026-12-03T14:00:00.000Z",
+  "decidedAt": "2026-12-03T17:57:29.623Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a marketing stunt promoting a horror film via a fake AI startup; not a model release, research artifact, industry business event, policy action, or open-source tool release.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+    "summaryChars": 160,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-03T14:00:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
