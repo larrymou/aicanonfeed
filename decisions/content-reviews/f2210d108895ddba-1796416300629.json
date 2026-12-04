@@ -1,0 +1,40 @@
+{
+  "runId": "run-1796416285860-cpiqmu",
+  "urlHash": "f2210d108895ddba",
+  "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+  "sourceName": "Ars Technica AI",
+  "title": "Ars Live: How to make sure AI benefits society",
+  "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+  "pubDate": "2026-12-04T19:48:39.000Z",
+  "decidedAt": "2026-12-04T20:31:33.147Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "A live event/talk announcement (Ars Live interview with Alondra Nelson) is commentary/event programming, not a model release, research artifact, business event, policy action, or OSS tool release. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+    "summaryChars": 80,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-04T19:48:39.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
