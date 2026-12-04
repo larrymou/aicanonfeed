@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796416285860-cpiqmu",
+  "urlHash": "7dd96501f27b5a89",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "sourceName": "OpenAI Blog",
+  "title": "Expanding AI access for California’s public servants",
+  "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+  "pubDate": "2026-12-04T16:00:00.000Z",
+  "decidedAt": "2026-12-04T20:31:33.147Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "summaryChars": 158,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-04T16:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
