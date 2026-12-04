@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796378972686-tdz67q",
+  "urlHash": "2520017ce5d2915b",
+  "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+  "sourceName": "Hacker News Front Page",
+  "title": "An OS with no threads: The Actor Model",
+  "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 3 # Comments: 0",
+  "pubDate": "2026-12-04T09:34:13.000Z",
+  "decidedAt": "2026-12-04T10:09:40.270Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Blog post about an OS design using the Actor Model; no AI model release, research artifact, industry business event, policy action, or AI open-source tooling is reported. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 3 # Comments: 0",
+    "summaryChars": 144,
+    "summarySource": "summary",
+    "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "linkHost": "www.timdbg.com",
+    "pubDate": "2026-12-04T09:34:13.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
