@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796416285860-cpiqmu",
+  "urlHash": "0c179031d1f4d108",
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "sourceName": "IEEE Spectrum AI",
+  "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+  "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, a",
+  "pubDate": "2026-12-04T14:00:01.000Z",
+  "decidedAt": "2026-12-04T20:31:33.147Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Security commentary/opinion column on Claude jailbreak vulnerabilities; no new model release, no research paper or benchmark, no business event reporting (IPO only background), no policy action, no OSS tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, a",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "linkHost": "spectrum.ieee.org",
+    "pubDate": "2026-12-04T14:00:01.000Z",
+    "sourceName": "IEEE Spectrum AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
