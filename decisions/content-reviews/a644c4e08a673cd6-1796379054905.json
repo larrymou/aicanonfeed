@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796378972686-tdz67q",
+  "urlHash": "a644c4e08a673cd6",
+  "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+  "sourceName": "Ars Technica AI",
+  "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+  "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+  "pubDate": "2026-12-03T21:38:30.000Z",
+  "decidedAt": "2026-12-04T10:09:40.270Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Amazon tightening its own marketplace safety rules is industry self-regulation, explicitly excluded by rule 4-1; it is also not a financing/M&A/partnership/revenue/non-model product launch event under 3-1, nor a model, research, or OSS release.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+    "summaryChars": 78,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-03T21:38:30.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
