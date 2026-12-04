@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796416285860-cpiqmu",
+  "urlHash": "b450e551abb74931",
+  "url": "https://forcechains.jkool.dev/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Show HN: Plastic disk force chain simulator",
+  "summary": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself th",
+  "pubDate": "2026-12-04T19:15:57.000Z",
+  "decidedAt": "2026-12-04T20:31:33.147Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Show HN physics demo of a plastic disk force chain simulator; not an AI model release, AI research artifact, industry business event, policy action, or open-source AI tool/framework. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself th",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://forcechains.jkool.dev/",
+    "linkHost": "forcechains.jkool.dev",
+    "pubDate": "2026-12-04T19:15:57.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
