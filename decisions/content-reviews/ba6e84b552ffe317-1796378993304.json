@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796378972686-tdz67q",
+  "urlHash": "ba6e84b552ffe317",
+  "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Intellectual Debt After Generative AI",
+  "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 144 # Comments: 123",
+  "pubDate": "2026-12-04T07:24:44.000Z",
+  "decidedAt": "2026-12-04T10:09:40.270Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Commentary essay on generative AI and 'intellectual debt' from Noema Magazine; it reports no new model release, research artifact, industry business event, policy action, or open-source tool, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 144 # Comments: 123",
+    "summaryChars": 164,
+    "summarySource": "summary",
+    "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "linkHost": "www.noemamag.com",
+    "pubDate": "2026-12-04T07:24:44.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
