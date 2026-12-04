@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796416285860-cpiqmu",
+  "urlHash": "9ca1d06e2abe20a1",
+  "url": "https://www.techmeme.com/261204/p31#a261204p31",
+  "sourceName": "Techmeme",
+  "title": "Sources: China-affiliated hackers using AI tools are most likely responsible for several recent hacks of government systems, including at the CIA and the FBI (New York Times)",
+  "summary": "New York Times: Sources: China-affiliated hackers using AI tools are most likely responsible for several recent hacks of government systems, including at the CIA and the FBI — Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear like",
+  "pubDate": "2026-12-04T20:30:00.000Z",
+  "decidedAt": "2026-12-04T20:31:33.147Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Cybersecurity news about state-affiliated hackers using AI tools to breach government systems. It is not a model release, research artifact, industry business event, policy action, or OSS tool launch, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "New York Times: Sources: China-affiliated hackers using AI tools are most likely responsible for several recent hacks of government systems, including at the CIA and the FBI — Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear like",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261204/p31#a261204p31",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-04T20:30:00.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
