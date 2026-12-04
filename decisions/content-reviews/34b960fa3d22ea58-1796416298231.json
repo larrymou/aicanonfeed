@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796416285860-cpiqmu",
+  "urlHash": "34b960fa3d22ea58",
+  "url": "https://www.techmeme.com/261204/p30#a261204p30",
+  "sourceName": "Techmeme",
+  "title": "Responding to OpenAI releasing its models' \"perplexity\", Anthropic shares its pretraining loss curve and discusses drawbacks of loss-based AI pacing (Jared Kaplan/Anthropic)",
+  "summary": "Jared Kaplan / Anthropic: Responding to OpenAI releasing its models' “perplexity”, Anthropic shares its pretraining loss curve and discusses drawbacks of loss-based AI pacing — Last month Jakub Pachocki, OpenAI's Chief Scientist, published OpenAI's pretraining loss trend over tim",
+  "pubDate": "2026-12-04T20:15:00.000Z",
+  "decidedAt": "2026-12-04T20:31:33.147Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Techmeme aggregation of an Anthropic blog commentary on pretraining loss curves; no named model release (R1), no paper/preprint/benchmark artifact (R2), no business event (R3), policy action (R4), or OSS tool (R5). No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Jared Kaplan / Anthropic: Responding to OpenAI releasing its models' “perplexity”, Anthropic shares its pretraining loss curve and discusses drawbacks of loss-based AI pacing — Last month Jakub Pachocki, OpenAI's Chief Scientist, published OpenAI's pretraining loss trend over tim",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261204/p30#a261204p30",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-04T20:15:00.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
