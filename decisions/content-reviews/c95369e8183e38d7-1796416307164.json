@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796416285860-cpiqmu",
+  "urlHash": "c95369e8183e38d7",
+  "url": "https://github.com/needlestack/lest-c64",
+  "sourceName": "Hacker News Front Page",
+  "title": "C64 3D first person game written in assembly by an LLM",
+  "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 21 # Comments: 1",
+  "pubDate": "2026-12-04T19:33:25.000Z",
+  "decidedAt": "2026-12-04T20:31:33.147Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "A C64 assembly game written by an LLM is a demo artifact, not a new AI model release, research paper, policy action, industry business event, or open-source AI tool/framework. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 21 # Comments: 1",
+    "summaryChars": 137,
+    "summarySource": "summary",
+    "link": "https://github.com/needlestack/lest-c64",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-04T19:33:25.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
