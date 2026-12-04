@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796378972686-tdz67q",
+  "urlHash": "940ee6f9a672f774",
+  "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+  "sourceName": "Ollama releases",
+  "title": "v0.40.20",
+  "summary": "Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ollama run medgemma2 Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understan",
+  "pubDate": "2026-12-04T01:22:45.000Z",
+  "decidedAt": "2026-12-04T10:09:40.270Z",
+  "include": true,
+  "categoryId": "tools-oss",
+  "matchedRuleId": "5-1",
+  "reason": "Ollama v0.40.20 release note is a framework update from an open-source project, linked to its GitHub release page; it adds support for running MedGemma 2 and Molmo 3. No official owner (Google/Ai2) announcement link or authored news article, so group 1 does not apply.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ollama run medgemma2 Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understan",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-04T01:22:45.000Z",
+    "sourceName": "Ollama releases",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
