@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796378972686-tdz67q",
+  "urlHash": "75e5dd0c4a7c72c1",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "sourceName": "Google AI Blog",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+  "pubDate": "2026-12-03T18:00:00.000Z",
+  "decidedAt": "2026-12-04T10:09:40.270Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Gemini API mid-conversation instruction/tool updates are a proprietary developer API feature, not a named model, major version, or new model capability (rule 1-1). Rule 5-1 excludes proprietary product features, and this is not a financing/M&A/partnership/market event under 3-1.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "summaryChars": 89,
+    "summarySource": "summary",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "linkHost": "blog.google",
+    "pubDate": "2026-12-03T18:00:00.000Z",
+    "sourceName": "Google AI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
