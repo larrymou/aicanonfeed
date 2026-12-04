@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796378972686-tdz67q",
+  "urlHash": "458d16cbba8b2a9d",
+  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+  "sourceName": "TechCrunch AI",
+  "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+  "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+  "pubDate": "2026-12-04T00:35:52.000Z",
+  "decidedAt": "2026-12-04T10:09:40.270Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a Senate hearing questioning Nvidia's CEO over chip smuggling and personal conduct. It announces no new law, executive order, regulatory enforcement, or official policy action (R4), and is not a model release, research artifact, business event, or OSS tool launch.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "summaryChars": 196,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-04T00:35:52.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
