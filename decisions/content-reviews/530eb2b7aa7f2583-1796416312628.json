@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796416285860-cpiqmu",
+  "urlHash": "530eb2b7aa7f2583",
+  "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+  "sourceName": "Hacker News Front Page",
+  "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+  "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html Comments URL: https://news.ycombinator.com/item?id=50765576 Points: 6 # Comments: 0",
+  "pubDate": "2026-12-04T19:23:31.000Z",
+  "decidedAt": "2026-12-04T20:31:33.147Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a retro Amiga economic simulation game announcement, not AI model release, research, industry business event, policy action, or open-source AI tooling. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html Comments URL: https://news.ycombinator.com/item?id=50765576 Points: 6 # Comments: 0",
+    "summaryChars": 151,
+    "summarySource": "summary",
+    "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+    "linkHost": "amiga-news.de",
+    "pubDate": "2026-12-04T19:23:31.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
