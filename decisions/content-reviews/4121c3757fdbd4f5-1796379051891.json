@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796378972686-tdz67q",
+  "urlHash": "4121c3757fdbd4f5",
+  "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+  "sourceName": "Wired AI",
+  "title": "Jensen Huang’s Story Keeps Changing",
+  "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+  "pubDate": "2026-12-03T22:13:08.000Z",
+  "decidedAt": "2026-12-04T10:09:40.270Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Commentary on Nvidia CEO's meetings with senators; no model release, research artifact, business event (financing/M&A/partnership/product launch), official policy action, or OSS tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+    "summaryChars": 127,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-03T22:13:08.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
