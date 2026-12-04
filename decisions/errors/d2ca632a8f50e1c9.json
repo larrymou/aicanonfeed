@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796416285860-cpiqmu",
+  "urlHash": "d2ca632a8f50e1c9",
+  "url": "https://arxiv.org/abs/2612.04538",
+  "sourceName": "arXiv cs.AI",
+  "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+  "summary": "arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomously depends on applicable regula",
+  "pubDate": "2026-12-04T05:00:00.000Z",
+  "decidedAt": "2026-12-04T20:31:33.147Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R2-1)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomously depends on applicable regula",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://arxiv.org/abs/2612.04538",
+    "linkHost": "arxiv.org",
+    "pubDate": "2026-12-04T05:00:00.000Z",
+    "sourceName": "arXiv cs.AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
