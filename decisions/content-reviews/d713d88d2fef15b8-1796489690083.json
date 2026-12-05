@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796489681709-jubsgc",
+  "urlHash": "d713d88d2fef15b8",
+  "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+  "sourceName": "TechCrunch AI",
+  "title": "Jensen Huang does not recall",
+  "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+  "pubDate": "2026-12-05T16:45:11.000Z",
+  "decidedAt": "2026-12-05T16:54:48.184Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a CEO's congressional testimony remarks, not a model release, research artifact, business event (financing/M&A/partnership/market data/product launch), policy action, or OSS tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "summaryChars": 134,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-05T16:45:11.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
