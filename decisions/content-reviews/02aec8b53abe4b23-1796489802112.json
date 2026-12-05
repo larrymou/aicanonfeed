@@ -1,0 +1,44 @@
+{
+  "runId": "run-1796489681709-jubsgc",
+  "urlHash": "02aec8b53abe4b23",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "sourceName": "OpenAI Blog",
+  "title": "Bringing dots to more people in ChatGPT",
+  "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+  "pubDate": "2026-12-02T00:00:00.000Z",
+  "decidedAt": "2026-12-05T16:54:48.184Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "OpenAI announces worldwide Plus availability of Dots in ChatGPT—a non-model product/feature launch rather than a named model or capability release, covered by the non-model product launch clause of the industry rule; link is OpenAI's own announcement.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "summaryChars": 161,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
