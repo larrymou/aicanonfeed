@@ -1,0 +1,40 @@
+{
+  "runId": "run-1796489681709-jubsgc",
+  "urlHash": "e4e12795eeefb3a2",
+  "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+  "sourceName": "Wired AI",
+  "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+  "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+  "pubDate": "2026-12-05T13:00:00.000Z",
+  "decidedAt": "2026-12-05T16:54:48.184Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Commentary/analysis piece about online speculation and encryption rumors; no named model release, research artifact, business event, policy action, or open-source tool launch is reported, so no active rule applies.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+    "summaryChars": 200,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-05T13:00:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
