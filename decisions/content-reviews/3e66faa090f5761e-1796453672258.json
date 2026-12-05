@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796453575379-1gnszz",
+  "urlHash": "3e66faa090f5761e",
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "sourceName": "OpenAI Blog",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+  "pubDate": "2026-12-03T08:00:00.000Z",
+  "decidedAt": "2026-12-05T06:53:01.099Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Customer story about a law firm's internal AI use; no named model or release action (R1), no research artifact (R2), no financing/M&A/partnership/product launch (R3), no policy action (R4), no OSS tool (R5). No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "summaryChars": 138,
+    "summarySource": "summary",
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-03T08:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
