@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796453575379-1gnszz",
+  "urlHash": "39c310c23ba3fb01",
+  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "sourceName": "TechCrunch AI",
+  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+  "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+  "pubDate": "2026-12-05T01:29:08.000Z",
+  "decidedAt": "2026-12-05T06:53:01.099Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a corporate governance/legal update: Nvidia's SEC filing about a late quarterly report and an ongoing probe. It is not a model release, research result, policy/government action, or OSS tool, and it matches none of the enumerated industry event types (financing, M&A, partnership, market data",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "summaryChars": 105,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-05T01:29:08.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
