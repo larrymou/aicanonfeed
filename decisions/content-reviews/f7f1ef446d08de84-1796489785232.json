@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796489681709-jubsgc",
+  "urlHash": "f7f1ef446d08de84",
+  "url": "https://spectrum.ieee.org/riemann-ai-proof",
+  "sourceName": "IEEE Spectrum AI",
+  "title": "The Proof That Shook Mathematics",
+  "summary": "On 20 November, Anthropic mathematician Levent Alpöge announced that he and Anthropic AI Claude had proven the Riemann hypothesis: one of the most important open problems in mathematics. What followed was a mad rush to post a competing entirely human-written proof, and a coffee- ",
+  "pubDate": "2026-12-02T16:00:01.000Z",
+  "decidedAt": "2026-12-05T16:54:48.184Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Media report of a claimed AI-assisted math proof; no named model release action or official owner announcement, and no link to an original paper/official source, so no rule's conditions are met.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "On 20 November, Anthropic mathematician Levent Alpöge announced that he and Anthropic AI Claude had proven the Riemann hypothesis: one of the most important open problems in mathematics. What followed was a mad rush to post a competing entirely human-written proof, and a coffee- ",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://spectrum.ieee.org/riemann-ai-proof",
+    "linkHost": "spectrum.ieee.org",
+    "pubDate": "2026-12-02T16:00:01.000Z",
+    "sourceName": "IEEE Spectrum AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
