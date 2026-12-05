@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796453575379-1gnszz",
+  "urlHash": "7de95de3e09f202a",
+  "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+  "sourceName": "Ars Technica AI",
+  "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+  "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+  "pubDate": "2026-12-04T20:37:49.000Z",
+  "decidedAt": "2026-12-05T06:53:01.099Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a startup's internal collapse (co-founder firing, missed payrolls, fraud lawsuit). Rule 3-1 covers financing, M&A, partnerships, market/revenue data, or non-model product launches — none established. No model release, research artifact, policy action, or OSS tool.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+    "summaryChars": 76,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-04T20:37:49.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
