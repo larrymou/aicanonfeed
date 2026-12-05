@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796489681709-jubsgc",
+  "urlHash": "5bd1befd09e03063",
+  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "sourceName": "OpenAI Blog",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+  "pubDate": "2026-12-02T08:00:00.000Z",
+  "decidedAt": "2026-12-05T16:54:48.184Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "A joint industry statement urging faster adoption of NIST post-quantum standards is industry commentary/self-regulation, not a new law, executive order, enforcement action, or official government policy announcement. No covered rule (model release, research artifact, financing/M&A/partnership, OSS t",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "summaryChars": 161,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-02T08:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
