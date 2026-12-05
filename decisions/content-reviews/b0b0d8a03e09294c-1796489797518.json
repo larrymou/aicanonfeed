@@ -1,0 +1,40 @@
+{
+  "runId": "run-1796489681709-jubsgc",
+  "urlHash": "b0b0d8a03e09294c",
+  "url": "https://openai.com/business/customer-stories/momentic",
+  "sourceName": "OpenAI Blog",
+  "title": "Momentic builds software tests that adapt as products change",
+  "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+  "pubDate": "2026-12-02T00:00:00.000Z",
+  "decidedAt": "2026-12-05T16:54:48.184Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a vendor customer story about Momentic using existing GPT models; it announces no new model, major version, or capability, and is not research, business event, policy action, or OSS release.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "summaryChars": 139,
+    "summarySource": "summary",
+    "link": "https://openai.com/business/customer-stories/momentic",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
