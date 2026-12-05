@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796453575379-1gnszz",
+  "urlHash": "17071aa21d0525d1",
+  "url": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+  "summary": "Article URL: https://www.triplebit.org/blog/pqc-2026-caddy/ Comments URL: https://news.ycombinator.com/item?id=50769564 Points: 13 # Comments: 0",
+  "pubDate": "2026-12-05T02:33:21.000Z",
+  "decidedAt": "2026-12-05T06:53:01.099Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item concerns Caddy web server TLS/ECC/PQC configuration; it is not an AI model release, AI research result, AI industry business event, AI policy action, or AI open-source tooling. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.triplebit.org/blog/pqc-2026-caddy/ Comments URL: https://news.ycombinator.com/item?id=50769564 Points: 13 # Comments: 0",
+    "summaryChars": 144,
+    "summarySource": "summary",
+    "link": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+    "linkHost": "www.triplebit.org",
+    "pubDate": "2026-12-05T02:33:21.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
