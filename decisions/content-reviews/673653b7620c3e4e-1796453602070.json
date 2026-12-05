@@ -1,0 +1,40 @@
+{
+  "runId": "run-1796453575379-1gnszz",
+  "urlHash": "673653b7620c3e4e",
+  "url": "https://bspicesim.com/",
+  "sourceName": "Hacker News Front Page",
+  "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+  "summary": "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 34 # Comments: 8",
+  "pubDate": "2026-12-05T04:52:49.000Z",
+  "decidedAt": "2026-12-05T06:53:01.099Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item announces a free/open-source SPICE circuit simulator, not an AI model, research result, industry business event, policy action, or AI developer tool. No active rule covers non-AI tooling.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 34 # Comments: 8",
+    "summaryChars": 120,
+    "summarySource": "summary",
+    "link": "https://bspicesim.com/",
+    "linkHost": "bspicesim.com",
+    "pubDate": "2026-12-05T04:52:49.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
