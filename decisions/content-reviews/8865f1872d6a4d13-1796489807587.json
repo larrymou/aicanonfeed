@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796489681709-jubsgc",
+  "urlHash": "8865f1872d6a4d13",
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "sourceName": "Google DeepMind Blog",
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+  "pubDate": "2026-12-01T16:58:29.000Z",
+  "decidedAt": "2026-12-05T16:54:48.184Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item announces 'Scientific Literature customizations' to Google Antigravity, a product feature update. No named model release (R1-1), no paper/benchmark artifact (R2-1), no financing/deal/product launch business event (R3-1), no policy action (R4-1), and no open-source tooling evidence (R5-1). No ru",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "summaryChars": 95,
+    "summarySource": "summary",
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "linkHost": "deepmind.google",
+    "pubDate": "2026-12-01T16:58:29.000Z",
+    "sourceName": "Google DeepMind Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
