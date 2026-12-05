@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796489681709-jubsgc",
+  "urlHash": "29451cfad35c65c6",
+  "url": "https://openai.com/business/customer-stories/godaddy",
+  "sourceName": "OpenAI Blog",
+  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+  "pubDate": "2026-12-02T00:00:00.000Z",
+  "decidedAt": "2026-12-05T16:54:48.184Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Customer case study on GoDaddy's use of OpenAI Daybreak; no new model/version/capability release, no research artifact, no financing/M&A/partnership deal, no policy action, and no open-source tooling launch.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "summaryChars": 161,
+    "summarySource": "summary",
+    "link": "https://openai.com/business/customer-stories/godaddy",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
