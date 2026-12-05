@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796453575379-1gnszz",
+  "urlHash": "cef828d679c0775f",
+  "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+  "sourceName": "Hacker News Front Page",
+  "title": "Pipedream Cybersecurity Incident",
+  "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.com/item?id=50770684 Points: 7 # Comments: 1",
+  "pubDate": "2026-12-05T05:43:42.000Z",
+  "decidedAt": "2026-12-05T06:53:01.099Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a cybersecurity incident on Perplexity's status page; no named model release, research artifact, industry business event, policy action, or OSS tool announcement is described, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.com/item?id=50770684 Points: 7 # Comments: 1",
+    "summaryChars": 163,
+    "summarySource": "summary",
+    "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+    "linkHost": "status.perplexity.com",
+    "pubDate": "2026-12-05T05:43:42.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
