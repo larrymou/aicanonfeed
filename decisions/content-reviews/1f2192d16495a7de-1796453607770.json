@@ -1,0 +1,40 @@
+{
+  "runId": "run-1796453575379-1gnszz",
+  "urlHash": "1f2192d16495a7de",
+  "url": "https://www.techmeme.com/261204/p49#a261204p49",
+  "sourceName": "Techmeme",
+  "title": "Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process (Zack Whittaker/TechCrunch)",
+  "summary": "Zack Whittaker / TechCrunch: Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process — When you apply for a U.S. bank account, you might expect to have to share your Social Se",
+  "pubDate": "2026-12-05T02:40:00.000Z",
+  "decidedAt": "2026-12-05T06:53:01.099Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a privacy/security report about US banks sharing SSNs with advertisers; it is not an AI model release, AI research, AI industry business event, AI policy action, or open-source AI tool.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Zack Whittaker / TechCrunch: Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process — When you apply for a U.S. bank account, you might expect to have to share your Social Se",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261204/p49#a261204p49",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-05T02:40:00.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
