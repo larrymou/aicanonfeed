@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796453575379-1gnszz",
+  "urlHash": "d5586bff1aad9fb6",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "sourceName": "OpenAI Blog",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+  "pubDate": "2026-12-04T00:00:00.000Z",
+  "decidedAt": "2026-12-05T06:53:01.099Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Customer case study about Sierra using Codex internally. Not a model release, research artifact, industry business event (financing/M&A/partnership/market data), policy action, or OSS tool launch. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "summaryChars": 138,
+    "summarySource": "summary",
+    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
