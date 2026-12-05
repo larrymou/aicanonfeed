@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796453575379-1gnszz",
+  "urlHash": "945434b71ed25cba",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "sourceName": "OpenAI Blog",
+  "title": "How we measure alignment",
+  "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+  "pubDate": "2026-12-03T12:00:00.000Z",
+  "decidedAt": "2026-12-05T06:53:01.099Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Explainer post on alignment-measurement methodology; no named model release (1-1), no new research artifact/paper or benchmark (2-1), no business event (3-1), no policy action (4-1), and no OSS tool/framework release (5-1).",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "summaryChars": 178,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-03T12:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
