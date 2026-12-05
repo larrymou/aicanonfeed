@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796453575379-1gnszz",
+  "urlHash": "9ae93f3cad07a9a8",
+  "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+  "sourceName": "Wired AI",
+  "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+  "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+  "pubDate": "2026-12-02T19:38:13.000Z",
+  "decidedAt": "2026-12-05T06:53:01.099Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Wired commentary piece on a benchmark, but the link is a media article, not the original paper or official source as R2 requires; no research artifact link observed. Other rules (model release, industry, policy, tools) do not apply.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+    "summaryChars": 99,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-02T19:38:13.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
