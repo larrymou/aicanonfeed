@@ -1,0 +1,44 @@
+{
+  "runId": "run-1796453575379-1gnszz",
+  "urlHash": "ace6b6732f4a34e3",
+  "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+  "sourceName": "Ars Technica AI",
+  "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+  "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+  "pubDate": "2026-12-02T19:21:36.000Z",
+  "decidedAt": "2026-12-05T06:53:01.099Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Media-only coverage of Google's Gemini 4 Live model launch on a reputable outlet (Ars Technica); no official owner announcement link and no observed page author, so group 1 evidence fails and media-only model-launch coverage falls under industry.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "pubDate",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+    "summaryChars": 65,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-02T19:21:36.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
