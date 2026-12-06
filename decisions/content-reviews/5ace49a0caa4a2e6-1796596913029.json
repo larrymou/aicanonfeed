@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796596891339-m3g8k6",
+  "urlHash": "5ace49a0caa4a2e6",
+  "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+  "sourceName": "Hacker News Front Page",
+  "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+  "summary": "Article URL: http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html Comments URL: https://news.ycombinator.com/item?id=50787980 Points: 4 # Comments: 0",
+  "pubDate": "2026-12-06T21:29:40.000Z",
+  "decidedAt": "2026-12-06T22:41:38.317Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a blog post about booting mainline Linux on a Cubie A7Z SBC with an NPU mention; it is not a named model release, research paper, industry business event, policy action, or an open-source AI tool/framework release. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html Comments URL: https://news.ycombinator.com/item?id=50787980 Points: 4 # Comments: 0",
+    "summaryChars": 186,
+    "summarySource": "summary",
+    "link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+    "linkHost": "allthingsembedded.blogspot.com",
+    "pubDate": "2026-12-06T21:29:40.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
