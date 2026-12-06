@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796596891339-m3g8k6",
+  "urlHash": "b4e8a58118389265",
+  "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+  "sourceName": "vLLM releases",
+  "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+  "summary": "Signed-off-by: zengxian xiangdong.zeng@intel.com claw@inferact.ai 1920eae)",
+  "pubDate": "2026-12-06T19:43:58.000Z",
+  "decidedAt": "2026-12-06T22:41:38.317Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R5-1)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Signed-off-by: zengxian xiangdong.zeng@intel.com claw@inferact.ai 1920eae)",
+    "summaryChars": 74,
+    "summarySource": "summary",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-06T19:43:58.000Z",
+    "sourceName": "vLLM releases",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
