@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796562104670-0odgoo",
+  "urlHash": "a131cc69bff51a41",
+  "url": "https://www.techmeme.com/261206/p6#a261206p6",
+  "sourceName": "Techmeme",
+  "title": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
+  "summary": "Bloomberg: How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats — To a struggling employee at a Danish startup, Anthropic's chatbot seemed like the ultimate solution to his pr",
+  "pubDate": "2026-12-06T12:05:00.000Z",
+  "decidedAt": "2026-12-06T13:01:55.200Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Bloomberg report on a CTO misusing Claude for insider theft is AI-security commentary/news, not a model release, research artifact, industry business event, policy action, or OSS tool launch. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Bloomberg: How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats — To a struggling employee at a Danish startup, Anthropic's chatbot seemed like the ultimate solution to his pr",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261206/p6#a261206p6",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-06T12:05:00.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
