@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796520767611-j6hp19",
+  "urlHash": "4f74d0be62886077",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "sourceName": "OpenAI Blog",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "pubDate": "2026-12-05T09:00:00.000Z",
+  "decidedAt": "2026-12-06T01:33:06.196Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Joint statement from OpenAI and Anthropic on cryptography weaknesses and support for NIST post-quantum standards. Not a model release, research artifact, business event, government policy action, or OSS tool release, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "summaryChars": 155,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-05T09:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
