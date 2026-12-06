@@ -1,0 +1,40 @@
+{
+  "runId": "run-1796596891339-m3g8k6",
+  "urlHash": "2d5f451276cd678e",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "sourceName": "The Verge AI",
+  "title": "Apple could build an App Store for AI agents",
+  "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman su",
+  "pubDate": "2026-12-06T19:11:59.000Z",
+  "decidedAt": "2026-12-06T22:41:38.317Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Speculative report that Apple 'could' build an AI agent App Store; no actual model release, research artifact, policy action, OSS tooling, or confirmed business event (financing/M&A/partnership/product launch) is reported. No rule covers rumor/commentary.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman su",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-06T19:11:59.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
