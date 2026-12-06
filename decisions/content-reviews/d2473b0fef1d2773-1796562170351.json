@@ -1,18 +1,22 @@
 {
-  "runId": "run-1796520767611-j6hp19",
+  "runId": "run-1796562104670-0odgoo",
   "urlHash": "d2473b0fef1d2773",
   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
   "sourceName": "TechCrunch AI",
   "title": "The most important indicator in AI hasn’t turned red yet",
   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
   "pubDate": "2026-12-03T19:59:55.000Z",
-  "decidedAt": "2026-12-06T01:33:06.196Z",
+  "decidedAt": "2026-12-06T13:01:55.200Z",
   "include": false,
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "reason": "TechCrunch commentary/analysis piece on GPU rental price trends as a market indicator for Nvidia. No named model release, no research artifact, no policy action, no OSS tool, and no specific industry business event (financing, M&A, partnership, revenue report) announced.",
   "evidenceStatus": "insufficient",
-  "evidenceCitations": [],
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
   "observedEvidence": {
     "titlePresent": true,
     "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
