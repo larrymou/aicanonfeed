@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796596891339-m3g8k6",
+  "urlHash": "ee5b806eec607d67",
+  "url": "https://raemond.com/enigma/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Show HN: German Enigma Machine Walkthrough",
+  "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 33 # Comments: 2",
+  "pubDate": "2026-12-06T21:36:50.000Z",
+  "decidedAt": "2026-12-06T22:41:38.317Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Show HN walkthrough of the German Enigma machine is historical cryptography content, not an AI model release, research result, industry business event, policy action, or open-source AI tool. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 33 # Comments: 2",
+    "summaryChars": 125,
+    "summarySource": "summary",
+    "link": "https://raemond.com/enigma/",
+    "linkHost": "raemond.com",
+    "pubDate": "2026-12-06T21:36:50.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
