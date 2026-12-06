@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796562104670-0odgoo",
+  "urlHash": "2b02c0a5b70fda38",
+  "url": "https://00f.net/2026/12/04/minisign2/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Minisign 2 Is Here",
+  "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 106 # Comments: 12",
+  "pubDate": "2026-12-06T06:49:14.000Z",
+  "decidedAt": "2026-12-06T13:01:55.200Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Minisign 2 is a cryptographic signing tool release, not an AI model, research result, AI industry event, AI policy action, or AI open-source tool/framework. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 106 # Comments: 12",
+    "summaryChars": 137,
+    "summarySource": "summary",
+    "link": "https://00f.net/2026/12/04/minisign2/",
+    "linkHost": "00f.net",
+    "pubDate": "2026-12-06T06:49:14.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
