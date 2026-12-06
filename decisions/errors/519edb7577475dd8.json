@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796562104670-0odgoo",
+  "urlHash": "519edb7577475dd8",
+  "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+  "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/03/fcs2/ Comments URL: https://news.ycombinator.com/item?id=50782250 Points: 9 # Comments: 6",
+  "pubDate": "2026-12-06T09:03:28.000Z",
+  "decidedAt": "2026-12-06T13:01:55.200Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R2)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/03/fcs2/ Comments URL: https://news.ycombinator.com/item?id=50782250 Points: 9 # Comments: 6",
+    "summaryChars": 144,
+    "summarySource": "summary",
+    "link": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+    "linkHost": "bair.berkeley.edu",
+    "pubDate": "2026-12-06T09:03:28.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
