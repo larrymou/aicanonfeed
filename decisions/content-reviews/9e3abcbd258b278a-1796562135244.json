@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796562104670-0odgoo",
+  "urlHash": "9e3abcbd258b278a",
+  "url": "https://www.techmeme.com/261206/p4#a261206p4",
+  "sourceName": "Techmeme",
+  "title": "Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)",
+  "summary": "Delphine Strauss / Financial Times: Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important — Soft skills that cannot be replicated by technology may become more important in econo",
+  "pubDate": "2026-12-06T07:00:01.000Z",
+  "decidedAt": "2026-12-06T13:01:55.200Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Commentary/news analysis about AI's effect on the economics profession. No model release, research paper/benchmark, business event (financing, M&A, partnership, market data, product launch), policy action, or OSS tool release; no rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Delphine Strauss / Financial Times: Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important — Soft skills that cannot be replicated by technology may become more important in econo",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261206/p4#a261206p4",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-06T07:00:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
