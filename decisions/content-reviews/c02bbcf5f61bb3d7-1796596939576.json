@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796596891339-m3g8k6",
+  "urlHash": "c02bbcf5f61bb3d7",
+  "url": "https://www.techmeme.com/261206/p9#a261206p9",
+  "sourceName": "Techmeme",
+  "title": "AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)",
+  "summary": "Zeynep Tufekci / New York Times: AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals — As I sat in a medical waiting room early Monday morning, I was startled to see the loca",
+  "pubDate": "2026-12-06T18:20:27.000Z",
+  "decidedAt": "2026-12-06T22:41:38.317Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Techmeme-linked NYT opinion column by Zeynep Tufekci is commentary calling for standards/liability/transparency; no model release, research artifact, business event, policy action, or OSS tool is reported. No rule covers commentary without an artifact or official action.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Zeynep Tufekci / New York Times: AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals — As I sat in a medical waiting room early Monday morning, I was startled to see the loca",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261206/p9#a261206p9",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-06T18:20:27.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
