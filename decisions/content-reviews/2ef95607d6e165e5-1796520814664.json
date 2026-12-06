@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796520767611-j6hp19",
+  "urlHash": "2ef95607d6e165e5",
+  "url": "https://www.techmeme.com/261205/p12#a261205p12",
+  "sourceName": "Techmeme",
+  "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+  "summary": "Anthropic: Anthropic and OpenAI confirm their researchers found “weaknesses in some of the cryptography that protects the internet”, but the findings don't affect NIST PQC — In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found we",
+  "pubDate": "2026-12-05T17:35:01.000Z",
+  "decidedAt": "2026-12-06T01:33:06.196Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Cryptography weakness finding reported only via Techmeme aggregation; no link to an original paper or official source, so rule 2-1 is unmet. Not a model release, business event, policy action, or OSS tool launch.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Anthropic: Anthropic and OpenAI confirm their researchers found “weaknesses in some of the cryptography that protects the internet”, but the findings don't affect NIST PQC — In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found we",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261205/p12#a261205p12",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-05T17:35:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
