@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796562104670-0odgoo",
+  "urlHash": "626d042f44d34449",
+  "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+  "sourceName": "Wired AI",
+  "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+  "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+  "pubDate": "2026-12-06T12:00:00.000Z",
+  "decidedAt": "2026-12-06T13:01:55.200Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Tidal removing AI-generated songs and banning uploads is a platform content-policy decision. Rule 3-1 covers financing, M&A, partnerships, revenue data, or non-model product launches; rule 4-1 excludes industry self-regulation. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+    "summaryChars": 161,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-06T12:00:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
