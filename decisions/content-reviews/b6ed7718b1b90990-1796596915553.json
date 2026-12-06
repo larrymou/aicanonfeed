@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796596891339-m3g8k6",
+  "urlHash": "b6ed7718b1b90990",
+  "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+  "sourceName": "TechCrunch AI",
+  "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+  "summary": "This was probably inevitable.",
+  "pubDate": "2026-12-06T21:03:40.000Z",
+  "decidedAt": "2026-12-06T22:41:38.317Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Satirical entertainment coverage of an SNL sketch about Jensen Huang's Senate hearing. No named model release, research artifact, business event, policy action, or open-source tool is announced; no rule covers commentary.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "sourceName",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "This was probably inevitable.",
+    "summaryChars": 29,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-06T21:03:40.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
