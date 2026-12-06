@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796520767611-j6hp19",
+  "urlHash": "1d06c773ba9e680e",
+  "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+  "sourceName": "IEEE Spectrum AI",
+  "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+  "summary": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving. Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifi",
+  "pubDate": "2026-12-01T16:30:02.000Z",
+  "decidedAt": "2026-12-06T01:33:06.196Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving. Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifi",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+    "linkHost": "spectrum.ieee.org",
+    "pubDate": "2026-12-01T16:30:02.000Z",
+    "sourceName": "IEEE Spectrum AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
