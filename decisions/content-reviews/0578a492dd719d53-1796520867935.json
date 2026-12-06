@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796520767611-j6hp19",
+  "urlHash": "0578a492dd719d53",
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "sourceName": "OpenAI Blog",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+  "pubDate": "2026-12-01T16:30:00.000Z",
+  "decidedAt": "2026-12-06T01:33:06.196Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Item reports a partnership expansion between OpenAI and AWS, an AI industry business event, with a link on OpenAI's own domain (openai.com) to the announcement. Not a model/capability release or OSS tool.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "summaryChars": 122,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-01T16:30:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
