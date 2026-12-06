@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796562104670-0odgoo",
+  "urlHash": "59fe70296920b288",
+  "url": "https://www.techmeme.com/261206/p2#a261206p2",
+  "sourceName": "Techmeme",
+  "title": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
+  "summary": "Financial Times: Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues — SK Hynix and TSMC rely on Jensen Huang's company for nearly a fifth of their revenues — The Nvidia scand",
+  "pubDate": "2026-12-06T06:15:00.000Z",
+  "decidedAt": "2026-12-06T13:01:55.200Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Item reports AI industry market/revenue data: Nvidia accounts for ~20% of TSMC and SK Hynix revenues, per Financial Times via Techmeme, a reputable media source; fits industry business/market data rule, not a model release, paper, policy action, or OSS tool.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "sourceName",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Financial Times: Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues — SK Hynix and TSMC rely on Jensen Huang's company for nearly a fifth of their revenues — The Nvidia scand",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261206/p2#a261206p2",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-06T06:15:00.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
