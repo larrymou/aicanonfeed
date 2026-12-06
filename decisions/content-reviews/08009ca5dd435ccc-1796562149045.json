@@ -1,0 +1,40 @@
+{
+  "runId": "run-1796562104670-0odgoo",
+  "urlHash": "08009ca5dd435ccc",
+  "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+  "sourceName": "Hacker News Front Page",
+  "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+  "summary": "Article URL: https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 Comments URL: https://news.ycombinator.com/item?id=50781441 Points: 28 # Comments: 16",
+  "pubDate": "2026-12-06T06:12:48.000Z",
+  "decidedAt": "2026-12-06T13:01:55.200Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a WordPress plugin CVE exploit, a security vulnerability story. No active rule covers security advisories: not a model release, research result, industry business event, policy action, or open-source tool announcement.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 Comments URL: https://news.ycombinator.com/item?id=50781441 Points: 28 # Comments: 16",
+    "summaryChars": 171,
+    "summarySource": "summary",
+    "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+    "linkHost": "noc.org",
+    "pubDate": "2026-12-06T06:12:48.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
