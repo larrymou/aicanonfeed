@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796596891339-m3g8k6",
+  "urlHash": "5a04c1dedaceb89b",
+  "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+  "sourceName": "TechCrunch AI",
+  "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+  "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+  "pubDate": "2026-12-06T20:29:22.000Z",
+  "decidedAt": "2026-12-06T22:41:38.317Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "AG's Sunday-show remarks defending Nvidia are commentary, not a new law, executive order, regulatory enforcement action, or official policy announcement; no official document or policy action is linked, so rule 4-1 is unmet. Not a model release, research artifact, business event, or OSS tool.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "summaryChars": 82,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-06T20:29:22.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
