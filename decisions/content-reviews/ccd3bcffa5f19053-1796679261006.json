@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796679225488-o4iybm",
+  "urlHash": "ccd3bcffa5f19053",
+  "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+  "sourceName": "Ars Technica AI",
+  "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+  "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+  "pubDate": "2026-12-07T19:02:43.000Z",
+  "decidedAt": "2026-12-07T21:33:51.542Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item concerns a military drone boat incident, not an AI model release, research, industry business event, policy action, or OSS tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+    "summaryChars": 72,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-07T19:02:43.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
