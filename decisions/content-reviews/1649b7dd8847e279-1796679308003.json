@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796679225488-o4iybm",
+  "urlHash": "1649b7dd8847e279",
+  "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+  "sourceName": "TechCrunch AI",
+  "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+  "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+  "pubDate": "2026-12-07T14:09:15.000Z",
+  "decidedAt": "2026-12-07T21:33:51.542Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a called-off Tesla/SpaceX merger with no AI model, research, policy, or open-source tooling content; no AI industry event is established, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "summaryChars": 92,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-07T14:09:15.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
