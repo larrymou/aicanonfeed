@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796627494520-2fi4ee",
+  "urlHash": "58dcfc7a885a2564",
+  "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+  "sourceName": "Hacker News Front Page",
+  "title": "FreeCAD 26.3 released, moving to three releases a year",
+  "summary": "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3 Comments URL: https://news.ycombinator.com/item?id=50790663 Points: 68 # Comments: 27",
+  "pubDate": "2026-12-07T03:31:52.000Z",
+  "decidedAt": "2026-12-07T07:11:43.678Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "FreeCAD 26.3 is an open-source CAD application release, not an AI model, research artifact, AI business event, policy action, or AI/ML developer tool. No active rule covers non-AI software releases.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3 Comments URL: https://news.ycombinator.com/item?id=50790663 Points: 68 # Comments: 27",
+    "summaryChars": 151,
+    "summarySource": "summary",
+    "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-07T03:31:52.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
