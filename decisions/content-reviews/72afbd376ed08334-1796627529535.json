@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796627494520-2fi4ee",
+  "urlHash": "72afbd376ed08334",
+  "url": "https://chetaslua.github.io/pelican-ride/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+  "summary": "Article URL: https://chetaslua.github.io/pelican-ride/ Comments URL: https://news.ycombinator.com/item?id=50790743 Points: 346 # Comments: 76",
+  "pubDate": "2026-12-07T03:41:28.000Z",
+  "decidedAt": "2026-12-07T07:11:43.678Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a creative-coding demo (3D ASCII pelican on a bicycle); it is not an AI model release, research result, industry business event, policy action, or open-source AI tool/framework. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://chetaslua.github.io/pelican-ride/ Comments URL: https://news.ycombinator.com/item?id=50790743 Points: 346 # Comments: 76",
+    "summaryChars": 141,
+    "summarySource": "summary",
+    "link": "https://chetaslua.github.io/pelican-ride/",
+    "linkHost": "chetaslua.github.io",
+    "pubDate": "2026-12-07T03:41:28.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
