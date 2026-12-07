@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796679225488-o4iybm",
+  "urlHash": "e0e03f2247270836",
+  "url": "https://cohere.com/blog/transcribe-2",
+  "sourceName": "Hacker News Front Page",
+  "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+  "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 84 # Comments: 30",
+  "pubDate": "2026-12-07T19:49:54.000Z",
+  "decidedAt": "2026-12-07T21:33:51.542Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R1)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 84 # Comments: 30",
+    "summaryChars": 135,
+    "summarySource": "summary",
+    "link": "https://cohere.com/blog/transcribe-2",
+    "linkHost": "cohere.com",
+    "pubDate": "2026-12-07T19:49:54.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
