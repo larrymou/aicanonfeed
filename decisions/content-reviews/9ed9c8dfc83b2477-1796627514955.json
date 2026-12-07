@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796627494520-2fi4ee",
+  "urlHash": "9ed9c8dfc83b2477",
+  "url": "https://www.techmeme.com/261207/p7#a261207p7",
+  "sourceName": "Techmeme",
+  "title": "Greg Brockman has become OpenAI's de facto number two, overseeing more than half the company, as he is tasked with bringing discipline and focus before its IPO (Financial Times)",
+  "summary": "Financial Times: Greg Brockman has become OpenAI's de facto number two, overseeing more than half the company, as he is tasked with bringing discipline and focus before its IPO — The pragmatic engineer has stepped out of Sam Altman's shadow and is tasked with bringing discipline ",
+  "pubDate": "2026-12-07T06:50:09.000Z",
+  "decidedAt": "2026-12-07T07:11:43.678Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports an executive leadership/organizational change at OpenAI ahead of an IPO. No rule covers leadership news: rule 1-1 requires a named model release, 2-1 a research artifact, 3-1 financing/M&A/partnership/market data or non-model product launch, 4-1 policy action, 5-1 OSS tooling.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Financial Times: Greg Brockman has become OpenAI's de facto number two, overseeing more than half the company, as he is tasked with bringing discipline and focus before its IPO — The pragmatic engineer has stepped out of Sam Altman's shadow and is tasked with bringing discipline ",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261207/p7#a261207p7",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-07T06:50:09.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
