@@ -1,18 +1,23 @@
 {
-  "runId": "run-1796596891339-m3g8k6",
+  "runId": "run-1796627494520-2fi4ee",
   "urlHash": "3a691f839acfcc75",
   "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
   "sourceName": "Wired AI",
   "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
   "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
   "pubDate": "2026-12-02T16:53:30.000Z",
-  "decidedAt": "2026-12-06T22:41:38.317Z",
+  "decidedAt": "2026-12-07T07:11:43.678Z",
   "include": false,
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R4)",
+  "reason": "Wired report that deepfake 'nudify' apps remain available despite an existing EU ban. It describes non-enforcement of a prior prohibition, not a new law, executive order, regulatory enforcement action, or official policy announcement, and links no official document. No rule covers it.",
   "evidenceStatus": "insufficient",
-  "evidenceCitations": [],
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "sourceName"
+  ],
   "observedEvidence": {
     "titlePresent": true,
     "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
