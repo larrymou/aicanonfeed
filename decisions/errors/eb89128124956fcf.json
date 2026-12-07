@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796679225488-o4iybm",
+  "urlHash": "eb89128124956fcf",
+  "url": "https://www.techmeme.com/261207/p52#a261207p52",
+  "sourceName": "Techmeme",
+  "title": "California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training (Maxwell Zeff/Wall Street Journal)",
+  "summary": "Maxwell Zeff / Wall Street Journal: California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training — A bill aims to address growing public concerns over AI technology developed by Open",
+  "pubDate": "2026-12-07T18:10:00.000Z",
+  "decidedAt": "2026-12-07T21:33:51.542Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R4-1)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Maxwell Zeff / Wall Street Journal: California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training — A bill aims to address growing public concerns over AI technology developed by Open",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261207/p52#a261207p52",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-07T18:10:00.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
