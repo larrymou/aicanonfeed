@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796627494520-2fi4ee",
+  "urlHash": "17ab762aa846b0c7",
+  "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+  "sourceName": "Hacker News Front Page",
+  "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+  "summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 112 # Comments: 76",
+  "pubDate": "2026-12-07T03:19:31.000Z",
+  "decidedAt": "2026-12-07T07:11:43.678Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "LessWrong blog post about a personal attempt to claim the Pangram bounty; not a model release, research artifact (no paper/preprint/benchmark), industry business event, policy action, or OSS tool announcement. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 112 # Comments: 76",
+    "summaryChars": 209,
+    "summarySource": "summary",
+    "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "linkHost": "www.lesswrong.com",
+    "pubDate": "2026-12-07T03:19:31.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
