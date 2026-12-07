@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796679225488-o4iybm",
+  "urlHash": "47e5c7aaf421757c",
+  "url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
+  "sourceName": "IEEE Spectrum AI",
+  "title": "Brazil Bets on Building Its Own AI Capabilities",
+  "summary": "Brazil has announced it would invest 2.3 billion reals (about US $410 million) into two projects to expand its computing capacity with the goal of training and running its own AI systems. Brazil is the leader in Latin America when it comes to AI computing capacity. And while thes",
+  "pubDate": "2026-12-07T14:00:01.000Z",
+  "decidedAt": "2026-12-07T21:33:51.542Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R4-1)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Brazil has announced it would invest 2.3 billion reals (about US $410 million) into two projects to expand its computing capacity with the goal of training and running its own AI systems. Brazil is the leader in Latin America when it comes to AI computing capacity. And while thes",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
+    "linkHost": "spectrum.ieee.org",
+    "pubDate": "2026-12-07T14:00:01.000Z",
+    "sourceName": "IEEE Spectrum AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
