@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796679225488-o4iybm",
+  "urlHash": "84b34043b2428b33",
+  "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+  "sourceName": "Ars Technica AI",
+  "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+  "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+  "pubDate": "2026-12-07T17:52:54.000Z",
+  "decidedAt": "2026-12-07T21:33:51.542Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Story is about a game studio's undisclosed AI-assisted writing and Steam disclosure rules. No model release (1-1), no research artifact (2-1), no financing/M&A/partnership/market data or non-model product launch (3-1), no government policy action—platform self-regulation excluded (4-1), no open-sour",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+    "summaryChars": 73,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-07T17:52:54.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
