@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796679225488-o4iybm",
+  "urlHash": "bdf626ce0a5627f2",
+  "url": "https://www.techmeme.com/261207/p51#a261207p51",
+  "sourceName": "Techmeme",
+  "title": "Have I Been Pwned: DoorDash's data breach affects 273M+ customers; the leaked data includes customer names, email ids, phone numbers, and drop-off locations (Zack Whittaker/TechCrunch)",
+  "summary": "Zack Whittaker / TechCrunch: Have I Been Pwned: DoorDash's data breach affects 273M+ customers; the leaked data includes customer names, email ids, phone numbers, and drop-off locations — A cyberattack and data theft at food delivery service DoorDash has affected more than 273 mi",
+  "pubDate": "2026-12-07T18:05:02.000Z",
+  "decidedAt": "2026-12-07T21:33:51.542Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a DoorDash data breach affecting 273M+ customers; it involves no AI model release, research, industry AI business event, policy action, or open-source tooling. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Zack Whittaker / TechCrunch: Have I Been Pwned: DoorDash's data breach affects 273M+ customers; the leaked data includes customer names, email ids, phone numbers, and drop-off locations — A cyberattack and data theft at food delivery service DoorDash has affected more than 273 mi",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261207/p51#a261207p51",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-07T18:05:02.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
