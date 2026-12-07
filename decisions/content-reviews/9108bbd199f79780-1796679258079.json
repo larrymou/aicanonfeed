@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796679225488-o4iybm",
+  "urlHash": "9108bbd199f79780",
+  "url": "https://www.techmeme.com/261207/p54#a261207p54",
+  "sourceName": "Techmeme",
+  "title": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption (Minxiao Chang/South China Morning Post)",
+  "summary": "Minxiao Chang / South China Morning Post: MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption — MiniMax model was able to compromise several algorithms previously submitted",
+  "pubDate": "2026-12-07T19:15:01.000Z",
+  "decidedAt": "2026-12-07T21:33:51.542Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "The item reports MiniMax limiting access to M4 capabilities and delaying weights, not announcing a new model, major version, or new capability. It is not a research artifact, business event, policy action, or OSS tool release, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Minxiao Chang / South China Morning Post: MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption — MiniMax model was able to compromise several algorithms previously submitted",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261207/p54#a261207p54",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-07T19:15:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
