@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796627494520-2fi4ee",
+  "urlHash": "f551fd06bb4db567",
+  "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+  "sourceName": "Hacker News Front Page",
+  "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+  "summary": "Article URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246 Comments URL: https://news.ycombinator.com/item?id=50790856 Points: 99 # Comments: 24",
+  "pubDate": "2026-12-07T03:57:18.000Z",
+  "decidedAt": "2026-12-07T07:11:43.678Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is about a robotics startup CEO's $4.6M loan dispute and wrongful-termination lawsuit. It reports no model release, no research artifact, no AI policy action, no OSS tooling, and no qualifying industry business event (financing/M&A/partnership/market data/product launch). No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246 Comments URL: https://news.ycombinator.com/item?id=50790856 Points: 99 # Comments: 24",
+    "summaryChars": 227,
+    "summarySource": "summary",
+    "link": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+    "linkHost": "www.inc.com",
+    "pubDate": "2026-12-07T03:57:18.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
