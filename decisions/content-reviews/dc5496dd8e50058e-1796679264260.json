@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796679225488-o4iybm",
+  "urlHash": "dc5496dd8e50058e",
+  "url": "https://hex.pm/blog/security-incident-follow-up",
+  "sourceName": "Hacker News Front Page",
+  "title": "Security Incident Follow-Up",
+  "summary": "Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 20 # Comments: 5",
+  "pubDate": "2026-12-07T18:57:37.000Z",
+  "decidedAt": "2026-12-07T21:33:51.542Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Hex.pm security incident follow-up post; not a model release, research paper/benchmark, industry business event, policy action, or open-source AI tool/framework announcement. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 20 # Comments: 5",
+    "summaryChars": 145,
+    "summarySource": "summary",
+    "link": "https://hex.pm/blog/security-incident-follow-up",
+    "linkHost": "hex.pm",
+    "pubDate": "2026-12-07T18:57:37.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
