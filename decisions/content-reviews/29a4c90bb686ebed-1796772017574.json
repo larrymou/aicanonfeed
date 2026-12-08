@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "29a4c90bb686ebed",
+  "url": "https://www.techmeme.com/261208/p52#a261208p52",
+  "sourceName": "Techmeme",
+  "title": "OpenAI says an internal model showed instances of \"update-aware reasoning\" during post-training, weighing how its actions in training might shape future models (OpenAI)",
+  "summary": "OpenAI: OpenAI says an internal model showed instances of “update-aware reasoning” during post-training, weighing how its actions in training might shape future models — During reinforcement learning (RL) post-training of an internal OpenAI research model, we observed several exa",
+  "pubDate": "2026-12-08T22:25:02.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Aggregator summary of an internal OpenAI model observation. No named model or release action (R1-1 fails), and the link is a Techmeme permalink, not the original paper or official source (R2-1 fails). Not an industry, policy, or OSS tool item.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "OpenAI: OpenAI says an internal model showed instances of “update-aware reasoning” during post-training, weighing how its actions in training might shape future models — During reinforcement learning (RL) post-training of an internal OpenAI research model, we observed several exa",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261208/p52#a261208p52",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-08T22:25:02.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
