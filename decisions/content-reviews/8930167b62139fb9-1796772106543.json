@@ -1,0 +1,44 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "8930167b62139fb9",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "sourceName": "Google AI Blog",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+  "pubDate": "2026-12-08T17:00:00.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": true,
+  "categoryId": "model-releases",
+  "matchedRuleId": "1-1",
+  "reason": "Title names a specific model line (Nano Banana 3) and announces its availability as Google's best image model with new editing/transparent-background capabilities; link is on blog.google, Google's own blog, i.e. an official owner announcement.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "summaryChars": 139,
+    "summarySource": "summary",
+    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "linkHost": "blog.google",
+    "pubDate": "2026-12-08T17:00:00.000Z",
+    "sourceName": "Google AI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
