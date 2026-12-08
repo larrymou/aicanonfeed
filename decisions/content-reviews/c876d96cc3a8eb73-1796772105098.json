@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "c876d96cc3a8eb73",
+  "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "sourceName": "Google AI Blog",
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+  "pubDate": "2026-12-08T17:00:00.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item describes a Google Analytics product feature (Ask Advisor conversational insights), not a named model release, research artifact, business event, policy action, or open-source tool. No rule covers it; model-release rule excludes UI/product features.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "summaryChars": 139,
+    "summarySource": "summary",
+    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "linkHost": "blog.google",
+    "pubDate": "2026-12-08T17:00:00.000Z",
+    "sourceName": "Google AI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
