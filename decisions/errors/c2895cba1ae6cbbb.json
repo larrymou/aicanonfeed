@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "c2895cba1ae6cbbb",
+  "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+  "sourceName": "TechCrunch AI",
+  "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+  "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+  "pubDate": "2026-12-08T18:00:00.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "summaryChars": 83,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-08T18:00:00.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
