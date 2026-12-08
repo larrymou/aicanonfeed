@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796725513668-6jw1m1",
+  "urlHash": "b5c6d0b1a5105e75",
+  "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+  "sourceName": "AWS Machine Learning Blog",
+  "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+  "summary": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configura",
+  "pubDate": "2026-12-07T16:24:27.000Z",
+  "decidedAt": "2026-12-08T10:25:20.960Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "This is a how-to migration guide for adapting Microsoft Copilot agents to AWS Quick; it announces no new model, research artifact, business event, policy action, or new open-source tool/framework release. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configura",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+    "linkHost": "aws.amazon.com",
+    "pubDate": "2026-12-07T16:24:27.000Z",
+    "sourceName": "AWS Machine Learning Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
