@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "81e805207dcd7f28",
+  "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+  "sourceName": "Hacker News Front Page",
+  "title": "After the Lead Detonation in Iowa",
+  "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 195 # Comments: 84",
+  "pubDate": "2026-12-08T20:58:32.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a Science blog post about lead contamination/detonation in Iowa, not AI model release, research, industry, policy, or OSS tooling. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 195 # Comments: 84",
+    "summaryChars": 168,
+    "summarySource": "summary",
+    "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+    "linkHost": "www.science.org",
+    "pubDate": "2026-12-08T20:58:32.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
