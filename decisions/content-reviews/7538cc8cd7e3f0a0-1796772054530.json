@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "7538cc8cd7e3f0a0",
+  "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "sourceName": "TechCrunch AI",
+  "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+  "pubDate": "2026-12-08T19:45:07.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Anthropic's guardrail/usage-policy change blocking Claude encryption-vulnerability research is not a model release (no new model, version, or capability) under 1-1, not a research artifact under 2-1, not a listed business event under 3-1, and is industry self-regulation rather than government policy",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "summaryChars": 138,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-08T19:45:07.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
