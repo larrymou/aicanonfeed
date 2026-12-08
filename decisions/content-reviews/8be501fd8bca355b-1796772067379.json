@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "8be501fd8bca355b",
+  "url": "https://www.nianticspatial.com/blog/vega",
+  "sourceName": "Hacker News Front Page",
+  "title": "Vega",
+  "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 223 # Comments: 46",
+  "pubDate": "2026-12-08T19:19:10.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title 'Vega' and the bare HN summary do not establish any rule condition: no named AI model or release action, no research artifact, no business event, no policy action, and no open-source tool. Nothing in Content supports inclusion.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 223 # Comments: 46",
+    "summaryChars": 140,
+    "summarySource": "summary",
+    "link": "https://www.nianticspatial.com/blog/vega",
+    "linkHost": "www.nianticspatial.com",
+    "pubDate": "2026-12-08T19:19:10.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
