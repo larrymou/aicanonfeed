@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "0984068ac1884449",
+  "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+  "sourceName": "The Verge AI",
+  "title": "Canva’s new AI agent can design across its entire platform",
+  "summary": "Cora can reference templates from across Canva to generate a design. | Image: Canva Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Co",
+  "pubDate": "2026-12-08T18:00:00.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Cora can reference templates from across Canva to generate a design. | Image: Canva Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Co",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-08T18:00:00.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
