@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796725513668-6jw1m1",
+  "urlHash": "63cc90e121952431",
+  "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+  "sourceName": "vLLM releases",
+  "title": "v0.35.0",
+  "summary": "[CI] Fix DeepSeek-V2-Lite EPLB and >50GB DeepSeek-V4.1 Xet downloads …",
+  "pubDate": "2026-12-07T07:29:15.000Z",
+  "decidedAt": "2026-12-08T10:25:20.960Z",
+  "include": true,
+  "categoryId": "tools-oss",
+  "matchedRuleId": "5-1",
+  "reason": "Versioned release (v0.35.0) of the open-source vLLM inference framework, published on its official GitHub releases page with an update note; matches rule 5-1 library/framework release with repository link.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "[CI] Fix DeepSeek-V2-Lite EPLB and >50GB DeepSeek-V4.1 Xet downloads …",
+    "summaryChars": 70,
+    "summarySource": "summary",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-07T07:29:15.000Z",
+    "sourceName": "vLLM releases",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
