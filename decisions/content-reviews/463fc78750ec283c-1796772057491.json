@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "463fc78750ec283c",
+  "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "sourceName": "Ars Technica AI",
+  "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+  "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+  "pubDate": "2026-12-08T19:44:47.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Executive commentary/security claim about model behavior; no named model release, no research artifact, no financing/M&A/partnership/product launch, no official policy action, and no open-source tool. No active rule covers commentary.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+    "summaryChars": 81,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-08T19:44:47.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
