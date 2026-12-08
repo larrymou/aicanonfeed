@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796725513668-6jw1m1",
+  "urlHash": "6945c19018292cce",
+  "url": "https://www.techmeme.com/261208/p6#a261208p6",
+  "sourceName": "Techmeme",
+  "title": "The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok (Karen Weise/New York Times)",
+  "summary": "Karen Weise / New York Times: The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok — The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news a",
+  "pubDate": "2026-12-08T06:55:01.000Z",
+  "decidedAt": "2026-12-08T10:25:20.960Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a copyright lawsuit by the NYT against xAI over training data. No rule covers it: it is not a model release (R1), research artifact (R2), listed business event like financing/M&A/partnership/product launch (R3), nor government policy action (R4) or OSS tooling (R5).",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Karen Weise / New York Times: The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok — The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news a",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261208/p6#a261208p6",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-08T06:55:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
