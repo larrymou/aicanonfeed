@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796725513668-6jw1m1",
+  "urlHash": "b76fe692c33c4fce",
+  "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+  "sourceName": "Hacker News Front Page",
+  "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+  "summary": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593 Comments URL: https://news.ycombinator.com/item?id=50805124 Points: 0 # Comments: 0",
+  "pubDate": "2026-12-08T07:00:38.000Z",
+  "decidedAt": "2026-12-08T10:25:20.960Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a job posting (Zeit AI hiring a product engineer), not a model release, research, business event, policy action, or OSS tool. No active rule covers hiring, so it is rejected.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593 Comments URL: https://news.ycombinator.com/item?id=50805124 Points: 0 # Comments: 0",
+    "summaryChars": 166,
+    "summarySource": "summary",
+    "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+    "linkHost": "jobs.ashbyhq.com",
+    "pubDate": "2026-12-08T07:00:38.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
