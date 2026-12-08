@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796725513668-6jw1m1",
+  "urlHash": "78bda9b39378c41b",
+  "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+  "sourceName": "Wired AI",
+  "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+  "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
+  "pubDate": "2026-12-08T08:53:06.000Z",
+  "decidedAt": "2026-12-08T10:25:20.960Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Profile/commentary on an ex-Anthropic researcher's views on safety testing; no named model release (1-1), no research artifact (2-1), no concrete financing/M&A/partnership/market data or product-launch event (3-1), no policy action (4-1), no OSS tool release (5-1).",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
+    "summaryChars": 161,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-08T08:53:06.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
