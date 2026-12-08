@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796725513668-6jw1m1",
+  "urlHash": "07d25030b38de96e",
+  "url": "https://carol-lyh.github.io/Jeveration/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+  "summary": "Article URL: https://carol-lyh.github.io/Jeveration/ Comments URL: https://news.ycombinator.com/item?id=50805459 Points: 6 # Comments: 0",
+  "pubDate": "2026-12-08T07:54:20.000Z",
+  "decidedAt": "2026-12-08T10:25:20.960Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title names a model project on a personal GitHub Pages site, but no named lab/company owner, no observed official owner domain, and no confirmed release action (availability/major version/new capability) or research artifact. Conditions of rules 1-1, 2-1, and 5-1 cannot be established.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://carol-lyh.github.io/Jeveration/ Comments URL: https://news.ycombinator.com/item?id=50805459 Points: 6 # Comments: 0",
+    "summaryChars": 136,
+    "summarySource": "summary",
+    "link": "https://carol-lyh.github.io/Jeveration/",
+    "linkHost": "carol-lyh.github.io",
+    "pubDate": "2026-12-08T07:54:20.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
