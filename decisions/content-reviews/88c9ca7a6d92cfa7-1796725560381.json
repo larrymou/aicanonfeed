@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796725513668-6jw1m1",
+  "urlHash": "88c9ca7a6d92cfa7",
+  "url": "https://zhoujingyu.com/nedo/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+  "summary": "Article URL: https://zhoujingyu.com/nedo/ Comments URL: https://news.ycombinator.com/item?id=50803387 Points: 123 # Comments: 13",
+  "pubDate": "2026-12-08T02:03:23.000Z",
+  "decidedAt": "2026-12-08T10:25:20.960Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a technical article on a personal domain about a learned solver for cloth simulation. No evidence of a peer-reviewed paper, arXiv preprint, or official benchmark release, so rule 2-1 is unmet. Not a model release, industry event, policy action, or open-source tool announcement.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://zhoujingyu.com/nedo/ Comments URL: https://news.ycombinator.com/item?id=50803387 Points: 123 # Comments: 13",
+    "summaryChars": 128,
+    "summarySource": "summary",
+    "link": "https://zhoujingyu.com/nedo/",
+    "linkHost": "zhoujingyu.com",
+    "pubDate": "2026-12-08T02:03:23.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
