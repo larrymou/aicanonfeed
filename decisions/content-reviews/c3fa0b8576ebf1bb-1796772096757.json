@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "c3fa0b8576ebf1bb",
+  "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+  "sourceName": "Ars Technica AI",
+  "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+  "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+  "pubDate": "2026-12-08T17:53:05.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Article about memory-chip shortage raising car prices due to AI data-center demand. It is not a model/capability release (1-1), research artifact (2-1), AI business event such as financing/M&A/partnership/AI product launch (3-1), policy action (4-1), or open-source tooling (5-1). No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+    "summaryChars": 80,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-08T17:53:05.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
