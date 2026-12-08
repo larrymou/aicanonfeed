@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "4ed6e1d6d94c4ed4",
+  "url": "https://www.techmeme.com/261208/p51#a261208p51",
+  "sourceName": "Techmeme",
+  "title": "Dario Amodei says Anthropic is \"broadly happy to see\" state AI safety bills unveiled this week, expects \"movement on serious efforts in Congress\" next month (Dario Amodei/@darioamodei)",
+  "summary": "Dario Amodei / @darioamodei: Dario Amodei says Anthropic is “broadly happy to see” state AI safety bills unveiled this week, expects “movement on serious efforts in Congress” next month — We're starting to see state AI safety bills this week, and I expect we'll see movement on se",
+  "pubDate": "2026-12-08T22:05:00.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is CEO commentary (Amodei) on state AI safety bills and expected Congressional movement; the link is a Techmeme post to a tweet, not an official policy document, bill, or government action. Rule 4-1 excludes commentary without a policy action artifact, and no other group applies.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Dario Amodei / @darioamodei: Dario Amodei says Anthropic is “broadly happy to see” state AI safety bills unveiled this week, expects “movement on serious efforts in Congress” next month — We're starting to see state AI safety bills this week, and I expect we'll see movement on se",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261208/p51#a261208p51",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-08T22:05:00.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
