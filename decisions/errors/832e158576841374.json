@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "832e158576841374",
+  "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+  "sourceName": "Ars Technica AI",
+  "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+  "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+  "pubDate": "2026-12-08T19:53:50.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3-1)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+    "summaryChars": 78,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-08T19:53:50.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
