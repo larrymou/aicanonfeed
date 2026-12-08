@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "a17b488fb753036f",
+  "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+  "sourceName": "Ars Technica AI",
+  "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+  "summary": "NYT wants all Grok models trained on its articles destroyed.",
+  "pubDate": "2026-12-08T19:22:29.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a private copyright lawsuit by NYT against SpaceX over Grok training data. No rule covers litigation between private parties: it is not a named model release (1-1), research artifact (2-1), listed industry event like financing/M&A/partnership (3-1), or government policy action (4-1).",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "NYT wants all Grok models trained on its articles destroyed.",
+    "summaryChars": 60,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-08T19:22:29.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
