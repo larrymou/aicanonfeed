@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "b53b59c523b29b57",
+  "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+  "sourceName": "The Verge AI",
+  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+  "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smit",
+  "pubDate": "2026-12-08T18:21:20.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a Microsoft executive's warning and call for legislation — commentary/advocacy, not a new law, executive order, regulatory enforcement, or official policy announcement. No policy action, model release, research artifact, business event, or OSS tool is reported.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smit",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-08T18:21:20.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
