@@ -1,0 +1,40 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "c065b1239f22ca6f",
+  "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "sourceName": "Hacker News Front Page",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 113 # Comments: 29",
+  "pubDate": "2026-12-08T19:57:30.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Opinion essay arguing against restricting LLM use in cryptography research. Not a model release, research paper/benchmark, industry business event, policy action, or OSS tool release; no rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 113 # Comments: 29",
+    "summaryChars": 147,
+    "summarySource": "summary",
+    "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "linkHost": "web.eecs.umich.edu",
+    "pubDate": "2026-12-08T19:57:30.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
