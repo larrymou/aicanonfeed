@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "ed1489c8631c87b3",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "sourceName": "OpenAI Blog",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "pubDate": "2026-12-08T18:00:00.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Blog post describes how OpenAI uses Codex for vulnerability response coordination and risk testing; it announces no new model, major version, or new capability, no research artifact, no business event, no policy action, and no open-source tool release.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "summaryChars": 152,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-08T18:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
