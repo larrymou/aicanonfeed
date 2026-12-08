@@ -1,0 +1,44 @@
+{
+  "runId": "run-1796771994216-tqykup",
+  "urlHash": "5a794977e42c6052",
+  "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+  "sourceName": "TechCrunch AI",
+  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+  "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+  "pubDate": "2026-12-08T18:04:02.000Z",
+  "decidedAt": "2026-12-08T23:20:01.713Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "TechCrunch reports Quiver's launch of a new AI-powered newsreader app — a non-model product launch covered by a reputable media report, with named source and publication date.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "pubDate",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "summaryChars": 150,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-08T18:04:02.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
