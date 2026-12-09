@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796812273074-i7b3uh",
+  "urlHash": "20befa488175bfb8",
+  "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+  "sourceName": "Ars Technica AI",
+  "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+  "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+  "pubDate": "2026-12-08T17:14:00.000Z",
+  "decidedAt": "2026-12-09T10:31:24.125Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title names Nano Banana 3 (Google) and summary says it rolls out today, meeting named-model and release-action conditions. But the link is an Ars Technica article, not an official Google page, and linked_page_author is not observed, so the required named author for a third-party article is unmet.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+    "summaryChars": 63,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-08T17:14:00.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
