@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796812273074-i7b3uh",
+  "urlHash": "5803d9271e921459",
+  "url": "https://www.techmeme.com/261209/p12#a261209p12",
+  "sourceName": "Techmeme",
+  "title": "A study finds a big surge in NOx emissions from turbines powering SpaceXSI's Colossus 2 data center; SpaceXSI says it is transitioning to cleaner power sources (New York Times)",
+  "summary": "New York Times: A study finds a big surge in NOx emissions from turbines powering SpaceXSI's Colossus 2 data center; SpaceXSI says it is transitioning to cleaner power sources — A fleet of natural gas turbines powering SpaceXSI's massive artificial intelligence data center in Mem",
+  "pubDate": "2026-12-09T07:55:01.000Z",
+  "decidedAt": "2026-12-09T10:31:24.125Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is media coverage of an emissions study about a data center's power supply; no model release, no link to an original research artifact, and no business, policy, or OSS announcement. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "New York Times: A study finds a big surge in NOx emissions from turbines powering SpaceXSI's Colossus 2 data center; SpaceXSI says it is transitioning to cleaner power sources — A fleet of natural gas turbines powering SpaceXSI's massive artificial intelligence data center in Mem",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261209/p12#a261209p12",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-09T07:55:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
