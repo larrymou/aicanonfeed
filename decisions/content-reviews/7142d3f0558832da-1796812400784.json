@@ -1,0 +1,44 @@
+{
+  "runId": "run-1796812273074-i7b3uh",
+  "urlHash": "7142d3f0558832da",
+  "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+  "sourceName": "TechCrunch AI",
+  "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+  "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+  "pubDate": "2026-12-08T16:00:00.000Z",
+  "decidedAt": "2026-12-09T10:31:24.125Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Non-model product launch (AI notetaking earbuds) covered by a reputable media report on techcrunch.com; no official owner announcement link observed, so it falls under the industry business/product-launch rule rather than model releases.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "pubDate",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "summaryChars": 114,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-08T16:00:00.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
