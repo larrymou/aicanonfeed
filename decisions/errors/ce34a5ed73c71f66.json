@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796812273074-i7b3uh",
+  "urlHash": "ce34a5ed73c71f66",
+  "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+  "sourceName": "TechCrunch AI",
+  "title": "Nori launches an AI agent to help families manage their everyday lives",
+  "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+  "pubDate": "2026-12-08T16:00:00.000Z",
+  "decidedAt": "2026-12-09T10:31:24.125Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+    "summaryChars": 97,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-08T16:00:00.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
