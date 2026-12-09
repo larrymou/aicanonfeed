@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796812273074-i7b3uh",
+  "urlHash": "6568c5106e69491b",
+  "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+  "sourceName": "Hacker News Front Page",
+  "title": "We Are All Playable Characters",
+  "summary": "Article URL: https://asteriskmag.com/issues/16/we-are-all-playable-characters Comments URL: https://news.ycombinator.com/item?id=50820041 Points: 8 # Comments: 1",
+  "pubDate": "2026-12-09T08:25:08.000Z",
+  "decidedAt": "2026-12-09T10:31:24.125Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Essay titled 'We Are All Playable Characters' from Asterisk Magazine with no named model release, research artifact, business event, policy action, or OSS tool. No rule conditions are met.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://asteriskmag.com/issues/16/we-are-all-playable-characters Comments URL: https://news.ycombinator.com/item?id=50820041 Points: 8 # Comments: 1",
+    "summaryChars": 161,
+    "summarySource": "summary",
+    "link": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+    "linkHost": "asteriskmag.com",
+    "pubDate": "2026-12-09T08:25:08.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
