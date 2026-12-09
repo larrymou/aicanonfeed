@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796812273074-i7b3uh",
+  "urlHash": "e6a936e0a1088186",
+  "url": "https://daemonless.io/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+  "summary": "Article URL: https://daemonless.io/ Comments URL: https://news.ycombinator.com/item?id=50818260 Points: 58 # Comments: 5",
+  "pubDate": "2026-12-09T04:05:02.000Z",
+  "decidedAt": "2026-12-09T10:31:24.125Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports FreeBSD OCI container images (Daemonless.io); it is not an AI model release, research result, AI industry business event, policy action, or open-source AI tooling, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://daemonless.io/ Comments URL: https://news.ycombinator.com/item?id=50818260 Points: 58 # Comments: 5",
+    "summaryChars": 120,
+    "summarySource": "summary",
+    "link": "https://daemonless.io/",
+    "linkHost": "daemonless.io",
+    "pubDate": "2026-12-09T04:05:02.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
