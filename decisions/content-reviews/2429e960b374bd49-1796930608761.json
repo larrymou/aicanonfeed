@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796930547873-umiclw",
+  "urlHash": "2429e960b374bd49",
+  "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+  "sourceName": "Wired AI",
+  "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+  "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+  "pubDate": "2026-12-10T18:38:50.000Z",
+  "decidedAt": "2026-12-10T19:22:37.824Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Wired commentary/opinion piece on risks of machine-only language; no named model release, no research artifact, no business event, no policy action, no OSS tool. No active rule covers commentary alone.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+    "summaryChars": 94,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-10T18:38:50.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
