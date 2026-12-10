@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796930547873-umiclw",
+  "urlHash": "c50225617a27a9be",
+  "url": "https://arxiv.org/abs/2612.13814",
+  "sourceName": "arXiv cs.AI",
+  "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+  "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a",
+  "pubDate": "2026-12-10T05:00:00.000Z",
+  "decidedAt": "2026-12-10T19:22:37.824Z",
+  "include": true,
+  "categoryId": "research",
+  "matchedRuleId": "2-1",
+  "reason": "arXiv preprint (2612.13814) announcing SDGym, a new benchmark for generative relational models evaluating synthetic data quality and runtime; links to the original paper on arxiv.org, matching the new research results rule.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://arxiv.org/abs/2612.13814",
+    "linkHost": "arxiv.org",
+    "pubDate": "2026-12-10T05:00:00.000Z",
+    "sourceName": "arXiv cs.AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
