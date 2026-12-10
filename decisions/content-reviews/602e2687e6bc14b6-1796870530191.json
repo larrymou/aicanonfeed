@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796870434954-h0hwgi",
+  "urlHash": "602e2687e6bc14b6",
+  "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+  "sourceName": "Ars Technica AI",
+  "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+  "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+  "pubDate": "2026-12-09T21:15:28.000Z",
+  "decidedAt": "2026-12-10T02:40:42.932Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Criminal smuggling case coverage (alleged Nvidia chip diversion to China). No model release, research artifact, business event (financing/M&A/partnership/product launch), new law/regulation/policy announcement, or OSS tool; no rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+    "summaryChars": 80,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-09T21:15:28.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
