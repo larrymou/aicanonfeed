@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796930547873-umiclw",
+  "urlHash": "446eb411de6aa7c5",
+  "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+  "sourceName": "Ars Technica AI",
+  "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+  "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+  "pubDate": "2026-12-10T17:25:57.000Z",
+  "decidedAt": "2026-12-10T19:22:37.824Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Names Gemini and an upgrade, but the link is an Ars Technica article, not an official owner page. The article author is not observed, so the media-article condition cannot be met; the upgrade also is not shown to be a major version or new capability.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "pubDate",
+    "linked_page_author"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+    "summaryChars": 77,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-10T17:25:57.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
