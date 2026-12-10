@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796870434954-h0hwgi",
+  "urlHash": "943c5e21e1fbae6d",
+  "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+  "sourceName": "TechCrunch AI",
+  "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+  "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+  "pubDate": "2026-12-09T21:17:22.000Z",
+  "decidedAt": "2026-12-10T02:40:42.932Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "summaryChars": 116,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-09T21:17:22.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
