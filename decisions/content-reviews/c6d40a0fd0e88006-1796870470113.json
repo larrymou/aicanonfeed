@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796870434954-h0hwgi",
+  "urlHash": "c6d40a0fd0e88006",
+  "url": "https://canaryfile.com",
+  "sourceName": "Hacker News Front Page",
+  "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+  "summary": "For the curious and the paranoid. Encrypted on your device with AES-256-GCM. Hybrid ML-KEM + X25519 protects the file key. Comments URL: https://news.ycombinator.com/item?id=50831784 Points: 9 # Comments: 2",
+  "pubDate": "2026-12-10T00:56:54.000Z",
+  "decidedAt": "2026-12-10T02:40:42.932Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Show HN for a post-quantum encrypted file-sending app; it is not an AI model release, research artifact, industry business event, policy action, or open-source AI tool, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "For the curious and the paranoid. Encrypted on your device with AES-256-GCM. Hybrid ML-KEM + X25519 protects the file key. Comments URL: https://news.ycombinator.com/item?id=50831784 Points: 9 # Comments: 2",
+    "summaryChars": 206,
+    "summarySource": "summary",
+    "link": "https://canaryfile.com",
+    "linkHost": "canaryfile.com",
+    "pubDate": "2026-12-10T00:56:54.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
