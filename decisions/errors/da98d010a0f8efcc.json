@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796930547873-umiclw",
+  "urlHash": "da98d010a0f8efcc",
+  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "sourceName": "Google AI Blog",
+  "title": "Search Live adds new visual responses for your voice conversations.",
+  "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+  "pubDate": "2026-12-10T17:00:00.000Z",
+  "decidedAt": "2026-12-10T19:22:37.824Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "summaryChars": 97,
+    "summarySource": "summary",
+    "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "linkHost": "blog.google",
+    "pubDate": "2026-12-10T17:00:00.000Z",
+    "sourceName": "Google AI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
