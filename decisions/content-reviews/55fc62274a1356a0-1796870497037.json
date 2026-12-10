@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796870434954-h0hwgi",
+  "urlHash": "55fc62274a1356a0",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+  "sourceName": "The Verge AI",
+  "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+  "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protecti",
+  "pubDate": "2026-12-09T23:19:04.000Z",
+  "decidedAt": "2026-12-10T02:40:42.932Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "ChatGPT safety interventions are a product/trust feature update, not a named model release, new capability, research artifact, business event, policy action, or OSS tool. No official owner link or named author/date either.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protecti",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-09T23:19:04.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
