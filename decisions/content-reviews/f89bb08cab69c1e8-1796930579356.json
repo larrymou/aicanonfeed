@@ -1,0 +1,42 @@
+{
+  "runId": "run-1796930547873-umiclw",
+  "urlHash": "f89bb08cab69c1e8",
+  "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+  "sourceName": "Hacker News Front Page",
+  "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+  "summary": "Article URL: https://maccus.fr/en/deepseek-ipo-250-billion/ Comments URL: https://news.ycombinator.com/item?id=50842707 Points: 20 # Comments: 1",
+  "pubDate": "2026-12-10T19:11:45.000Z",
+  "decidedAt": "2026-12-10T19:22:37.824Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title describes an AI industry financing event (DeepSeek seeking a $250B valuation in a Shanghai IPO), which fits rule 3-1, but the only link is to maccus.fr, an unverified host with no observed author or official/deal announcement, so 'reputable media report' cannot be confirmed from Content.",
+  "evidenceStatus": "needs_verification",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://maccus.fr/en/deepseek-ipo-250-billion/ Comments URL: https://news.ycombinator.com/item?id=50842707 Points: 20 # Comments: 1",
+    "summaryChars": 144,
+    "summarySource": "summary",
+    "link": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+    "linkHost": "maccus.fr",
+    "pubDate": "2026-12-10T19:11:45.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
