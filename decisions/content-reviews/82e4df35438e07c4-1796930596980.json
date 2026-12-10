@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796930547873-umiclw",
+  "urlHash": "82e4df35438e07c4",
+  "url": "https://www.techmeme.com/261210/p39#a261210p39",
+  "sourceName": "Techmeme",
+  "title": "Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code (Reuters)",
+  "summary": "Reuters: Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code — The Air Force has locked down its flagship software delivery platform, Platform One, after an AI firm discover",
+  "pubDate": "2026-12-10T18:50:01.000Z",
+  "decidedAt": "2026-12-10T19:22:37.824Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Air Force restricting access to its Platform One software delivery platform over alleged Chinese-made code is a security/procurement action, not a model release, research artifact, business event, policy/regulation action, or OSS tool launch. Link is a Techmeme aggregator, no official source.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Reuters: Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code — The Air Force has locked down its flagship software delivery platform, Platform One, after an AI firm discover",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261210/p39#a261210p39",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-10T18:50:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
