@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796870434954-h0hwgi",
+  "urlHash": "854e09d91e945db5",
+  "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+  "sourceName": "Wired AI",
+  "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+  "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+  "pubDate": "2026-12-09T19:45:00.000Z",
+  "decidedAt": "2026-12-10T02:40:42.932Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Wired profile/commentary on Tom Gruber and AI shopping agents; no new model release, research artifact, business event, policy action, or OSS tool launch with an official owner link.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+    "summaryChars": 167,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-09T19:45:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
