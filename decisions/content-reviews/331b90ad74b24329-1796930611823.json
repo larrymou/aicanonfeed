@@ -1,0 +1,40 @@
+{
+  "runId": "run-1796930547873-umiclw",
+  "urlHash": "331b90ad74b24329",
+  "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+  "sourceName": "Hacker News Front Page",
+  "title": "Private equity is making pet care worse, vets and owners say",
+  "summary": "Article URL: https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care Comments URL: https://news.ycombinator.com/item?id=50842022 Points: 185 # Comments: 132",
+  "pubDate": "2026-12-10T18:25:25.000Z",
+  "decidedAt": "2026-12-10T19:22:37.824Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is about private equity in veterinary pet care; no AI model release, research, industry AI business event, policy action, or open-source AI tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care Comments URL: https://news.ycombinator.com/item?id=50842022 Points: 185 # Comments: 132",
+    "summaryChars": 177,
+    "summarySource": "summary",
+    "link": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+    "linkHost": "www.berkeleyside.org",
+    "pubDate": "2026-12-10T18:25:25.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
