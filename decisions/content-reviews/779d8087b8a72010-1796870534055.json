@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796870434954-h0hwgi",
+  "urlHash": "779d8087b8a72010",
+  "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+  "sourceName": "Wired AI",
+  "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+  "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+  "pubDate": "2026-12-09T21:00:00.000Z",
+  "decidedAt": "2026-12-10T02:40:42.932Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Wired report on water/energy costs of OpenAI usage. No named model release, no research artifact, no business event (financing/M&A/partnership/revenue), no policy action, no OSS tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+    "summaryChars": 133,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-09T21:00:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
