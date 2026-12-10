@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796930547873-umiclw",
+  "urlHash": "6aa30f785d4a7dc8",
+  "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+  "sourceName": "Google DeepMind Blog",
+  "title": "Accurate, robust transcription for real-world audio",
+  "summary": "Accurate, robust transcription for real-world audio",
+  "pubDate": "2026-12-10T17:06:40.000Z",
+  "decidedAt": "2026-12-10T19:22:37.824Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title/summary only state a generic transcription capability with no named model or model line, so rule 1-1's named-model condition is unmet; no research artifact, business event, policy action, or OSS tool is described.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Accurate, robust transcription for real-world audio",
+    "summaryChars": 51,
+    "summarySource": "title_fallback",
+    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "linkHost": "deepmind.google",
+    "pubDate": "2026-12-10T17:06:40.000Z",
+    "sourceName": "Google DeepMind Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
