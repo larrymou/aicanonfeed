@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796870434954-h0hwgi",
+  "urlHash": "ac12b21fdd21dc81",
+  "url": "https://www.techmeme.com/261209/p51#a261209p51",
+  "sourceName": "Techmeme",
+  "title": "OpenAI says it's testing, with a small group, the ability for its Dots agents to place outbound phone calls on users' behalf; the agents disclose they're AI (Natalie Lung/Bloomberg)",
+  "summary": "Natalie Lung / Bloomberg: OpenAI says it's testing, with a small group, the ability for its Dots agents to place outbound phone calls on users' behalf; the agents disclose they're AI — OpenAI is testing a feature that would let its artificial intelligence agent, Dots, place outbo",
+  "pubDate": "2026-12-09T23:30:01.000Z",
+  "decidedAt": "2026-12-10T02:40:42.932Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Media-only coverage of OpenAI's Dots agent outbound-call capability test, reported via Techmeme/Bloomberg, with no official OpenAI announcement link. Group 1 is unavailable (no owner-site link, no full authored article at linkHost), so this product news falls under industry rule 3-1.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "pubDate",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Natalie Lung / Bloomberg: OpenAI says it's testing, with a small group, the ability for its Dots agents to place outbound phone calls on users' behalf; the agents disclose they're AI — OpenAI is testing a feature that would let its artificial intelligence agent, Dots, place outbo",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261209/p51#a261209p51",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-09T23:30:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
