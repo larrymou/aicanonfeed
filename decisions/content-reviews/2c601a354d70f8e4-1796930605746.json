@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796930547873-umiclw",
+  "urlHash": "2c601a354d70f8e4",
+  "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+  "sourceName": "Hacker News Front Page",
+  "title": "CSS Wrapped 2026",
+  "summary": "Article URL: https://developer.chrome.com/blog/css-wrapped-2026 Comments URL: https://news.ycombinator.com/item?id=50842243 Points: 11 # Comments: 2",
+  "pubDate": "2026-12-10T18:42:38.000Z",
+  "decidedAt": "2026-12-10T19:22:37.824Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "CSS Wrapped 2026 is a Chrome blog roundup of CSS/web platform features, not an AI model release, AI research paper/benchmark, AI business event, AI policy action, or open-source AI tooling. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://developer.chrome.com/blog/css-wrapped-2026 Comments URL: https://news.ycombinator.com/item?id=50842243 Points: 11 # Comments: 2",
+    "summaryChars": 148,
+    "summarySource": "summary",
+    "link": "https://developer.chrome.com/blog/css-wrapped-2026",
+    "linkHost": "developer.chrome.com",
+    "pubDate": "2026-12-10T18:42:38.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
