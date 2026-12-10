@@ -1,0 +1,37 @@
+{
+  "runId": "run-1796870434954-h0hwgi",
+  "urlHash": "157522e8de9b10b3",
+  "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+  "summary": "Article URL: https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/ Comments URL: https://news.ycombinator.com/item?id=50831621 Points: 31 # Comments: 10",
+  "pubDate": "2026-12-10T00:38:34.000Z",
+  "decidedAt": "2026-12-10T02:40:42.932Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/ Comments URL: https://news.ycombinator.com/item?id=50831621 Points: 31 # Comments: 10",
+    "summaryChars": 208,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-10T00:38:34.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
