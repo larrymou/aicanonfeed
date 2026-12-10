@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796930547873-umiclw",
+  "urlHash": "b2c90614b5e44038",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "sourceName": "Google AI Blog",
+  "title": "Playground is expanding to more countries and languages around the world.",
+  "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+  "pubDate": "2026-12-10T17:00:00.000Z",
+  "decidedAt": "2026-12-10T19:22:37.824Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a geographic/language expansion of an existing consumer product (Playground), not a named model release, research artifact, business deal/launch, policy action, or open-source tooling release. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "summaryChars": 133,
+    "summarySource": "summary",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "linkHost": "blog.google",
+    "pubDate": "2026-12-10T17:00:00.000Z",
+    "sourceName": "Google AI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
