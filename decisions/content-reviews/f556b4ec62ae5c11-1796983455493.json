@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796983298236-0kh4ki",
+  "urlHash": "f556b4ec62ae5c11",
+  "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+  "sourceName": "TechCrunch AI",
+  "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+  "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+  "pubDate": "2026-12-10T21:20:03.000Z",
+  "decidedAt": "2026-12-11T10:01:47.469Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item covers Jensen Huang's congressional testimony about preventing Nvidia chip diversion — no named model release, no research artifact, no financing/M&A/partnership/product launch, and no new law or regulatory action. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+    "summaryChars": 77,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-10T21:20:03.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
