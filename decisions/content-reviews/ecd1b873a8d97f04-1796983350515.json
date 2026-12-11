@@ -1,0 +1,43 @@
+{
+  "runId": "run-1796983298236-0kh4ki",
+  "urlHash": "ecd1b873a8d97f04",
+  "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+  "sourceName": "Hacker News Front Page",
+  "title": "Is your son an open source AI hacker?",
+  "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 423 # Comments: 86",
+  "pubDate": "2026-12-11T05:00:21.000Z",
+  "decidedAt": "2026-12-11T10:01:47.469Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "HN post links to a security document, not a model release, research paper/benchmark, industry business event, policy action, or OSS tool/framework announcement. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 423 # Comments: 86",
+    "summaryChars": 150,
+    "summarySource": "summary",
+    "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "linkHost": "trustmebrocertificateauthority.com",
+    "pubDate": "2026-12-11T05:00:21.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
