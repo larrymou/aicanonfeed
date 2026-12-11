@@ -1,0 +1,41 @@
+{
+  "runId": "run-1796983298236-0kh4ki",
+  "urlHash": "8d98f16033bd25db",
+  "url": "https://www.techmeme.com/261211/p1#a261211p1",
+  "sourceName": "Techmeme",
+  "title": "The US House adds the STOP CSAM Act to the must-pass National Defense Authorization Act, potentially forcing cloud services to scan encrypted files and images (Matthew Green/@matthew_d_green)",
+  "summary": "Matthew Green / @matthew_d_green: The US House adds the STOP CSAM Act to the must-pass National Defense Authorization Act, potentially forcing cloud services to scan encrypted files and images — I realize everyone has bigger things to worry about right now. But while everyone was",
+  "pubDate": "2026-12-11T05:40:02.000Z",
+  "decidedAt": "2026-12-11T10:01:47.469Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a general encryption/CSAM legislative item (STOP CSAM Act added to NDAA), not AI policy, research, model release, industry business event, or OSS tooling; link is a Techmeme aggregation of a social post, not an official document or reputable report.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Matthew Green / @matthew_d_green: The US House adds the STOP CSAM Act to the must-pass National Defense Authorization Act, potentially forcing cloud services to scan encrypted files and images — I realize everyone has bigger things to worry about right now. But while everyone was",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261211/p1#a261211p1",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-11T05:40:02.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
