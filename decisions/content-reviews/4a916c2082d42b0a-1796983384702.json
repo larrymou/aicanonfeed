@@ -1,0 +1,40 @@
+{
+  "runId": "run-1796983298236-0kh4ki",
+  "urlHash": "4a916c2082d42b0a",
+  "url": "https://www.techmeme.com/261210/p55#a261210p55",
+  "sourceName": "Techmeme",
+  "title": "Rowan says it is pausing work on its Texas data center, part of a $4.2B buildout leased to a major US tech firm, while a state-ordered audit delays grid hookup (Naureen S Malik/Bloomberg)",
+  "summary": "Naureen S Malik / Bloomberg: Rowan says it is pausing work on its Texas data center, part of a $4.2B buildout leased to a major US tech firm, while a state-ordered audit delays grid hookup — Rowan Digital Infrastructure Pty is pausing work on a 400-megawatt data center in Texas, ",
+  "pubDate": "2026-12-11T02:45:01.000Z",
+  "decidedAt": "2026-12-11T10:01:47.469Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Data center construction pause tied to a state-ordered grid audit is infrastructure/regulatory-adjacent news, not a model release, research artifact, enumerated industry business event (financing, M&A, partnership, market data, non-model product launch), policy action, or OSS tool. No rule covers it",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Naureen S Malik / Bloomberg: Rowan says it is pausing work on its Texas data center, part of a $4.2B buildout leased to a major US tech firm, while a state-ordered audit delays grid hookup — Rowan Digital Infrastructure Pty is pausing work on a 400-megawatt data center in Texas, ",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261210/p55#a261210p55",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-11T02:45:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
