@@ -1,0 +1,43 @@
+{
+  "runId": "run-1797053468880-5cb8q6",
+  "urlHash": "c7e5fbfad4d2aeee",
+  "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+  "sourceName": "Ollama releases",
+  "title": "v0.40.22",
+  "summary": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocess",
+  "pubDate": "2026-12-11T15:53:01.000Z",
+  "decidedAt": "2026-12-12T05:31:17.546Z",
+  "include": true,
+  "categoryId": "tools-oss",
+  "matchedRuleId": "5-1",
+  "reason": "GitHub release of Ollama, an open-source local LLM runtime, announcing a framework update (MLX runtime conversation paging) with a link to the repository release page, matching rule 5-1.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocess",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-11T15:53:01.000Z",
+    "sourceName": "Ollama releases",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
