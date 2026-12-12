@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797053468880-5cb8q6",
+  "urlHash": "e81222d1930030d5",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "sourceName": "OpenAI Blog",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+  "pubDate": "2026-12-11T00:00:00.000Z",
+  "decidedAt": "2026-12-12T05:31:17.546Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Customer case study about Mozilla using GPT-6 Cyber. No model release/version/capability announcement (R1-1 fails), no research artifact (2-1), no financing/M&A/partnership/revenue/product launch (3-1), no policy action, no OSS tool release. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "summaryChars": 175,
+    "summarySource": "summary",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-11T00:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
