@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797119480362-9cv022",
+  "urlHash": "ec696392d802cf5e",
+  "url": "https://math.mit.edu/~drew/erh/",
+  "sourceName": "Hacker News Front Page",
+  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+  "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 19 # Comments: 1",
+  "pubDate": "2026-12-12T22:48:46.000Z",
+  "decidedAt": "2026-12-12T23:51:29.338Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a mathematics result (Extended Riemann Hypothesis proof verified in Lean) hosted on math.mit.edu. No AI model release, AI research artifact, business event, policy action, or AI OSS tool is announced, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 19 # Comments: 1",
+    "summaryChars": 129,
+    "summarySource": "summary",
+    "link": "https://math.mit.edu/~drew/erh/",
+    "linkHost": "math.mit.edu",
+    "pubDate": "2026-12-12T22:48:46.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
