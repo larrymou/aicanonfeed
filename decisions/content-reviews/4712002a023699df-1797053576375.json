@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797053468880-5cb8q6",
+  "urlHash": "4712002a023699df",
+  "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+  "sourceName": "IEEE Spectrum AI",
+  "title": "Humans Have Rights. Machines Do Not",
+  "summary": "This story was originally published by Tech Policy Press. Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company ",
+  "pubDate": "2026-12-11T13:06:01.000Z",
+  "decidedAt": "2026-12-12T05:31:17.546Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Commentary essay on human vs. machine rights and a chatbot lawsuit; no model release, research artifact, business event, official policy action, or OSS tool. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "This story was originally published by Tech Policy Press. Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company ",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://spectrum.ieee.org/human-vs-machine-rights",
+    "linkHost": "spectrum.ieee.org",
+    "pubDate": "2026-12-11T13:06:01.000Z",
+    "sourceName": "IEEE Spectrum AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
