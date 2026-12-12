@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797053468880-5cb8q6",
+  "urlHash": "34c9d7b5e73b0d86",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "sourceName": "Google DeepMind Blog",
+  "title": "Easing power grid congestion",
+  "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+  "pubDate": "2026-12-11T14:59:34.000Z",
+  "decidedAt": "2026-12-12T05:31:17.546Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Blog post about CANOS-PST/CANOS-Switch easing grid congestion, but Content does not establish an AI model release (no model name/version/capability launch), no research artifact, no business event (financing/M&A/partnership/market data), no policy action, and no open-source tooling announcement.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "summaryChars": 93,
+    "summarySource": "summary",
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "linkHost": "deepmind.google",
+    "pubDate": "2026-12-11T14:59:34.000Z",
+    "sourceName": "Google DeepMind Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
