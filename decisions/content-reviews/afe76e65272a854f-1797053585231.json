@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797053468880-5cb8q6",
+  "urlHash": "afe76e65272a854f",
+  "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+  "sourceName": "The Verge AI",
+  "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+  "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI",
+  "pubDate": "2026-12-11T13:00:00.000Z",
+  "decidedAt": "2026-12-12T05:31:17.546Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a senator's stated intentions to scrutinize AI via committee power, not an enacted law, executive order, regulatory enforcement, or official policy announcement. No concrete policy action is described, so rule 4-1's policy-action condition is unmet.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-11T13:00:00.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
