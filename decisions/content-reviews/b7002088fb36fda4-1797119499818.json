@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797119480362-9cv022",
+  "urlHash": "b7002088fb36fda4",
+  "url": "https://github.com/jthwho/bmds",
+  "sourceName": "Hacker News Front Page",
+  "title": "BMDS – Bare Metal Do Stuff",
+  "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 10 # Comments: 2",
+  "pubDate": "2026-12-12T22:17:45.000Z",
+  "decidedAt": "2026-12-12T23:51:29.338Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title and summary describe a GitHub repo 'BMDS – Bare Metal Do Stuff' with no evidence it is an AI tool, framework, or research artifact; no rule condition is established from the observed Content.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 10 # Comments: 2",
+    "summaryChars": 128,
+    "summarySource": "summary",
+    "link": "https://github.com/jthwho/bmds",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-12T22:17:45.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
