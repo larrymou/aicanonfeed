@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797119480362-9cv022",
+  "urlHash": "275c095c9d741d5e",
+  "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+  "sourceName": "IEEE Spectrum AI",
+  "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+  "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. E",
+  "pubDate": "2026-12-12T14:00:01.000Z",
+  "decidedAt": "2026-12-12T23:51:29.338Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "IEEE Spectrum feature on chip-origin forensics for open-weight models links only to a media article, not an original paper, official model release, policy document, or company/deal announcement. No rule's required artifact is established, so reject.",
+  "evidenceStatus": "needs_verification",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. E",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+    "linkHost": "spectrum.ieee.org",
+    "pubDate": "2026-12-12T14:00:01.000Z",
+    "sourceName": "IEEE Spectrum AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
