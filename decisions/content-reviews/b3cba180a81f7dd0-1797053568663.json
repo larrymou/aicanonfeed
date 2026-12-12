@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797053468880-5cb8q6",
+  "urlHash": "b3cba180a81f7dd0",
+  "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+  "sourceName": "The Verge AI",
+  "title": "The minimalist phones are starting to figure it out",
+  "summary": "The Light Phone III is one of the phones finding a way to be everything we need, without being a smartphone. | Photo: David Pierce / The Verge For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone,",
+  "pubDate": "2026-12-11T15:00:00.000Z",
+  "decidedAt": "2026-12-12T05:31:17.546Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Consumer gadget piece about minimalist phones (Light Phone III); no AI model release, research artifact, AI business event, policy action, or open-source AI tool, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The Light Phone III is one of the phones finding a way to be everything we need, without being a smartphone. | Photo: David Pierce / The Verge For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone,",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-11T15:00:00.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
