@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797053468880-5cb8q6",
+  "urlHash": "2260d27773aedc98",
+  "url": "https://eraofai.org/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+  "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 31 # Comments: 12",
+  "pubDate": "2026-12-12T01:34:36.000Z",
+  "decidedAt": "2026-12-12T05:31:17.546Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Show HN link to an educational AI history timeline website. It is not a named model release, research paper/preprint/benchmark, industry business event, policy action, or open-source library/framework/developer tool release.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 31 # Comments: 12",
+    "summaryChars": 119,
+    "summarySource": "summary",
+    "link": "https://eraofai.org/",
+    "linkHost": "eraofai.org",
+    "pubDate": "2026-12-12T01:34:36.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
