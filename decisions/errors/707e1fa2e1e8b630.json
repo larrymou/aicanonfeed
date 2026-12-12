@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797053468880-5cb8q6",
+  "urlHash": "707e1fa2e1e8b630",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+  "sourceName": "AWS Machine Learning Blog",
+  "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+  "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how",
+  "pubDate": "2026-12-11T16:12:47.000Z",
+  "decidedAt": "2026-12-12T05:31:17.546Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+    "linkHost": "aws.amazon.com",
+    "pubDate": "2026-12-11T16:12:47.000Z",
+    "sourceName": "AWS Machine Learning Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
