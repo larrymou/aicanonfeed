@@ -1,0 +1,43 @@
+{
+  "runId": "run-1797165212688-nw3si4",
+  "urlHash": "a6126056e5388ab9",
+  "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+  "sourceName": "Wired AI",
+  "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+  "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+  "pubDate": "2026-12-13T11:30:00.000Z",
+  "decidedAt": "2026-12-13T12:33:42.799Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Review of Google's Nano Banana 3 names a model, but the link is a Wired story, not an official Google announcement. As a non-owner article it needs a named author; linked_page_author is not observed, so the evidence link condition of rule 1-1 is unmet.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "link",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+    "summaryChars": 183,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-13T11:30:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
