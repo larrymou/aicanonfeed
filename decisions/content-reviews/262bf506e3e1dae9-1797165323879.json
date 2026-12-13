@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797165212688-nw3si4",
+  "urlHash": "262bf506e3e1dae9",
+  "url": "https://openai.com/policies/au-privacy-information",
+  "sourceName": "OpenAI Blog",
+  "title": "Additional privacy information for Australian users",
+  "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+  "pubDate": "2026-12-10T12:00:00.000Z",
+  "decidedAt": "2026-12-13T12:33:42.799Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "A company privacy notice for Australian users is not a model release, research result, industry business event, government policy action, or open-source tool release. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "summary",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "summaryChars": 132,
+    "summarySource": "summary",
+    "link": "https://openai.com/policies/au-privacy-information",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-10T12:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
