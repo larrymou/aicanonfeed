@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797165212688-nw3si4",
+  "urlHash": "cf030aa2cfc26279",
+  "url": "https://openai.com/index/honoring-human-rights-defenders",
+  "sourceName": "OpenAI Blog",
+  "title": "Honoring human rights defenders",
+  "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+  "pubDate": "2026-12-10T14:00:00.000Z",
+  "decidedAt": "2026-12-13T12:33:42.799Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a Human Rights Day resource/awareness post about account security and data management; it announces no model, research artifact, business event, policy action, or open-source tool, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "summaryChars": 151,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/honoring-human-rights-defenders",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-10T14:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
