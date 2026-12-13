@@ -1,0 +1,44 @@
+{
+  "runId": "run-1797165212688-nw3si4",
+  "urlHash": "9213ff37cc2c8a1e",
+  "url": "https://www.techmeme.com/261213/p11#a261213p11",
+  "sourceName": "Techmeme",
+  "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
+  "summary": "Financial Times: A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% — Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+  "pubDate": "2026-12-13T09:35:05.000Z",
+  "decidedAt": "2026-12-13T12:33:42.799Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Reports AI-driven market data: cybersecurity stock index up 50% YTD with named gainers, attributed to Financial Times coverage via Techmeme, a reputable media source for market/revenue data.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Financial Times: A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% — Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+    "summaryChars": 278,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261213/p11#a261213p11",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-13T09:35:05.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
