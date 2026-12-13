@@ -1,18 +1,22 @@
 {
-  "runId": "run-1797119480362-9cv022",
+  "runId": "run-1797165212688-nw3si4",
   "urlHash": "94a108ebadd60b77",
   "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
   "sourceName": "AWS Machine Learning Blog",
   "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
   "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
   "pubDate": "2026-12-10T18:52:09.000Z",
-  "decidedAt": "2026-12-12T23:51:29.338Z",
+  "decidedAt": "2026-12-13T12:33:42.799Z",
   "include": false,
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "reason": "SageMaker AI integration with Glue Data Catalog/AWS Context is a product feature/integration update, not a named model release, research artifact, policy action, OSS tool, or business event (financing, M&A, partnership, market data); no rule covers it.",
   "evidenceStatus": "insufficient",
-  "evidenceCitations": [],
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
   "observedEvidence": {
     "titlePresent": true,
     "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
