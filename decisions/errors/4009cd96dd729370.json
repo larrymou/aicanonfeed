@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797228762576-omtxb3",
+  "urlHash": "4009cd96dd729370",
+  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "sourceName": "OpenAI Blog",
+  "title": "Reconstructing molecular structures with AI",
+  "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+  "pubDate": "2026-12-10T08:00:00.000Z",
+  "decidedAt": "2026-12-14T06:13:13.973Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R2)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "summaryChars": 159,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-10T08:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
