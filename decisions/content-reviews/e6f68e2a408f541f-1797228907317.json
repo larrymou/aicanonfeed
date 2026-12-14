@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797228762576-omtxb3",
+  "urlHash": "e6f68e2a408f541f",
+  "url": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
+  "sourceName": "IEEE Spectrum AI",
+  "title": "AI Feature Films Test the Limits of Model Consistency",
+  "summary": "ByteDance’s video AI model could conjure a 1960s Liverpool street. It could not do a Scouse accent. So Jenny Krakovsky performed every role in her AI-generated feature-length Liverpool crime caper herself. She isn’t from Liverpool, but she grew up around a Scouser and has the acc",
+  "pubDate": "2026-12-09T16:33:29.000Z",
+  "decidedAt": "2026-12-14T06:13:13.973Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Feature/commentary piece on using video models (Seedance, Sora) to make films. No model release announcement or official owner link, no research artifact, no business event, policy action, or OSS tool release; no rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "ByteDance’s video AI model could conjure a 1960s Liverpool street. It could not do a Scouse accent. So Jenny Krakovsky performed every role in her AI-generated feature-length Liverpool crime caper herself. She isn’t from Liverpool, but she grew up around a Scouser and has the acc",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
+    "linkHost": "spectrum.ieee.org",
+    "pubDate": "2026-12-09T16:33:29.000Z",
+    "sourceName": "IEEE Spectrum AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
