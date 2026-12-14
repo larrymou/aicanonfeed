@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797228762576-omtxb3",
+  "urlHash": "7d9bd49f7a3238b9",
+  "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+  "sourceName": "TechCrunch AI",
+  "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+  "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+  "pubDate": "2026-12-13T21:51:05.000Z",
+  "decidedAt": "2026-12-14T06:13:13.973Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Rumor/roadmap piece about Apple hardware (smart glasses, iPhones); no named AI model, research artifact, AI business event, policy action, or open-source tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "summaryChars": 85,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-13T21:51:05.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
