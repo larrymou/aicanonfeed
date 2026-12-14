@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797228762576-omtxb3",
+  "urlHash": "176e607d8c9377f5",
+  "url": "https://tortillagit.org",
+  "sourceName": "Hacker News Front Page",
+  "title": "TortillaGit: TortoiseGit for Everyone!",
+  "summary": "Article URL: https://tortillagit.org Comments URL: https://news.ycombinator.com/item?id=50885546 Points: 10 # Comments: 13",
+  "pubDate": "2026-12-14T05:10:43.000Z",
+  "decidedAt": "2026-12-14T06:13:13.973Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "TortillaGit appears to be a Git GUI client, not an AI model, research result, AI industry event, policy action, or AI open-source tool. No active rule covers this non-AI developer tool.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://tortillagit.org Comments URL: https://news.ycombinator.com/item?id=50885546 Points: 10 # Comments: 13",
+    "summaryChars": 122,
+    "summarySource": "summary",
+    "link": "https://tortillagit.org",
+    "linkHost": "tortillagit.org",
+    "pubDate": "2026-12-14T05:10:43.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
