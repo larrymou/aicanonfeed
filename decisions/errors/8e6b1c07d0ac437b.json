@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797228762576-omtxb3",
+  "urlHash": "8e6b1c07d0ac437b",
+  "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "sourceName": "OpenAI Blog",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+  "pubDate": "2026-12-09T16:00:00.000Z",
+  "decidedAt": "2026-12-14T06:13:13.973Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3-1)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "summaryChars": 151,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-09T16:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
