@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797228762576-omtxb3",
+  "urlHash": "5880b06939b3e0a4",
+  "url": "https://www.techmeme.com/261214/p2#a261214p2",
+  "sourceName": "Techmeme",
+  "title": "Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET (Bipasha Dey/Reuters)",
+  "summary": "Bipasha Dey / Reuters: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET — Meta Platforms' (META.O) Instagram, Facebook, Muse and WhatsApp were down for thousands of users in the US on Sunday, according ",
+  "pubDate": "2026-12-14T05:35:00.000Z",
+  "decidedAt": "2026-12-14T06:13:13.973Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a service outage of Meta apps (Instagram, Facebook, Muse, WhatsApp). No rule covers outages: not a model release, research artifact, industry business event, policy action, or OSS tool launch.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Bipasha Dey / Reuters: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET — Meta Platforms' (META.O) Instagram, Facebook, Muse and WhatsApp were down for thousands of users in the US on Sunday, according ",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261214/p2#a261214p2",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-14T05:35:00.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
