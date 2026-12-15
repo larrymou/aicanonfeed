@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797309836644-sjgkpr",
+  "urlHash": "07658956d3a44794",
+  "url": "https://openai.com/index/is-insurance-the-answer",
+  "sourceName": "OpenAI Blog",
+  "title": "Is insurance the answer?",
+  "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+  "pubDate": "2026-12-14T18:00:00.000Z",
+  "decidedAt": "2026-12-15T04:44:03.301Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Commentary/essay exploring how insurers could price frontier AI risk; not a model release, research result, industry business event, policy action, or OSS tool launch.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "summaryChars": 145,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/is-insurance-the-answer",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-14T18:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
