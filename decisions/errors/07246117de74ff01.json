@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797309836644-sjgkpr",
+  "urlHash": "07246117de74ff01",
+  "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+  "sourceName": "Wired AI",
+  "title": "Google Takes on Meta’s Muse With Gemini Agent",
+  "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+  "pubDate": "2026-12-14T17:01:57.000Z",
+  "decidedAt": "2026-12-15T04:44:03.301Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R3)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+    "summaryChars": 143,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-14T17:01:57.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
