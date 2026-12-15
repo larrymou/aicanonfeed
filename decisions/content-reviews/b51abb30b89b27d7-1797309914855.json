@@ -1,0 +1,43 @@
+{
+  "runId": "run-1797309836644-sjgkpr",
+  "urlHash": "b51abb30b89b27d7",
+  "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+  "sourceName": "The Verge AI",
+  "title": "Apple’s iOS 27.3 update expands Siri AI",
+  "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with",
+  "pubDate": "2026-12-14T18:32:19.000Z",
+  "decidedAt": "2026-12-15T04:44:03.301Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "No rule covered: iOS 27.3 is an app/OS feature update, not a named model release (27.3 is not N.0 and no major label observed); media link lacks observed author/official owner link; not research, policy, business event, or OSS.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "linked_page_owner_domain",
+    "linked_page_author"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-14T18:32:19.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
