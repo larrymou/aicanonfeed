@@ -1,0 +1,44 @@
+{
+  "runId": "run-1797309836644-sjgkpr",
+  "urlHash": "9400ab4610c7dc8a",
+  "url": "https://www.techmeme.com/261214/p53#a261214p53",
+  "sourceName": "Techmeme",
+  "title": "Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond (Bloomberg)",
+  "summary": "Bloomberg: Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond — Anthropic PBC has agreed to cover part of the interest expense on a $5.25 billion financing for a data center it",
+  "pubDate": "2026-12-14T23:50:14.000Z",
+  "decidedAt": "2026-12-15T04:44:03.301Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Reports an AI industry business/financing event: Anthropic subsidizing interest costs on a $5.25B data center bond financing, sourced from Bloomberg via Techmeme.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Bloomberg: Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond — Anthropic PBC has agreed to cover part of the interest expense on a $5.25 billion financing for a data center it",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261214/p53#a261214p53",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-14T23:50:14.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
