@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797461842313-0s9vh8",
+  "urlHash": "9bb3a6844fb1b5c8",
+  "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+  "sourceName": "Wired AI",
+  "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+  "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+  "pubDate": "2026-12-16T20:45:00.000Z",
+  "decidedAt": "2026-12-16T22:57:33.137Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Commentary/essay on AI agents becoming proactive; no named model release, research artifact, business event, policy action, or OSS tool announced. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+    "summaryChars": 109,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-16T20:45:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
