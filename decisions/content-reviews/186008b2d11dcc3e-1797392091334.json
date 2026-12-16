@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797392058114-b4lv8q",
+  "urlHash": "186008b2d11dcc3e",
+  "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+  "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 37 # Comments: 33",
+  "pubDate": "2026-12-16T01:02:34.000Z",
+  "decidedAt": "2026-12-16T03:34:24.770Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title suggests new AI research findings, but the link is a news feature on simonsfoundation.org; no link to an original paper, preprint, or official research source is observed, so R2's artifact requirement is unmet.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 37 # Comments: 33",
+    "summaryChars": 215,
+    "summarySource": "summary",
+    "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+    "linkHost": "www.simonsfoundation.org",
+    "pubDate": "2026-12-16T01:02:34.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
