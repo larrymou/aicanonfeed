@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797433892172-5ngccn",
+  "urlHash": "4c0036e1229cb19f",
+  "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+  "sourceName": "Ars Technica AI",
+  "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+  "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+  "pubDate": "2026-12-16T12:15:53.000Z",
+  "decidedAt": "2026-12-16T15:11:53.022Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item covers a private lawsuit's sanctions over a litigant's ChatGPT use; no new AI model release, research artifact, industry business event, official policy action, or open-source tool is reported, so no active rule applies.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+    "summaryChars": 59,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-16T12:15:53.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
