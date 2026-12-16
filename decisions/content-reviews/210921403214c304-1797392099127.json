@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797392058114-b4lv8q",
+  "urlHash": "210921403214c304",
+  "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+  "sourceName": "TechCrunch AI",
+  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+  "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+  "pubDate": "2026-12-15T23:48:41.000Z",
+  "decidedAt": "2026-12-16T03:34:24.770Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a cybersecurity incident/outage at Allstate; it is not a model release, research result, AI business event (financing, M&A, partnership, market data, product launch), policy action, or OSS tool, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+    "summaryChars": 150,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-15T23:48:41.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
