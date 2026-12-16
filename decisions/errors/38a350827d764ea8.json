@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797433892172-5ngccn",
+  "urlHash": "38a350827d764ea8",
+  "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1",
+  "sourceName": "Ollama releases",
+  "title": "v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)",
+  "summary": "Score each System One question with a bidirectional Ministral read and Import the decision metadata and trained template for BF16 and mixed NVFP4 checkpoints. Preserve scalar-scaled E4M3 weights as MXFP8 with unit group scales and the original per-tensor multiplier.",
+  "pubDate": "2026-12-16T04:13:44.000Z",
+  "decidedAt": "2026-12-16T15:11:53.022Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R5)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Score each System One question with a bidirectional Ministral read and Import the decision metadata and trained template for BF16 and mixed NVFP4 checkpoints. Preserve scalar-scaled E4M3 weights as MXFP8 with unit group scales and the original per-tensor multiplier.",
+    "summaryChars": 266,
+    "summarySource": "summary",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-16T04:13:44.000Z",
+    "sourceName": "Ollama releases",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
