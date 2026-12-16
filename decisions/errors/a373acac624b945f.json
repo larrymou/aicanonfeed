@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797433892172-5ngccn",
+  "urlHash": "a373acac624b945f",
+  "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+  "sourceName": "vLLM releases",
+  "title": "proto-v0.7.0: vllm-proto 0.7.0",
+  "summary": "Tested against vLLM main at 1735c38 (#74864): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
+  "pubDate": "2026-12-16T07:44:31.000Z",
+  "decidedAt": "2026-12-16T15:11:53.022Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R5)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Tested against vLLM main at 1735c38 (#74864): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
+    "summaryChars": 136,
+    "summarySource": "summary",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-16T07:44:31.000Z",
+    "sourceName": "vLLM releases",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
