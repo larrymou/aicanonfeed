@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797392058114-b4lv8q",
+  "urlHash": "c5aed2515ead2fc7",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "sourceName": "Google AI Blog",
+  "title": "3 things we learned from 60 million AI interactions",
+  "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+  "pubDate": "2026-12-15T14:00:00.000Z",
+  "decidedAt": "2026-12-16T03:34:24.770Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a Google blog post sharing usage insights from ATLAS data on AI interactions; not a model release, research paper/benchmark, business event (financing/partnership/revenue), policy action, or OSS tool.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+    "summaryChars": 137,
+    "summarySource": "summary",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "linkHost": "blog.google",
+    "pubDate": "2026-12-15T14:00:00.000Z",
+    "sourceName": "Google AI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
