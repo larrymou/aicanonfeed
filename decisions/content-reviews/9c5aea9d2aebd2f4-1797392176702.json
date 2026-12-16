@@ -1,0 +1,43 @@
+{
+  "runId": "run-1797392058114-b4lv8q",
+  "urlHash": "9c5aea9d2aebd2f4",
+  "url": "https://arxiv.org/abs/2612.19067",
+  "sourceName": "arXiv cs.AI",
+  "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+  "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants",
+  "pubDate": "2026-12-15T05:00:00.000Z",
+  "decidedAt": "2026-12-16T03:34:24.770Z",
+  "include": true,
+  "categoryId": "research",
+  "matchedRuleId": "2-1",
+  "reason": "arXiv preprint reporting new AI research results (benchmark/environment for AI agents managing shared cloud infrastructure), with a link to the original paper on arxiv.org.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://arxiv.org/abs/2612.19067",
+    "linkHost": "arxiv.org",
+    "pubDate": "2026-12-15T05:00:00.000Z",
+    "sourceName": "arXiv cs.AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
