@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797484439356-wryq1n",
+  "urlHash": "ee3c99e3f30fc9d9",
+  "url": "https://www.techmeme.com/261216/p77#a261216p77",
+  "sourceName": "Techmeme",
+  "title": "Filing: Allstate says it believes AI-driven cyberattacks starting on November 18 led it to take applications offline (Sarah Perez/TechCrunch)",
+  "summary": "Sarah Perez / TechCrunch: Filing: Allstate says it believes AI-driven cyberattacks starting on November 18 led it to take applications offline — After telling employees its massive systems outage was “necessary,” Allstate on Tuesday finally admitted as to why: The company had exp",
+  "pubDate": "2026-12-17T04:15:01.000Z",
+  "decidedAt": "2026-12-17T05:14:31.948Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a cybersecurity incident (AI-driven cyberattacks on Allstate) causing an outage; no model release, research artifact, financing/M&A/partnership/product launch, policy action, or OSS tool is announced, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Sarah Perez / TechCrunch: Filing: Allstate says it believes AI-driven cyberattacks starting on November 18 led it to take applications offline — After telling employees its massive systems outage was “necessary,” Allstate on Tuesday finally admitted as to why: The company had exp",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261216/p77#a261216p77",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-17T04:15:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
