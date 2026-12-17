@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797484439356-wryq1n",
+  "urlHash": "97190e9d67943364",
+  "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+  "sourceName": "Hacker News Front Page",
+  "title": "CU scientists discover first new land mammal from the US in 8 decades",
+  "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 58 # Comments: 5",
+  "pubDate": "2026-12-16T23:45:36.000Z",
+  "decidedAt": "2026-12-17T05:14:31.948Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a zoology/paleontology discovery (new land mammal), not an AI model release, research result, industry event, policy action, or OSS tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 58 # Comments: 5",
+    "summaryChars": 197,
+    "summarySource": "summary",
+    "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+    "linkHost": "www.colorado.edu",
+    "pubDate": "2026-12-16T23:45:36.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
