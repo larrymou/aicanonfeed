@@ -1,18 +1,22 @@
 {
-  "runId": "run-1797519429122-qtjnve",
+  "runId": "run-1797539043168-dtq9d1",
   "urlHash": "3681d10be0013ba1",
   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
   "sourceName": "Google AI Blog",
   "title": "How scientists really use AI, according to new data",
   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
   "pubDate": "2026-12-15T15:00:00.000Z",
-  "decidedAt": "2026-12-17T14:57:18.917Z",
+  "decidedAt": "2026-12-17T20:24:13.754Z",
   "include": false,
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R2-1)",
+  "reason": "No rule matches: no named model release; the item is a research-oriented Google blog post, but the content does not establish a peer-reviewed paper, arXiv preprint, major benchmark release, or other covered artifact.",
   "evidenceStatus": "insufficient",
-  "evidenceCitations": [],
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
   "observedEvidence": {
     "titlePresent": true,
     "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
