@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797484439356-wryq1n",
+  "urlHash": "11fa08c9b1c6bbe0",
+  "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+  "sourceName": "AWS Machine Learning Blog",
+  "title": "Trust in Depth at work: Let agents do more, on your terms",
+  "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside ",
+  "pubDate": "2026-12-16T16:43:51.000Z",
+  "decidedAt": "2026-12-17T05:14:31.948Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "AWS blog post is an explanatory how-to on the Trust in Depth framework and existing services (Greenlight, IAM for agents); no model release, research artifact, industry business event, policy action, or new open-source tool announcement is established.",
+  "evidenceStatus": "needs_verification",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside ",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+    "linkHost": "aws.amazon.com",
+    "pubDate": "2026-12-16T16:43:51.000Z",
+    "sourceName": "AWS Machine Learning Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
