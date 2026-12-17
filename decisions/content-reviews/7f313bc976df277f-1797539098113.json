@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797539043168-dtq9d1",
+  "urlHash": "7f313bc976df277f",
+  "url": "https://mojolang.org/releases/v1.3.0/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Mojo v1.3.0 Release",
+  "summary": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 31 # Comments: 8",
+  "pubDate": "2026-12-17T19:02:31.000Z",
+  "decidedAt": "2026-12-17T20:24:13.754Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title only shows a Mojo v1.3.0 language release on mojolang.org. No named AI model, research artifact, business event, policy action, or confirmed open-source AI tool/developer resource is established from the Content.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "pubDate"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 31 # Comments: 8",
+    "summaryChars": 135,
+    "summarySource": "summary",
+    "link": "https://mojolang.org/releases/v1.3.0/",
+    "linkHost": "mojolang.org",
+    "pubDate": "2026-12-17T19:02:31.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
