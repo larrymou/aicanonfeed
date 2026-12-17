@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797519429122-qtjnve",
+  "urlHash": "69620c192843ae7c",
+  "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+  "sourceName": "Wired AI",
+  "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+  "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+  "pubDate": "2026-12-17T10:00:00.000Z",
+  "decidedAt": "2026-12-17T14:57:18.917Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Feature/commentary on therapists using AI in couples therapy; no named model release, research artifact, industry business event, policy action, or OSS tool.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+    "summaryChars": 178,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-17T10:00:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
