@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797519429122-qtjnve",
+  "urlHash": "40dbfac25aab41f7",
+  "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+  "sourceName": "The Verge AI",
+  "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+  "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their",
+  "pubDate": "2026-12-17T13:30:00.000Z",
+  "decidedAt": "2026-12-17T14:57:18.917Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a Verge report/commentary on legal liability questions around AI agents; no new model release, research artifact, business event, policy action, or OSS tool is announced, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-17T13:30:00.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
