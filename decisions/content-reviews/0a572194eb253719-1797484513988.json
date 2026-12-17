@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797484439356-wryq1n",
+  "urlHash": "0a572194eb253719",
+  "url": "https://seclists.org/oss-sec/2026/q4/1214",
+  "sourceName": "Hacker News Front Page",
+  "title": "Linux privilege escalation on every kernel from v4.20",
+  "summary": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 230 # Comments: 74",
+  "pubDate": "2026-12-17T00:04:32.000Z",
+  "decidedAt": "2026-12-17T05:14:31.948Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a Linux kernel privilege-escalation security disclosure, not an AI model release, AI research result, AI business event, policy action, or AI tooling release; no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 230 # Comments: 74",
+    "summaryChars": 113,
+    "summarySource": "summary",
+    "link": "https://seclists.org/oss-sec/2026/q4/1214",
+    "linkHost": "seclists.org",
+    "pubDate": "2026-12-17T00:04:32.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
