@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797519429122-qtjnve",
+  "urlHash": "a9e79e8ade0e8634",
+  "url": "https://openai.com/business/customer-stories/perfectted",
+  "sourceName": "OpenAI Blog",
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+  "pubDate": "2026-12-17T00:00:00.000Z",
+  "decidedAt": "2026-12-17T14:57:18.917Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Customer story about PerfectTed using existing ChatGPT, Codex and OpenAI API; no model release, research artifact, business event, policy action, or new tool/OSS launch.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "summaryChars": 156,
+    "summarySource": "summary",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
