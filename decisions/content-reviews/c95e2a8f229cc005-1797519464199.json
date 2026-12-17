@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797519429122-qtjnve",
+  "urlHash": "c95e2a8f229cc005",
+  "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+  "sourceName": "IEEE Spectrum AI",
+  "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+  "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researche",
+  "pubDate": "2026-12-17T14:00:01.000Z",
+  "decidedAt": "2026-12-17T14:57:18.917Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "IEEE Spectrum commentary/feature about hypothetical hardware-based pause on frontier AI; no model release, research paper artifact, business event, policy action, or OSS tool announced.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researche",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+    "linkHost": "spectrum.ieee.org",
+    "pubDate": "2026-12-17T14:00:01.000Z",
+    "sourceName": "IEEE Spectrum AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
