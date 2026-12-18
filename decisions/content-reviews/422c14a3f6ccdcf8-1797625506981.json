@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797625454591-n5j78i",
+  "urlHash": "422c14a3f6ccdcf8",
+  "url": "https://project-elyx.github.io/ATor/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Anna's Archive Torrent Swarm Triage",
+  "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 426 # Comments: 153",
+  "pubDate": "2026-12-18T18:06:01.000Z",
+  "decidedAt": "2026-12-18T20:24:25.818Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item concerns Anna's Archive torrent swarm triage, not an AI model release, AI research result, industry business event, policy action, or open-source AI tool; no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 426 # Comments: 153",
+    "summaryChars": 137,
+    "summarySource": "summary",
+    "link": "https://project-elyx.github.io/ATor/",
+    "linkHost": "project-elyx.github.io",
+    "pubDate": "2026-12-18T18:06:01.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
