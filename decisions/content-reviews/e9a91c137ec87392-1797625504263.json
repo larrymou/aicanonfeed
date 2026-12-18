@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797625454591-n5j78i",
+  "urlHash": "e9a91c137ec87392",
+  "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+  "sourceName": "Hacker News Front Page",
+  "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+  "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 50 # Comments: 21",
+  "pubDate": "2026-12-18T18:16:57.000Z",
+  "decidedAt": "2026-12-18T20:24:25.818Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports US retailers pulling AI chatbot toys after consumer tests — a product safety/retail withdrawal. It is not a model release, research result, financing/partnership/product launch, policy action, or OSS tool, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 50 # Comments: 21",
+    "summaryChars": 211,
+    "summarySource": "summary",
+    "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+    "linkHost": "apnews.com",
+    "pubDate": "2026-12-18T18:16:57.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
