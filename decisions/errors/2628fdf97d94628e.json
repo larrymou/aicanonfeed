@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797605285920-gm20os",
+  "urlHash": "2628fdf97d94628e",
+  "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+  "sourceName": "vLLM releases",
+  "title": "v0.36.0rc1",
+  "summary": "[CI/Build] Backport CUDA release runtime locks and torch backend sele…",
+  "pubDate": "2026-12-18T13:18:22.000Z",
+  "decidedAt": "2026-12-18T14:48:14.367Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R5)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "[CI/Build] Backport CUDA release runtime locks and torch backend sele…",
+    "summaryChars": 70,
+    "summarySource": "summary",
+    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-18T13:18:22.000Z",
+    "sourceName": "vLLM releases",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
