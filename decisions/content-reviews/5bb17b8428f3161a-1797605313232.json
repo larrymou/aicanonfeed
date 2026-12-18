@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797605285920-gm20os",
+  "urlHash": "5bb17b8428f3161a",
+  "url": "https://murugappan.com/long-live-annas-archive/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Long Live Anna's Archive",
+  "summary": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 124 # Comments: 40",
+  "pubDate": "2026-12-18T13:33:32.000Z",
+  "decidedAt": "2026-12-18T14:48:14.367Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a Hacker News link to a commentary post about Anna's Archive; no named AI model release, research artifact, AI business event, policy action, or open-source AI tool is indicated.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 124 # Comments: 40",
+    "summaryChars": 147,
+    "summarySource": "summary",
+    "link": "https://murugappan.com/long-live-annas-archive/",
+    "linkHost": "murugappan.com",
+    "pubDate": "2026-12-18T13:33:32.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
