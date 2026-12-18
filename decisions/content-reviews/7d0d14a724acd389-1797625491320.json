@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797625454591-n5j78i",
+  "urlHash": "7d0d14a724acd389",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+  "sourceName": "Hacker News Front Page",
+  "title": "M 7.1 – East of Hokkaido, Japan",
+  "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 93 # Comments: 19",
+  "pubDate": "2026-12-18T18:48:12.000Z",
+  "decidedAt": "2026-12-18T20:24:25.818Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a USGS earthquake report (M 7.1 East of Hokkaido, Japan), not an AI model release, research result, industry event, policy action, or open-source tool. No active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 93 # Comments: 19",
+    "summaryChars": 169,
+    "summarySource": "summary",
+    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+    "linkHost": "earthquake.usgs.gov",
+    "pubDate": "2026-12-18T18:48:12.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
