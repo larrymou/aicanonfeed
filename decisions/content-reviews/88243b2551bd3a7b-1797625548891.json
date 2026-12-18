@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797625454591-n5j78i",
+  "urlHash": "88243b2551bd3a7b",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "sourceName": "OpenAI Blog",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+  "pubDate": "2026-12-18T08:00:00.000Z",
+  "decidedAt": "2026-12-18T20:24:25.818Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Technical blog describes how OpenAI built an internal ChatGPT UI response format and renderers. It is not a named model release, research artifact, business event, policy action, or open-source tool/framework.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "summaryChars": 146,
+    "summarySource": "summary",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-18T08:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
