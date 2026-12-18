@@ -1,0 +1,43 @@
+{
+  "runId": "run-1797605285920-gm20os",
+  "urlHash": "efb8eae1a318c68d",
+  "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+  "sourceName": "Ollama releases",
+  "title": "v0.40.24",
+  "summary": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome exte",
+  "pubDate": "2026-12-18T06:35:52.000Z",
+  "decidedAt": "2026-12-18T14:48:14.367Z",
+  "include": true,
+  "categoryId": "tools-oss",
+  "matchedRuleId": "5-1",
+  "reason": "Ollama open-source tool release v0.40.24 announces new local support for MolmoWeb2 browser agents; GitHub release tag links to the project repository, fitting the tools/OSS rule.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "sourceName",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome exte",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-18T06:35:52.000Z",
+    "sourceName": "Ollama releases",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
