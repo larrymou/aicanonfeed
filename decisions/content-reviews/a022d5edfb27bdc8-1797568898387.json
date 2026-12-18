@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797568846551-v2kfcx",
+  "urlHash": "a022d5edfb27bdc8",
+  "url": "https://www.pi.website/blog/pi1",
+  "sourceName": "Hacker News Front Page",
+  "title": "Π1: Expanding the Horizon of Physical Autonomy",
+  "summary": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 66 # Comments: 14",
+  "pubDate": "2026-12-18T00:32:18.000Z",
+  "decidedAt": "2026-12-18T04:40:55.424Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title names 'Π1' but does not state a model release, new capability, research artifact, business event, policy action, or open-source tool; no rule's conditions are established from the available Content.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 66 # Comments: 14",
+    "summaryChars": 130,
+    "summarySource": "summary",
+    "link": "https://www.pi.website/blog/pi1",
+    "linkHost": "www.pi.website",
+    "pubDate": "2026-12-18T00:32:18.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
