@@ -1,0 +1,43 @@
+{
+  "runId": "run-1797625454591-n5j78i",
+  "urlHash": "079f19b76519cc9c",
+  "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+  "sourceName": "Ars Technica AI",
+  "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+  "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+  "pubDate": "2026-12-18T16:33:45.000Z",
+  "decidedAt": "2026-12-18T20:24:25.818Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Advertises new named model Gemini Helium, but link is arstechnica.com (not owner domain) and linked_page_author is not observed; a media article under 1-1 requires a named author, so condition 3 is unmet.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "linkHost",
+    "summary",
+    "pubDate",
+    "linked_page_author"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+    "summaryChars": 59,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-18T16:33:45.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
