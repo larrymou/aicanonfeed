@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797625454591-n5j78i",
+  "urlHash": "7006916e2d14286c",
+  "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+  "sourceName": "Ars Technica AI",
+  "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+  "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+  "pubDate": "2026-12-18T17:59:32.000Z",
+  "decidedAt": "2026-12-18T20:24:25.818Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item covers military drone procurement/swarm comms; no named AI model, research artifact, policy action, OSS tool, or AI industry business event is established by the Content, so no rule applies.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+    "summaryChars": 78,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-18T17:59:32.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
