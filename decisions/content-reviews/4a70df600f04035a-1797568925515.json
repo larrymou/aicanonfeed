@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797568846551-v2kfcx",
+  "urlHash": "4a70df600f04035a",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "sourceName": "TechCrunch AI",
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+  "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+  "pubDate": "2026-12-17T20:52:29.000Z",
+  "decidedAt": "2026-12-18T04:40:55.424Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a Commerce Secretary's public defense of Nvidia's CEO; no new law, regulation, enforcement, or official policy announcement, and no model release, research, industry deal, or OSS tool. No rule covers it.",
+  "evidenceStatus": "needs_verification",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "summaryChars": 187,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-17T20:52:29.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
