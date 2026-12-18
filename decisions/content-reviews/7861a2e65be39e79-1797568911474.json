@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797568846551-v2kfcx",
+  "urlHash": "7861a2e65be39e79",
+  "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+  "sourceName": "Ars Technica AI",
+  "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+  "summary": "OpenAI canceled plans to unveil the gadget this year.",
+  "pubDate": "2026-12-17T21:45:45.000Z",
+  "decidedAt": "2026-12-18T04:40:55.424Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Report of a delayed smart speaker product is not a model release, research result, business event (no financing/M&A/partnership/launch), policy action, or open-source tool; no rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "OpenAI canceled plans to unveil the gadget this year.",
+    "summaryChars": 53,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-17T21:45:45.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
