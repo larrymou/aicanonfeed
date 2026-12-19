@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797688567195-ocq830",
+  "urlHash": "366e647eb4ad9d87",
+  "url": "https://opendingo.com/research/2026-11-popular-websites",
+  "sourceName": "Hacker News Front Page",
+  "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+  "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 317 # Comments: 155",
+  "pubDate": "2026-12-19T05:17:10.000Z",
+  "decidedAt": "2026-12-19T13:56:17.306Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a web-privacy study on cookie consent, not an AI model release, AI research result, AI industry event, AI policy action, or open-source AI tool. No active rule covers it.",
+  "evidenceStatus": "needs_verification",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 317 # Comments: 155",
+    "summaryChars": 156,
+    "summarySource": "summary",
+    "link": "https://opendingo.com/research/2026-11-popular-websites",
+    "linkHost": "opendingo.com",
+    "pubDate": "2026-12-19T05:17:10.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
