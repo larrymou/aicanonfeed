@@ -1,18 +1,21 @@
 {
-  "runId": "run-1797625454591-n5j78i",
+  "runId": "run-1797654765381-3dva92",
   "urlHash": "2802f0cbd2141c50",
   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
   "sourceName": "Wired AI",
   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
   "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
   "pubDate": "2026-12-18T16:00:00.000Z",
-  "decidedAt": "2026-12-18T20:24:25.818Z",
+  "decidedAt": "2026-12-19T04:32:58.343Z",
   "include": false,
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R4)",
+  "reason": "Item reports a mandate the US government is only 'considering', plus security objections. No new law, executive order, enforcement action, or official policy announcement is observed, so rule 4-1's policy action condition is unmet.",
   "evidenceStatus": "insufficient",
-  "evidenceCitations": [],
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
   "observedEvidence": {
     "titlePresent": true,
     "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
