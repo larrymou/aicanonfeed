@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797654765381-3dva92",
+  "urlHash": "b57b68ee5697aa9b",
+  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Three bugs in Anthropic's verified Rattle parser",
+  "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 360 # Comments: 86",
+  "pubDate": "2026-12-18T23:17:24.000Z",
+  "decidedAt": "2026-12-19T04:32:58.343Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Article reports bugs in a verified parser; it is commentary/bug analysis, not a model release, new research result, industry business event, policy action, or open-source tool announcement.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 360 # Comments: 86",
+    "summaryChars": 155,
+    "summarySource": "summary",
+    "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "linkHost": "modulovalue.com",
+    "pubDate": "2026-12-18T23:17:24.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
