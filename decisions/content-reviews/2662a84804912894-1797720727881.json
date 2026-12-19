@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797720709232-pevv1n",
+  "urlHash": "2662a84804912894",
+  "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+  "sourceName": "Hacker News Front Page",
+  "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+  "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 23 # Comments: 0",
+  "pubDate": "2026-12-19T20:02:01.000Z",
+  "decidedAt": "2026-12-19T22:51:55.151Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is about a 90-year-old inventor's X-ray/scalpel artwork; no AI model release, research, industry, policy, or open-source tooling content, so no rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 23 # Comments: 0",
+    "summaryChars": 227,
+    "summarySource": "summary",
+    "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "linkHost": "en.ara.cat",
+    "pubDate": "2026-12-19T20:02:01.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
