@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797709049016-7j011a",
+  "urlHash": "a2181e99545f69b0",
+  "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+  "sourceName": "Hacker News Front Page",
+  "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+  "summary": "Article URL: https://www.youtube.com/watch?v=WBFmvjLVSio Comments URL: https://news.ycombinator.com/item?id=50968618 Points: 10 # Comments: 0",
+  "pubDate": "2026-12-19T18:52:36.000Z",
+  "decidedAt": "2026-12-19T19:37:37.709Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "YouTube commentary video about users leaving Anthropic; no named model release, research artifact, business event, policy action, or OSS tool. No rule covers commentary.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.youtube.com/watch?v=WBFmvjLVSio Comments URL: https://news.ycombinator.com/item?id=50968618 Points: 10 # Comments: 0",
+    "summaryChars": 141,
+    "summarySource": "summary",
+    "link": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+    "linkHost": "www.youtube.com",
+    "pubDate": "2026-12-19T18:52:36.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
