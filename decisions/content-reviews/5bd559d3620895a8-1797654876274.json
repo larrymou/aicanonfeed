@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797654765381-3dva92",
+  "urlHash": "5bd559d3620895a8",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "sourceName": "OpenAI Blog",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+  "pubDate": "2026-12-18T00:00:00.000Z",
+  "decidedAt": "2026-12-19T04:32:58.343Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Customer story about a wealth firm using existing products; no new model release, research result, business event, policy action, or OSS tool announcement.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "summaryChars": 129,
+    "summarySource": "summary",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-18T00:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
