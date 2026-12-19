@@ -1,0 +1,39 @@
+{
+  "runId": "run-1797688567195-ocq830",
+  "urlHash": "25ca8cc582b9536f",
+  "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Gitlab.com now supports post-quantum SSH keys",
+  "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 153 # Comments: 18",
+  "pubDate": "2026-12-19T03:32:27.000Z",
+  "decidedAt": "2026-12-19T13:56:17.306Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is about GitLab.com adding post-quantum SSH key support; no AI model, research, industry, policy, or AI OSS tooling is involved, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 153 # Comments: 18",
+    "summaryChars": 170,
+    "summarySource": "summary",
+    "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "linkHost": "about.gitlab.com",
+    "pubDate": "2026-12-19T03:32:27.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
