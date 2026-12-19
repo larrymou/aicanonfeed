@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797688567195-ocq830",
+  "urlHash": "5798a41b9f248c40",
+  "url": "https://mlnews.fyi/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Show HN: ML News – Hacker News for machine learning related content",
+  "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi). ML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articl",
+  "pubDate": "2026-12-19T07:25:36.000Z",
+  "decidedAt": "2026-12-19T13:56:17.306Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Show HN for an ML news aggregation website (mlnews.fyi); no model release, research paper, industry business event, policy action, or open-source AI tool/framework release is reported.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi). ML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articl",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://mlnews.fyi/",
+    "linkHost": "mlnews.fyi",
+    "pubDate": "2026-12-19T07:25:36.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
