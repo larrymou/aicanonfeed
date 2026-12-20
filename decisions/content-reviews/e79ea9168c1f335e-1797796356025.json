@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797796319356-0nwyoz",
+  "urlHash": "e79ea9168c1f335e",
+  "url": "https://loderunner2099.techpique.com",
+  "sourceName": "Hacker News Front Page",
+  "title": "Lode Runner 2099 (now with online vs/coop play)",
+  "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 14 # Comments: 2",
+  "pubDate": "2026-12-20T17:41:43.000Z",
+  "decidedAt": "2026-12-20T19:52:09.126Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is a video game announcement (Lode Runner 2099 online co-op), not an AI model release, AI research result, AI industry event, policy action, or open-source AI tooling. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 14 # Comments: 2",
+    "summaryChars": 134,
+    "summarySource": "summary",
+    "link": "https://loderunner2099.techpique.com",
+    "linkHost": "loderunner2099.techpique.com",
+    "pubDate": "2026-12-20T17:41:43.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
