@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797775862960-wmzamm",
+  "urlHash": "8eb530568dbecf8e",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "sourceName": "The Verge AI",
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing ",
+  "pubDate": "2026-12-20T11:59:15.000Z",
+  "decidedAt": "2026-12-20T14:11:15.816Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports an AI research claim (OpenAI solving a Millennium Prize problem), but the link is a Verge news article, not the original paper or official source required by rule 2-1.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing ",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-20T11:59:15.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
