@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797740358956-20stb6",
+  "urlHash": "a41e053d6ca03161",
+  "url": "https://www.daniellitt.com/research-preview/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Claudnt: A chatbot that refuses every request",
+  "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 163 # Comments: 29",
+  "pubDate": "2026-12-20T02:16:33.000Z",
+  "decidedAt": "2026-12-20T04:19:25.575Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "No rule covers the item: the content identifies a chatbot project but does not establish a new model release, research paper/benchmark, business event, policy action, or open-source tool release.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 163 # Comments: 29",
+    "summaryChars": 144,
+    "summarySource": "summary",
+    "link": "https://www.daniellitt.com/research-preview/",
+    "linkHost": "www.daniellitt.com",
+    "pubDate": "2026-12-20T02:16:33.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
