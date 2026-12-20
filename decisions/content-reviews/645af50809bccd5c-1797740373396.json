@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797740358956-20stb6",
+  "urlHash": "645af50809bccd5c",
+  "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+  "sourceName": "Hacker News Front Page",
+  "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+  "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 45 # Comments: 17",
+  "pubDate": "2026-12-20T02:44:21.000Z",
+  "decidedAt": "2026-12-20T04:19:25.575Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Third-party Hacker News listing for a hosted DeepSeek model, with no official owner announcement, named-author news article, research artifact, business event, policy action, or OSS tool release.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 45 # Comments: 17",
+    "summaryChars": 147,
+    "summarySource": "summary",
+    "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "linkHost": "compute.cheap",
+    "pubDate": "2026-12-20T02:44:21.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
