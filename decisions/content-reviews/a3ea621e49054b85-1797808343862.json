@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797808337353-txsaf6",
+  "urlHash": "a3ea621e49054b85",
+  "url": "https://www.techmeme.com/261220/p20#a261220p20",
+  "sourceName": "Techmeme",
+  "title": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal)",
+  "summary": "Wall Street Journal: How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down — A researcher known online as Autumn-27 built the tool called Artex to help companies spot network",
+  "pubDate": "2026-12-20T23:05:01.000Z",
+  "decidedAt": "2026-12-20T23:12:22.820Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Techmeme summary of a WSJ feature about a security tool abused by hackers; no new model release, research artifact, business event, policy action, or open-source tool announcement.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Wall Street Journal: How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down — A researcher known online as Autumn-27 built the tool called Artex to help companies spot network",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261220/p20#a261220p20",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-20T23:05:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
