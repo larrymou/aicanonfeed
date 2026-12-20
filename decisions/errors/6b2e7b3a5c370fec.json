@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797740358956-20stb6",
+  "urlHash": "6b2e7b3a5c370fec",
+  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "sourceName": "Google DeepMind Blog",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "summary": "Lyria 4: Evolving music generation into co-production",
+  "pubDate": "2026-12-15T18:01:30.000Z",
+  "decidedAt": "2026-12-20T04:19:25.575Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R1)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Lyria 4: Evolving music generation into co-production",
+    "summaryChars": 53,
+    "summarySource": "title_fallback",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "linkHost": "deepmind.google",
+    "pubDate": "2026-12-15T18:01:30.000Z",
+    "sourceName": "Google DeepMind Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
