@@ -1,0 +1,43 @@
+{
+  "runId": "run-1797740358956-20stb6",
+  "urlHash": "65243fa546e0dd39",
+  "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+  "sourceName": "Ars Technica AI",
+  "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+  "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+  "pubDate": "2026-12-15T18:00:31.000Z",
+  "decidedAt": "2026-12-20T04:19:25.575Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title names Lyria 4 (Google/DeepMind) and announces it, but the link is arstechnica.com with no observed official owner page and no observed named author, so rule 1's evidence-link condition is unmet.",
+  "evidenceStatus": "needs_verification",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "pubDate",
+    "linked_page_author"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+    "summaryChars": 81,
+    "summarySource": "summary",
+    "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-15T18:00:31.000Z",
+    "sourceName": "Ars Technica AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
