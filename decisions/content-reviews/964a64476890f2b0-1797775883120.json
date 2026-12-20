@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797775862960-wmzamm",
+  "urlHash": "964a64476890f2b0",
+  "url": "https://github.com/LEXUGE/robotic",
+  "sourceName": "Hacker News Front Page",
+  "title": "Block Anthropic traffic from your websites",
+  "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 315 # Comments: 164",
+  "pubDate": "2026-12-20T12:37:23.000Z",
+  "decidedAt": "2026-12-20T14:11:15.816Z",
+  "include": true,
+  "categoryId": "tools-oss",
+  "matchedRuleId": "5-1",
+  "reason": "Title announces an open-source tool to block Anthropic traffic from websites, linked directly to its GitHub repository, matching the OSS developer tool rule.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 315 # Comments: 164",
+    "summaryChars": 134,
+    "summarySource": "summary",
+    "link": "https://github.com/LEXUGE/robotic",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-20T12:37:23.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
