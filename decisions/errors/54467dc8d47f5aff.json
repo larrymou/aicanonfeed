@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797808337353-txsaf6",
+  "urlHash": "54467dc8d47f5aff",
+  "url": "https://github.com/wojfil/iskierka",
+  "sourceName": "Hacker News Front Page",
+  "title": "Iskierka – programming language for synthetic data generation",
+  "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 29 # Comments: 2",
+  "pubDate": "2026-12-20T20:53:11.000Z",
+  "decidedAt": "2026-12-20T23:12:22.820Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "error: invalid model JSON (include=true with invalid matchedRuleId: R5)",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 29 # Comments: 2",
+    "summaryChars": 132,
+    "summarySource": "summary",
+    "link": "https://github.com/wojfil/iskierka",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-20T20:53:11.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
