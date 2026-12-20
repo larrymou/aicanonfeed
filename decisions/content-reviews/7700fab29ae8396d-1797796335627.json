@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797796319356-0nwyoz",
+  "urlHash": "7700fab29ae8396d",
+  "url": "https://www.techmeme.com/261220/p16#a261220p16",
+  "sourceName": "Techmeme",
+  "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
+  "summary": "Paul Sawers / The New Stack: Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each — We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year,",
+  "pubDate": "2026-12-20T18:55:01.000Z",
+  "decidedAt": "2026-12-20T19:52:09.126Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Open-source Bun v1.5 runtime release could fit tools-oss, but the link is a Techmeme permalink (linkHost www.techmeme.com), not a repository or official announcement; linked_page_owner_domain is not observed, so the required link condition is unmet.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "link",
+    "linkHost",
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Paul Sawers / The New Stack: Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each — We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year,",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261220/p16#a261220p16",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-20T18:55:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
