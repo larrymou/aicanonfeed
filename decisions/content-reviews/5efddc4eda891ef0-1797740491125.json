@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797740358956-20stb6",
+  "urlHash": "5efddc4eda891ef0",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "sourceName": "Google DeepMind Blog",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "summary": "Gemini Decision 2: A frontier decision model",
+  "pubDate": "2026-12-15T09:55:26.000Z",
+  "decidedAt": "2026-12-20T04:19:25.575Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title names a Gemini model on an official DeepMind link, but available fields do not state a release/availability action or qualifying major version; release action cannot be established.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "sourceName"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Gemini Decision 2: A frontier decision model",
+    "summaryChars": 44,
+    "summarySource": "title_fallback",
+    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "linkHost": "deepmind.google",
+    "pubDate": "2026-12-15T09:55:26.000Z",
+    "sourceName": "Google DeepMind Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
