@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797874945954-yj5vaf",
+  "urlHash": "8523379bf222734e",
+  "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "sourceName": "TechCrunch AI",
+  "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+  "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+  "pubDate": "2026-12-21T17:00:00.000Z",
+  "decidedAt": "2026-12-21T17:42:33.196Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item announces an open-source agentic OS (tools-oss), but the link is a TechCrunch media article, not the repository or official announcement; owner domain and author are not observed. Link requirement unmet.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+    "summaryChars": 149,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-21T17:00:00.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
