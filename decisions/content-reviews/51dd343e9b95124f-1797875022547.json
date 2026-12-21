@@ -1,0 +1,40 @@
+{
+  "runId": "run-1797874945954-yj5vaf",
+  "urlHash": "51dd343e9b95124f",
+  "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+  "sourceName": "Wired AI",
+  "title": "Why People Hate Data Centers This Time Around",
+  "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+  "pubDate": "2026-12-21T11:00:00.000Z",
+  "decidedAt": "2026-12-21T17:42:33.196Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Commentary/opinion piece on public opposition to data centers; no model release, research artifact, business event, policy action, or OSS tool is reported, so no rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+    "summaryChars": 192,
+    "summarySource": "summary",
+    "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+    "linkHost": "www.wired.com",
+    "pubDate": "2026-12-21T11:00:00.000Z",
+    "sourceName": "Wired AI",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
