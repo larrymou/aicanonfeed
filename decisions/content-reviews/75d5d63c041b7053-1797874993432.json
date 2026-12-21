@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797874945954-yj5vaf",
+  "urlHash": "75d5d63c041b7053",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+  "sourceName": "Hacker News Front Page",
+  "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+  "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 92 # Comments: 25",
+  "pubDate": "2026-12-21T15:50:02.000Z",
+  "decidedAt": "2026-12-21T17:42:33.196Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item reports a malicious agent-skill security campaign (infostealer) on skills.sh. It is not a model release, peer-reviewed/arXiv research or benchmark, business event, policy action, or OSS tool release, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 92 # Comments: 25",
+    "summaryChars": 186,
+    "summarySource": "summary",
+    "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "linkHost": "research.jfrog.com",
+    "pubDate": "2026-12-21T15:50:02.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
