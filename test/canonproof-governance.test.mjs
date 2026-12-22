@@ -21,12 +21,10 @@ import {
   verifyGateRecord,
 } from "@canon/proof";
 import {
-  EXECUTABLE_RULEBOOK_LOCK_REASON,
   GOVERNANCE_RULE_ID,
   META_RULES_SOURCE_DIGEST,
   META_RULE_TOKENS,
   compileGovernanceRulebook,
-  isExecutableProposalType,
 } from "../lib/canonproof/governance-rulebook.mjs";
 import {
   GOVERNANCE_BASE_SEED,
@@ -34,6 +32,9 @@ import {
   createGovernanceAdjudicator,
 } from "../lib/canonproof/governance-adjudicator.mjs";
 import { verifyDecisionRecord, verifyGovernanceDecision } from "../lib/canonproof/verify-decision.mjs";
+import { evaluateProposalBody, buildRuleFile, parseFrontmatter, loadActiveRules } from "../lib/rules.mjs";
+import { formatExecutableGate } from "../lib/executable-gate.mjs";
+import { compileContentRulebook } from "../lib/canonproof/content-rulebook.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const META_RULES = fs.readFileSync(path.join(ROOT, "lib", "meta-rules.md"), "utf8");
@@ -99,7 +100,7 @@ test("compiles M1–M7 into a prose-pinned CanonProof rule with a pinned boolean
   assert.equal(adjudicator.engine, "@canon/proof");
   assert.equal(adjudicator.version, "0.4.0");
   assert.equal(adjudicator.rule.id, GOVERNANCE_RULE_ID);
-  assert.equal(adjudicator.rule.version, "1");
+  assert.equal(adjudicator.rule.version, "2");
   assert.deepEqual(adjudicator.rule.requires, META_RULE_TOKENS.map((entry) => entry.tokenId));
   assert.deepEqual(adjudicator.rule.optional, []);
   assert.equal(adjudicator.rule.all.length, 7);
@@ -171,7 +172,7 @@ test("concrete failed readings reject with only the failing meta-rules matched a
   assert.equal(result.status, "reject");
   assert.equal(result.verdict, "reject");
   assert.deepEqual(result.matchedMetaRules, ["M2", "M5"]);
-  assert.match(result.reason, /M2 \(Unambiguous\)/);
+  assert.match(result.reason, /M2 \(Declared conditions\)/);
   assert.match(result.reason, /M5 \(Boundary\)/);
   assert.equal(result.judgment.status, "no_matching_rule");
   assert.equal(result.judgment.matchedRuleId, null);
@@ -355,12 +356,74 @@ test("the governance adapter uses the real pinned transport and remains offline 
   assert.equal(buildGovernanceEvidence(META_RULES, BODY).digest, result.judgment.evidenceDigest);
 });
 
-test("reference-slice authoring boundary executes revocations only and states why", () => {
-  assert.equal(isExecutableProposalType("revoke"), true);
-  assert.equal(isExecutableProposalType("amend"), false);
-  assert.equal(isExecutableProposalType("new"), false);
-  assert.match(EXECUTABLE_RULEBOOK_LOCK_REASON, /no compiled CanonProof instrument yet/);
+test("new and amended executable rules are accepted by deterministic pre-review and compile from disk", () => {
+  const prose = "Include an item only when a named model is newly released by its owner on an official page.";
+  const gate = formatExecutableGate({
+    all: ["specific_ai_model_named", "new_model_release", "official_owner_release_source"],
+  });
+  const newBody = [
+    "## Proposal Type", "new", "## Category", "model-releases", "## Target Group", "1",
+    "## Rule Text", prose, gate,
+  ].join("\n");
+  const checked = evaluateProposalBody(newBody, { rulesDir: path.join(ROOT, "rules") });
+  assert.equal(checked.ok, true, checked.reason);
+  assert.equal(checked.fields.proposalType, "new");
+  assert.deepEqual(checked.fields.executableGate.all, [
+    "specific_ai_model_named", "new_model_release", "official_owner_release_source",
+  ]);
+  // Comments are stripped; a filled template containing only the placeholder fails.
+  const template = fs.readFileSync(path.join(ROOT, ".github", "ISSUE_TEMPLATE", "rule-proposal-new.md"), "utf8");
+  const unfilled = evaluateProposalBody(template, { rulesDir: path.join(ROOT, "rules") });
+  assert.equal(unfilled.ok, false);
+
+  const amendBody = [
+    "## Proposal Type", "amend", "## Category", "tools-oss", "## Target Rule", "5-1",
+    "## Rule Text", prose, gate,
+  ].join("\n");
+  const amend = evaluateProposalBody(amendBody, { rulesDir: path.join(ROOT, "rules") });
+  assert.equal(amend.ok, true, amend.reason);
+  assert.equal(amend.fields.targetRuleId, "5-1");
+
+  const missingGate = evaluateProposalBody(
+    "## Proposal Type\namend\n## Category\nmodel-releases\n## Target Rule\n1-1\n## Rule Text\n" + prose,
+    { rulesDir: path.join(ROOT, "rules") },
+  );
+  assert.equal(missingGate.code, "missing_executable_gate");
+  const unknownReading = evaluateProposalBody(
+    `## Proposal Type\namend\n## Category\nmodel-releases\n## Target Rule\n1-1\n## Rule Text\n${prose}\n\n${formatExecutableGate({ all: ["made_up_reading"] })}`,
+    { rulesDir: path.join(ROOT, "rules") },
+  );
+  assert.equal(unknownReading.code, "unknown_token");
+  assert.deepEqual(unknownReading.matchedMetaRules, ["M1"]);
+
+  const provisional = buildRuleFile({
+    id: "1-2", group: "1", category: "model-releases", status: "active",
+    source: "community", text: `${prose}\n\n${gate}`,
+  });
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "aicanonfeed-rules-"));
+  try {
+    const sourceDir = path.join(ROOT, "rules");
+    for (const file of fs.readdirSync(sourceDir)) fs.copyFileSync(path.join(sourceDir, file), path.join(dir, file));
+    fs.writeFileSync(path.join(dir, "1-2.md"), provisional);
+    const loaded = loadActiveRules(dir);
+    assert.equal(loaded.items.length, 6);
+    assert.equal(frontmatterId(provisional), "1-2");
+    assert.ok(loaded.items.find((item) => item.id === "1-2").body.includes("### Executable gate"));
+    const { items } = loadActiveRules(path.join(ROOT, "rules"));
+    // A compiled rulebook with the extra item proves authoring is not id-gated.
+    const compiled = compileContentRulebook({
+      items: [...items, loaded.items.find((item) => item.id === "1-2")],
+      samplesPerJudge: 1,
+    });
+    assert.equal(compiled.rulebook.gates.length, 6);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
 });
+
+function frontmatterId(text) {
+  return parseFrontmatter(text).data.id;
+}
 
 test("the offline CLI verifies a governance archive and exits non-zero on tampering", async () => {
   const result = await makeAdjudicator(scriptedPort()).evaluateProposal({

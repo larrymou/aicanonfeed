@@ -1,6 +1,6 @@
 ---
 name: Rule Proposal · Amend
-about: Replace the text of an existing rule
+about: Replace the full text and executable gate of an existing rule
 title: "[RULE] amend "
 labels: proposal
 assignees: ''
@@ -12,28 +12,36 @@ amend
 
 ## Category
 
-<!-- model-releases / research / industry / policy / tools-oss -->
-<!-- Must match the target rule's group category (e.g. 1-* → model-releases). -->
+<!-- One of: model-releases / research / industry / policy / tools-oss. Must match the target rule's group. -->
 
 model-releases
 
 ## Target Rule
 
-<!-- Existing rule id to replace. Format: group-item (e.g., 3-1). -->
+<!-- Active rule id, format group-item, e.g. 3-1. -->
 
 ## Rule Text
 
-<!-- English. Full replacement text (not a diff). -->
-<!-- Good: "Include items that announce a new AI model from the model owner with an official announcement link" -->
-<!-- Bad: "Good AI news should be included" -->
+<!-- Full replacement, not a diff. Include both substantive natural-language
+criteria and the executable gate as the final subsection. The gate is the
+complete machine-enforced composition; prose cannot hide extra conditions. -->
+<!--
+Declared reading ids for content catalog v1:
+  specific_ai_model_named, new_model_release, official_owner_release_source,
+  new_ai_research_result, original_research_artifact_link,
+  ai_industry_business_event, industry_event_evidence_link,
+  ai_government_policy_action, policy_action_source_link,
+  open_source_ai_tool_release, official_tool_source_link, repo_link.
+Questions and supported RSS fields: lib/content-catalog.mjs.
+Supported gate keys: "all" (token array), "any" (array of non-empty token arrays).
+-->
 
-## Evidence Contract
+### Executable gate
 
-<!-- Optional for amend. Leave empty to keep the existing contract. -->
-<!-- To change it: requires_evidence: ... and/or evidence_any: branch; branch -->
-<!-- -->
-<!-- RSS-observable tokens (usable today): -->
-<!--   repo_link, code_host_link, link, linkHost, title, summary, summary_raw, pubDate, sourceName -->
-<!-- Page-fact tokens (need a page fetcher): -->
-<!--   official_domain, page_author, page_content, page_version_label -->
-<!-- Either kind is a valid legislative choice; the engine enforces what you ratify. -->
+```json
+{
+  "all": [
+    "REPLACE_WITH_DECLARED_READING_ID"
+  ]
+}
+```

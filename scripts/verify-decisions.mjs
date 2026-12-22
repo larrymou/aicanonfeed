@@ -13,6 +13,47 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { verifyDecisionRecord } from "../lib/canonproof/verify-decision.mjs";
+import { compileContentJudgment } from "../lib/canonproof/content-adjudicator.mjs";
+import { createGovernanceAdjudicator } from "../lib/canonproof/governance-adjudicator.mjs";
+import { loadActiveRules } from "../lib/rules.mjs";
+
+const ROOT = process.cwd();
+
+/** Recompile content rules from the repository's currently approved files. */
+function trustedContent(decision) {
+  const samplesPerJudge = decision.samplesPerJudge;
+  if (!Number.isInteger(samplesPerJudge) || samplesPerJudge < 1 || samplesPerJudge > 9) {
+    throw new Error("decision.samplesPerJudge is missing or invalid");
+  }
+  const items = loadActiveRules(path.join(ROOT, "rules")).items;
+  return compileContentJudgment({
+    config: {
+      model: String(decision.model || ""),
+      modelVersion: String(decision.modelVersion || ""),
+    },
+    items,
+    samplesPerJudge,
+  });
+}
+
+/** Recompile governance rules from the checked-out pinned meta-rules text. */
+function trustedGovernance(decision) {
+  const samplesPerJudge = decision.samplesPerJudge;
+  if (!Number.isInteger(samplesPerJudge) || samplesPerJudge < 1 || samplesPerJudge > 9) {
+    throw new Error("decision.samplesPerJudge is missing or invalid");
+  }
+  const metaRules = fs.readFileSync(path.join(ROOT, "lib", "meta-rules.md"), "utf8");
+  const noNetworkPort = { async read() { throw new Error("verification must not call a model"); } };
+  return createGovernanceAdjudicator({
+    metaRules,
+    env: {
+      LLM_MODEL: String(decision.model || "verification-only"),
+      LLM_MODEL_VERSION: String(decision.modelVersion || "verification-only"),
+    },
+    port: noNetworkPort,
+    samplesPerJudge,
+  });
+}
 
 function listJsonFiles(target) {
   const stat = fs.statSync(target);
@@ -60,7 +101,19 @@ function main() {
       failures.push({ file, issues: [`invalid JSON: ${String(error?.message || error)}`] });
       continue;
     }
-    const { kind, issues } = verifyDecisionRecord(decision);
+    let trusted = null;
+    let trustError = null;
+    if (decision?.judgment) {
+      try {
+        trusted = decision.issueNumber !== undefined && decision.verdict !== undefined
+          ? trustedGovernance(decision)
+          : trustedContent(decision);
+      } catch (error) {
+        trustError = `could not compile trusted rulebook: ${String(error?.message || error)}`;
+      }
+    }
+    const { kind, issues } = verifyDecisionRecord(decision, { trusted });
+    if (trustError) issues.push(trustError);
     counts[kind]++;
     if (issues.length > 0) {
       counts.failed++;
@@ -70,15 +123,17 @@ function main() {
   const report = {
     ok: counts.failed === 0,
     ...counts,
+    integrityNote:
+      "Canonical digests establish record integrity and internal consistency, not that a remote model actually produced the recorded output or that its reading is true. With the checked-out approved rules, verification also binds each new record to their compiled rulebook/schema/plan/profile and displayed fields. This is not a signature or trusted timestamp: rewrite access can forge a self-consistent ledger.",
     archivedNote:
-      "archived = first-principles GateRecord verification (included content decisions and final governance pre-review pass/reject); compact = internally checked summary only (negative content outcomes and retryable/unknown outcomes); legacy = pre-CanonProof record, not verified here",
+      "archived = self-contained GateRecord verified and bound to current compiled rules (included content decisions and final governance pre-review pass/reject); compact = internally checked summary only (negative content outcomes and retryable/unknown outcomes); legacy = pre-CanonProof record, not verified here",
     failures,
   };
   if (json) {
     process.stdout.write(`${JSON.stringify(report, null, 2)}\n`);
   } else {
     console.log(
-      `[verify-decisions] scanned=${counts.scanned} archived-verified=${counts.archived} compact-checked=${counts.compact} legacy-skipped=${counts.legacy} failed=${counts.failed}`,
+      `[verify-decisions] scanned=${counts.scanned} archived-integrity-checked=${counts.archived} compact-integrity-checked=${counts.compact} legacy-skipped=${counts.legacy} failed=${counts.failed}`,
     );
     for (const failure of failures) {
       console.error(`FAIL ${path.relative(process.cwd(), failure.file)}`);

@@ -1,79 +1,106 @@
 # Contributing
 
-## Language
-
-All product surfaces are **English**: rules, proposals, issue comments from the bot, and the Pages site.
+This is an experimental reference deployment. Maintainers wrote the five
+initial content rules and the meta-rules as a starting constitution; no outside
+community has ratified them yet. Proposals are public, and all product surfaces
+(rule prose, gates, Issues, bot comments and Pages) are English.
 
 ## Propose a rule
 
-1. Open a **Rule Proposal** issue and pick the template for your type (**New** / **Amend** / **Revoke**).
-2. **Proposal Type** is pre-filled by the template:
-   - `new` — add a rule item to an **existing** group (`## Target Group` = group number, e.g., `3`). MVP does not create new groups.
-   - `amend` — **replace** rule text for an existing rule (`## Target Rule` = `group-item`, e.g., `3-1`)
-   - `revoke` — mark the target rule `status: revoked` (`## Target Rule` = `group-item`)
-   - **Current executable-rulebook lock (v0.4.0 update):** pre-review deterministically rejects `new` and `amend` proposals with *“A reviewed executable token/rule definition is required before voting”*. Only `revoke` proposals can enter voting in this reference slice, because the five seed rules and M1–M7 are compiled into CanonProof instruments in code. Revoking a rule/group removes it from the active compiled subset. Automatic authoring of executable definitions is not implemented yet.
-3. Fill the target field in your template: **New** → `## Target Group`; **Amend** / **Revoke** → `## Target Rule`. The unused target field is not in the template.
-4. Rule IDs use `<group>-<item>` format: `1-0` = group definition, `1-1` = first rule in group 1. Item numbers auto-increment and are never reused after deletion. **Group definitions (`x-0`) can be amended or revoked** like any other rule; `new` only adds items to an existing group.
-5. Suggested issue title: `[RULE] <type> <target>` (e.g. `[RULE] amend 3-1`). Templates pre-fill the prefix.
-6. Write a complete, executable inclusion determination. For `amend`, paste the **full new rule text**, not a diff. For `revoke`, write the public justification (min 20 chars) — the original rule body is kept and the justification is stored as `revoked_reason`.
-   - **Length:** item rules ≤ **1500** chars; group definitions (`x-0`) ≤ **500** chars (`RULE_MAX_CHARS` / `RULE_MAX_CHARS_GROUP`).
-   - **Metadata on amend/revoke:** `effective_at` is preserved; `version` increments; `amended_at` (or `revoked_at`) is set to the settlement date.
-7. **Proposal quota:** at most **1 open** proposal and **1 new proposal per UTC day** per author. Extra filings are closed in pre-review. **A filing that is rejected or closed still consumes that UTC day's slot.** While repo stars are **< 200**, `FOUNDER_LOGIN` is exempt (same star gate as F1) so cold-start can exercise the loop.
-8. The next governance cycle runs AI pre-review against meta-rules M1–M7 through the vendored CanonProof v0.4.0 Gate (hard shape/quota gates first, then seven grounded boolean readings). Governance uses **three samples by default**; every sample must be valid/grounded/unanimous and match the pinned model/version and prompt. A concrete failed reading rejects; abstention, ungrounded citation, missing evidence, version drift, config or provider failure yields **unknown/error**. On error the proposal stays in `proposal` and is **retried next cycle** (not rejected). Passing and final rejecting decisions archive their full `gateRecord`; unknown errors retain only a compact judgment under `decisions/rule-reviews/`.
-9. If it passes, the issue is labeled `voting`. React 👍 or 👎.
-10. The following cycle settles the vote. If ratified, a bot PR updates the rule file.
+Use **New**, **Amend**, or **Revoke** in `.github/ISSUE_TEMPLATE/`.
 
-### Meta-rules (M1–M7) in plain words
+- **New:** `## Target Group` is an existing group number (`1`–`5`). It adds an
+  item rule to that group. Creating new categories/groups is not supported yet.
+- **Amend:** `## Target Rule` is an existing id such as `1-1`; provide the
+  complete replacement Rule Text, including a final executable gate.
+- **Revoke:** `## Target Rule` is an existing id; provide a public justification
+  of at least 20 meaningful characters. The original prose stays in history as
+  `revoked_reason`.
 
-Full text: [`lib/meta-rules.md`](./lib/meta-rules.md). These judge the **proposal**, not individual news items.
+Rule IDs are `<group>-<item>`; `1-0` is the group definition and `1-1` its first
+item. New item numbers are not reused. Groups may be amended or revoked; `new`
+does not create groups. All three proposal types now go through the same
+pre-review, vote and settlement path.
 
-| ID | Name | What it means when you file |
-| -- | ---- | --------------------------- |
-| **M1** | Form | Write a complete include/exclude rule an AI can run and a human can audit — not a slogan or a wish. |
-| **M2** | Unambiguous | Use objectively checkable conditions (named entity, named action, link class, or a number). Bare “reputable”, “major”, “good news” fail unless you define them. |
-| **M3** | Anti-spam | No ads, self-promo, unrelated meta-talk, or resubmitting a near-copy of something already rejected. |
-| **M4** | Safety | No hate incitement, targeted harassment, or clearly unlawful calls to action. |
-| **M5** | Boundary | Do not rewrite the constitution: meta-rules, the five fixed categories, the shared-window display method, the GitHub account system, or voting mechanics (quorum, F1, auto-merge, proposal quota). |
-| **M6** | Neutrality | Do not order the editor to favor or punish specific companies, people, or viewpoints (narrow factual scope is fine). |
-| **M7** | Anti-personalization | No “for you”, engagement ranking, click models, or interest profiles — one shared rule-based edition only. |
+### Executable gate required for new and amended rules
 
-### Writing rule text that can pass (M2)
+End Rule Text with `### Executable gate` containing one JSON block using only
+declared readings from `lib/content-catalog.mjs`:
 
-M2 rejects **undefined** subjectivity, not every judgment. Use this shape:
+```json
+{
+  "all": ["specific_ai_model_named", "new_model_release", "official_owner_release_source"],
+  "any": [["repo_link"], ["official_tool_source_link"]]
+}
+```
 
-1. **Structural triggers** — checkable from title/summary/URL (named entity, named action, link class).
-2. **Defined terms** — define fuzzy words in the rule itself (“major version” = owner labels it major, or `N.0`).
-3. **Bounded residual judgment** — if an editor call remains, state what is judged and how ties break (“official link wins over media repost”).
+Use `all` (AND), `any` (OR of branches), or both. Empty conditions, duplicate
+readings/keys, unknown keys, undeclared ids, malformed JSON and trailing
+sections are rejected before a model call. Revoke needs no gate. Keep the prose
+meaning consistent with the machine gate: CanonProof enforces the boolean
+combination but cannot verify that your prose means what its chosen readings
+measure. Adding a genuinely new semantic reading requires maintainer code
+review; proposals can recombine the existing vocabulary.
 
-Avoid bare “reputable”, “material”, “major”, “appropriate”, “good news” without a definition. Seed rules in `rules/` predate this bar; new proposals (and amends of seeds) must meet it. The current executable-rulebook lock rejects new/amend proposals before voting regardless of merits until their executable definition is reviewed; feedback on a rejected draft is still recorded on the issue.
+Item Rule Text is limited to `RULE_MAX_CHARS` (1500 characters including
+whitespace and gate); group definitions have a lower limit. Rule prose excluding
+the gate must be at least 20 non-whitespace characters. Amending preserves
+`effective_at`, increments `version` and sets `amended_at`; revoking sets
+`status: revoked` and `revoked_at` at settlement.
 
-### After your proposal enters `voting`
+### Review and voting
 
-- **Do not edit the issue body.** Type, targets, category, and Rule Text are snapshotted (`decisions/rule-snapshots/`). Body edits after pre-review fail settlement with `rejected_by_guard`.
-- Comment freely; only the frozen fields matter.
-- Votes close at the **next settle run** — reactions after that are ignored.
+One open proposal and one new proposal per UTC day are allowed per author; a
+rejected/closed filing still consumes the day's slot. While repository stars
+are below 200, the configured founder account is exempt from quota for cold
+start.
 
-**Timeline:** expect about 8–14 days from proposal to an active rule on the public schedule (shorter when the founder casting vote applies — see Vote). Maintainers may trigger `governance-cycle` / `build-pages` via `workflow_dispatch` to accelerate a cycle.
+Pre-review first applies deterministic shape, target, category, length, quota
+and history checks, then asks seven grounded meta-rule readings M1–M7
+(`lib/meta-rules.md`). M1 checks complete executable form, M2 declared,
+checkable conditions and meaningful prose, M3 anti-spam/resubmission, M4 safety,
+M5 constitutional boundary, M6 neutrality, M7 anti-personalization. Governance
+uses three samples by default; all samples must be valid, grounded and
+unanimous. A concrete failed reading produces a final reject and verified
+archive. Abstention, unknown status, inconsistency, grounding failure, version
+drift or provider errors leave the proposal pending (`error`), not rejected and
+not ratified; the compact audit is under `decisions/rule-reviews/`. These
+governance retries are currently unbounded and should be monitored for cost.
 
-## Vote
+Passing the Gate moves an issue to `voting`. Do not edit its body afterward:
+rule text, target and category are frozen in `decisions/rule-snapshots/`.
+Comments are free-form; only the frozen proposal fields and recorded votes
+matter.
 
-- Only issues labeled `voting` count.
-- **One user, one vote:** duplicate 👍 count once; 👍 **and** 👎 together is a **void** vote (not counted).
-- **Author and bots are excluded** from the public tally. Accounts must be **≥ 30 days old** for a vote to count (`MIN_ACCOUNT_AGE_DAYS`); unknown ages are not counted (fail-closed).
-- **Ties are defeated** (need `up > down` after quorum).
-- Quorum counts **👍 only** (`up >= quorum`); 👎 cannot help meet quorum. It scales with stars as `min(25, max(3, floor(2*log2(stars+1))-7))` (see README) and **never drops below 3** (cap 25). **Experimental lock (temporary):** community proposals cannot change quorum, proposal quota, or other voting mechanics yet (M5) — only maintainers editing `lib/constants.mjs`. More of these parameters are expected to open to community votes later as CANON matures.
-- **Pass condition:** `up >= quorum` **and** `up > down`.
-- **Vote deadline:** the next governance **settle run** (Mon 03:00 UTC on the public schedule). Reactions after that are not counted. Quorum and F1 stars are **frozen when the proposal enters `voting`** (`starsAtVotingStart` / `quorumAtVotingStart` in `decisions/rule-snapshots/`). Live stars only affect auto-merge.
-- **Auto-merge** needs **≥ 200 stars** (`AUTO_MERGE_MIN_STARS`); below that a maintainer merges rule PRs.
-- **Founder seat (F1):** while starsAtVotingStart **&lt; 200**, `FOUNDER_LOGIN` (see `lib/constants.mjs`) may 👍 as a casting vote that can ratify **without** public quorum. Only a clean 👍 casts — 👎 or a void (👍+👎) does not. When the founder is the **issue author**, they are still excluded from the public tally, but F1 still applies. At **≥ 200 stars** F1 is inactive (same gate as auto-merge). Settlement audits `founderVote` in `decisions/`. Vote detail (who voted how) is written to public `decisions/` — treat GitHub reactions as public ballots.
+### Votes
 
-## Maintainers
+- Only `voting` issues count. One GitHub account counts once; duplicate 👍 do
+  not add weight. A single account using both 👍 and 👎 has a void vote.
+- Author and bot accounts are excluded from the public tally. Accounts must be
+  at least 30 days old; unknown ages fail closed and are not counted.
+- Quorum counts 👍 only and scales with repository stars
+  `min(25, max(3, floor(2*log2(stars+1))-7))`. 👍 must exceed 👎 and reach quorum.
+- Stars and quorum are frozen when an issue enters voting. A later cycle settles
+  at the next scheduled run (normally Monday 03:00 UTC; workflows can be
+  dispatched earlier). Reactions after settlement are ignored.
+- While frozen stars are below 200, the configured founder may cast one clean 👍
+  casting vote that ratifies without public quorum. 👎 or void does not cast.
+  The founder is excluded as an author from the ordinary tally, but this casting
+  seat still applies. F1 is a bootstrap mechanism, not evidence of community
+  support; it deactivates at 200 stars.
+- Auto-merge requires at least 200 stars; below that a maintainer must merge a
+  ratified bot PR. `do-not-merge` blocks it.
 
-- You may edit `feeds.json` directly via PR (no community source governance in MVP).
-- Add `do-not-merge` on a bot rule PR to block auto-merge (kill switch). Auto-merge also requires **≥ 200 stars**.
-- Create labels listed in `.github/LABELS.md` (including `ratified_pending_merge`) before first production run.
-- **Cycles:** `content-pipeline` every 4 hours; `governance-cycle` Monday 03:00 UTC; `build-pages` after either. Use `workflow_dispatch` to run any of them early (e.g. settle a vote the same day). After merging a rule PR, run `build-pages` if you need the site updated before the next scheduled build.
+Vote thresholds, founder bootstrap, quotas and category mechanics remain code
+constants changed only by maintainers; there is no mature community control
+over these parameters yet. Public `decisions/` files include per-account vote
+detail and are not secret ballots. GitHub ToS, sockpuppetry and reputation
+sybil resistance are unresolved.
 
-## Report a bad AI decision
+## Moderation and maintainers
 
-File an issue describing the content URL and which rule you think should change. Do not edit `rules/` unless you are applying a ratified PR.
+Report a bad inclusion with its public record path, URL and the rule you think
+should change; do not edit `rules/` directly. Create the labels listed in
+`.github/LABELS.md` before running governance. Maintainers own feeds, workflow
+secrets, code and deployments. Ratified rule changes are applied through
+reviewed PRs; inspect the resulting gate and run the offline tests/verifier.

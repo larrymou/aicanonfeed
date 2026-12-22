@@ -12,6 +12,7 @@ concurrency:
 
 permissions:
   contents: write
+  issues: read
 
 jobs:
   build:

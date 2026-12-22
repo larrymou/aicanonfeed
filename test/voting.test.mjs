@@ -601,8 +601,6 @@ test("snapshotRebuildableFrom only trusts the embedded snapshot block", () => {
 });
 
 import {
-  normalizeModelVerdict,
-  normalizeContentVerdict,
   prMatchesFrozenIdentity,
   pickVoteWindow,
   filterReactionsByWindow,
@@ -616,32 +614,6 @@ test("extractReactionList unwraps the settle-reactions envelope", () => {
   assert.equal(extractReactionList({ reactions: {} }), null);
   assert.equal(extractReactionList({}), null);
   assert.equal(extractReactionList(null), null);
-});
-
-test("normalizeModelVerdict rejects unexpected JSON shapes", () => {
-  assert.equal(normalizeModelVerdict({ verdict: "pass" }).verdict, "pass");
-  assert.equal(normalizeModelVerdict({ verdict: "reject", reason: "x" }).verdict, "reject");
-  assert.equal(normalizeModelVerdict({}).ok, false);
-  assert.equal(normalizeModelVerdict({ verdict: "yes" }).ok, false);
-  assert.equal(normalizeModelVerdict({ verdict: "maybe" }).ok, false);
-  assert.equal(normalizeModelVerdict(null).ok, false);
-});
-
-test("normalizeContentVerdict requires an explicit boolean include", () => {
-  assert.equal(normalizeContentVerdict({ include: true }).include, true);
-  assert.equal(normalizeContentVerdict({ include: false }).include, false);
-  assert.equal(normalizeContentVerdict({}).ok, false);
-  assert.equal(normalizeContentVerdict({ include: "yes" }).ok, false);
-  assert.equal(normalizeContentVerdict(null).ok, false);
-});
-
-test("normalizeContentVerdict treats include:true with bad matchedRuleId as protocol error", () => {
-  const known = new Set(["3-1", "5-1"]);
-  assert.equal(normalizeContentVerdict({ include: true, matchedRuleId: "3-1" }, { knownRuleIds: known }).ok, true);
-  assert.equal(normalizeContentVerdict({ include: true }, { knownRuleIds: known }).ok, false);
-  assert.equal(normalizeContentVerdict({ include: true, matchedRuleId: "9-9" }, { knownRuleIds: known }).ok, false);
-  // Without a known-set, include alone is still valid (legacy callers).
-  assert.equal(normalizeContentVerdict({ include: true }).ok, true);
 });
 
 import {

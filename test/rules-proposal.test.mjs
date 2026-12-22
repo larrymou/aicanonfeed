@@ -10,7 +10,6 @@ import {
   parseCategory,
   parseRuleText,
   buildRuleFile,
-  evidenceMetaFromRuleFile,
   parseFrontmatter,
   loadActiveRules,
   loadActiveItems,
@@ -124,8 +123,7 @@ test("evaluateProposalBody rejects a new rule when target group status is missin
     "## Rule Text",
     "Include documented industry events with a clear primary source.",
     "",
-    "## Evidence Contract",
-    "evidence_any: title; summary",
+    "Retired groups cannot receive new rules.",
   ].join("\n");
   const result = evaluateProposalBody(body, { rulesDir });
   assert.equal(result.ok, false);
@@ -335,43 +333,23 @@ test("buildRuleFile preserves effectiveAt and writes revokedReason", () => {
   assert.doesNotMatch(r.body, /Superseded by/);
 });
 
-test("buildRuleFile writes and preserves evidence contract metadata", () => {
+test("buildRuleFile preserves an executable gate in Rule Text and never invents legacy evidence metadata", () => {
+  const text = "Include official model launches.\n\n### Executable gate\n\n```json\n{\"all\":[\"new_model_release\"]}\n```";
   const md = buildRuleFile({
     id: "1-1",
     type: "item",
     group: "1",
     category: "model-releases",
-    text: "Include official model launches.",
+    text,
     status: "active",
     source: "seed",
     version: 3,
     amendedAt: "2026-09-25",
-    requiresEvidence: ["page_content"],
-    evidenceAny: [["official_domain"], ["page_author"]],
   });
-  const { data } = parseFrontmatter(md);
-  assert.equal(data.requires_evidence, "page_content");
-  assert.equal(data.evidence_any, "official_domain; page_author");
-
-  const meta = evidenceMetaFromRuleFile({ data });
-  assert.deepEqual(meta.requiresEvidence, ["page_content"]);
-  assert.deepEqual(meta.evidenceAny, [["official_domain"], ["page_author"]]);
-
-  // Amend rebuild keeps the contract when preserve carries the meta.
-  const rebuilt = buildRuleFile({
-    id: "1-1",
-    type: "item",
-    group: "1",
-    category: "model-releases",
-    text: "Include official model launches (amended).",
-    status: "active",
-    source: "seed",
-    version: 4,
-    ...meta,
-  });
-  const b = parseFrontmatter(rebuilt);
-  assert.equal(b.data.requires_evidence, "page_content");
-  assert.equal(b.data.evidence_any, "official_domain; page_author");
+  const { data, body } = parseFrontmatter(md);
+  assert.equal(data.requires_evidence, undefined);
+  assert.equal(data.evidence_any, undefined);
+  assert.equal(body, text);
 });
 
 test("buildRuleFile defaults effective_at to today when omitted", () => {

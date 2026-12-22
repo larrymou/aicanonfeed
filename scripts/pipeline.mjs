@@ -6,15 +6,15 @@
 import fs from "node:fs";
 import path from "node:path";
 import Parser from "rss-parser";
-import { FEED_MAX_NEW_PER_RUN, SUMMARY_MAX_CHARS, DEFAULT_SOURCE_MAX_PER_RUN, RESEARCH_RUN_SHARE_MAX, isResearchCategory, effectiveMaxAgeDays, PAGE_FACTS_MAX_PER_RUN, PAGE_FACTS_TIMEOUT_MS } from "../lib/constants.mjs";
+import { FEED_MAX_NEW_PER_RUN, CONTENT_RETRY_MAX_ATTEMPTS, SUMMARY_MAX_CHARS, DEFAULT_SOURCE_MAX_PER_RUN, RESEARCH_RUN_SHARE_MAX, isResearchCategory, effectiveMaxAgeDays } from "../lib/constants.mjs";
 import { loadActiveRules } from "../lib/rules.mjs";
 import { urlHash, loadSeenHashes, appendIndex, claimUrlHash } from "../lib/hash.mjs";
-import { buildObservedEvidence, FUTURE_SKEW_MS } from "../lib/evidence.mjs";
-import { fetchPageFacts } from "../lib/page-facts.mjs";
+import { buildObservedEvidence, FUTURE_SKEW_MS } from "../lib/observations.mjs";
 import { fetchFeedText, sanitizeRssXml } from "../lib/feed-xml.mjs";
 import { researchAdmission, researchCandidateCap, countsAsResearch } from "../lib/pipeline-policy.mjs";
 import { commitPaths } from "../lib/git-commit.mjs";
 import { createContentAdjudicator } from "../lib/canonproof/content-adjudicator.mjs";
+import { buildContentReviewRecord } from "../lib/content-record.mjs";
 
 const ROOT = process.cwd();
 const contentDir = path.join(ROOT, "decisions", "content-reviews");
@@ -123,37 +123,32 @@ async function main() {
   fs.mkdirSync(contentDir, { recursive: true });
   fs.mkdirSync(runsDir, { recursive: true });
   fs.writeFileSync(pendingResearchJournal, "", "utf8");
-  let uncheckpointedAuditEvents = 0;
   const appendResearchEvent = (event) => {
     fs.appendFileSync(
       pendingResearchJournal,
       JSON.stringify({ runId, recordedAt: new Date().toISOString(), ...event }) + "\n",
       "utf8",
     );
-    uncheckpointedAuditEvents++;
   };
-  const persistRunAudit = (force = false) => {
-    if (
-      process.env.GITHUB_ACTIONS !== "true" ||
-      (!force && uncheckpointedAuditEvents === 0)
-    ) return;
+  // One commit/push per completed run (or at most one in the abort handler).
+  // Per-item pushes created thousands of ledger commits and amplified GitHub
+  // contention without adding crash recovery for local, uncommitted files.
+  const persistRunAudit = () => {
+    if (process.env.GITHUB_ACTIONS !== "true") return;
     const persisted = commitPaths(
       ["decisions"],
-      `chore: checkpoint content audit ${runId}`,
+      `chore: record content run ${runId}`,
     );
     if (!persisted.ok) {
       throw new Error(`Content audit checkpoint failed: ${persisted.error || "unknown error"}`);
     }
-    uncheckpointedAuditEvents = 0;
   };
   const writeResearchEvent = (event) => {
     appendResearchEvent(event);
-    persistRunAudit();
   };
-  // Publish the run identity before fetching feeds so an interrupted run
-  // without research candidates can still be distinguished from an old run.
+  // Publish the local run identity before fetching feeds. It is committed with
+  // the final decisions (or the abort audit) as one snapshot.
   appendResearchEvent({ event: "run_started" });
-  persistRunAudit();
 
   const parser = new Parser({
     customFields: {
@@ -167,21 +162,21 @@ async function main() {
   const feeds = JSON.parse(fs.readFileSync(path.join(ROOT, "feeds.json"), "utf8"));
   const { items, skipped } = loadActiveRules(path.join(ROOT, "rules"));
   log(`rules=${items.length}`, skipped.length ? `skipped=${JSON.stringify(skipped)}` : "");
-  if (!items.length) {
-    throw new Error("No active rules");
-  }
-
-  // Compile and pin the active rules. Missing/amended prose without a matching
-  // executable definition throws here, before any model call or decision.
+  // Compile the active rules. An invalid gate throws here, before any model
+  // call; an empty active set is a valid state in which every item is
+  // final-rejected without contacting a model.
   const adjudicator = createContentAdjudicator({ env: process.env, items });
   const {
     model,
     modelVersion,
     samplesPerJudge,
-    ruleFingerprint,
-    rulebookDigest,
+    engine,
+    version: judgmentEngineVersion,
+    rulebookVersion,
     schemaDigest,
     planDigest,
+    rulebookDigest,
+    ruleFingerprint,
   } = adjudicator;
   log(
     `engine=@canon/proof@${adjudicator.version} model=${model} modelVersion=${modelVersion} samplesPerJudge=${samplesPerJudge} rulebookDigest=${rulebookDigest}`,
@@ -459,14 +454,6 @@ async function main() {
   let deferredByResearchShare = 0;
   let researchSlotsUsed = 0;
   let researchIncludedCount = 0;
-  let pageFactsFetched = 0;
-  let pageFactsOk = 0;
-  // Fetch linked-page metadata (host + author only, no body/version labels) only
-  // when an active Git-ratified Gate rule depends on a linked-page evidence kind.
-  const needsPageFacts = adjudicator.needsPageFacts;
-  if (!needsPageFacts) {
-    log("page-facts: skipped (no active Gate token needs linked-page evidence)");
-  }
   const pendingResearchIncludes = [];
 
   for (let i = 0; i < batch.length; i++) {
@@ -484,18 +471,10 @@ async function main() {
       log(`deadline hit at ${i}/${batch.length}; ${batch.length - i} item(s) deferred to next run`);
       break;
     }
-    // Linked-page facts (host + author only) — capped so Actions stays inside budget.
-    let pageFacts = null;
-    if (needsPageFacts && pageFactsFetched < PAGE_FACTS_MAX_PER_RUN) {
-      pageFactsFetched++;
-      pageFacts = await fetchPageFacts(item.link, { timeoutMs: PAGE_FACTS_TIMEOUT_MS });
-      if (pageFacts?.ok) pageFactsOk++;
-      else log(`page-facts miss ${item.link}: ${pageFacts?.reason || "unknown"}`);
-    }
-    const observed = buildObservedEvidence(item, pageFacts);
+    const observed = buildObservedEvidence(item);
     let result;
     try {
-      result = await adjudicator.adjudicate(item, observed, { pageFacts });
+      result = await adjudicator.adjudicate(item, observed);
     } catch (err) {
       result = {
         include: false,
@@ -509,34 +488,70 @@ async function main() {
         gateRecord: null,
       };
     }
-    runAudit.modelReviewedCount++;
+    if ((result.judgment?.activeRuleCount ?? 1) > 0) runAudit.modelReviewedCount++;
 
     if (result.gateStatus === "unknown") gateUnknown++;
     if (result.gateStatus === "rule_conflict") ruleConflict++;
-    const record = {
+    let record = buildContentReviewRecord({
+      adjudicator,
+      item,
+      result,
+      observed,
       runId,
-      urlHash: item.urlHash,
-      url: item.link,
-      sourceName: item.sourceName,
-      title: item.title,
-      summary: item.summary,
-      pubDate: item.pubDate,
       decidedAt,
-      include: result.include,
-      categoryId: result.categoryId,
-      matchedRuleId: result.matchedRuleId,
-      reason: result.reason,
-      evidenceStatus: result.evidenceStatus || null,
-      evidenceCitations: result.evidenceCitations || [],
-      observedEvidence: observed,
-      ruleFingerprint,
-      model,
-      modelVersion,
-      // Compact audit summary for every decided/attempted item. A full
-      // self-contained GateRecord is attached below only for included items.
-      judgment: result.judgment ?? null,
-      ...(result.gateRecord ? { gateRecord: result.gateRecord } : {}),
-    };
+    });
+    const retryFile = path.join(ROOT, "decisions", "errors", `${item.urlHash}.json`);
+    if (result.error === true) {
+      let priorAttempts = 0;
+      try {
+        const prior = JSON.parse(fs.readFileSync(retryFile, "utf8"));
+        priorAttempts = Number.isInteger(prior?.retryAttempts?.attempt)
+          ? prior.retryAttempts.attempt
+          : 0;
+      } catch {
+        /* first attempt or unreadable prior audit */
+      }
+      const attempt = priorAttempts + 1;
+      const retryAttempts = { attempt, maxAttempts: CONTENT_RETRY_MAX_ATTEMPTS };
+      if (attempt < CONTENT_RETRY_MAX_ATTEMPTS) {
+        record = buildContentReviewRecord({
+          adjudicator,
+          item,
+          result: { ...result, retryAttempts },
+          observed,
+          runId,
+          decidedAt,
+        });
+        writeJsonAtomic(retryFile, record);
+        errors++;
+        runAudit.errorCount = errors;
+        log(
+          `RETRY ${attempt}/${CONTENT_RETRY_MAX_ATTEMPTS} ${item.sourceName} ${result.gateStatus} ${item.title.slice(0, 60)}`,
+        );
+        continue;
+      }
+      // Bounded automatic retries: retain the compact audit as a final
+      // non-include, mark the item seen, and require human/rule intervention
+      // to revisit it. Never perpetually re-bill the same unresolved item.
+      result.error = false;
+      result.include = false;
+      result.evidenceStatus = "insufficient";
+      result.retryAttempts = retryAttempts;
+      result.retryExhausted = {
+        attempts: attempt,
+        maxAttempts: CONTENT_RETRY_MAX_ATTEMPTS,
+        lastGateStatus: result.gateStatus,
+      };
+      result.reason = `${result.reason} Automatic retries exhausted (${attempt}/${CONTENT_RETRY_MAX_ATTEMPTS}); final non-include pending human or rule review.`;
+      record = buildContentReviewRecord({
+        adjudicator,
+        item,
+        result,
+        observed,
+        runId,
+        decidedAt,
+      });
+    }
     const researchSlot = researchAdmission({
       include: result.include,
       categoryId: result.categoryId,
@@ -601,9 +616,6 @@ async function main() {
       runAudit.includedCount = included;
       appendIndex(indexFile, [{ urlHash: item.urlHash, url: item.link, decidedAt }]);
     }
-    // Ordinary decisions and retryable model errors need the same incremental
-    // durability as research events; a hard Actions timeout skips finalizers.
-    persistRunAudit(true);
     log(
       `${result.include ? "IN " : "OUT"} ${item.sourceName} ${result.evidenceStatus || "-"} ${result.matchedRuleId || "-"} ${item.title.slice(0, 60)}`,
     );
@@ -698,8 +710,6 @@ async function main() {
     deferredByDeadline,
     deferredByResearchShare,
     modelReviewed: runAudit.modelReviewedCount,
-    pageFactsFetched,
-    pageFactsOk,
     notReviewed: dropped,
     // notReviewed vs decided: items in notReviewed never entered a Gate;
     // decided items have include true|false records under content-reviews/.
@@ -710,7 +720,7 @@ async function main() {
     uniqueJsonPath(runsDir, `${Date.now()}.json`),
     runSummary,
   );
-  persistRunAudit(true);
+  persistRunAudit();
   log(`done included=${included}/${batch.length} decided=${decided} notReviewed=${dropped.length}`);
 }
 

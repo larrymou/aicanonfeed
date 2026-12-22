@@ -32,14 +32,7 @@ import {
   settlementCommentIdentity,
   settlementCommentMarker,
 } from "../lib/settlement-comments.mjs";
-import {
-  parseEvidenceContractSection,
-  normalizeEvidenceContract,
-  contractForRuleBuild,
-  EVIDENCE_ENGINE_VERSION,
-} from "../lib/evidence.mjs";
 import { createGovernanceAdjudicator } from "../lib/canonproof/governance-adjudicator.mjs";
-import { EXECUTABLE_RULEBOOK_LOCK_REASON, isExecutableProposalType } from "../lib/canonproof/governance-rulebook.mjs";
 import {
   loadActiveRules,
   reservedRuleIds,
@@ -55,7 +48,6 @@ import {
   startOfUtcDay,
   filterCreatedOnUtcDay,
   buildRuleFile,
-  evidenceMetaFromRuleFile,
   nextFreeItemNumber,
 } from "../lib/rules.mjs";
 import { scanRuleText } from "../lib/rule-guard.mjs";
@@ -195,11 +187,6 @@ async function markSnapshotNeedsManual(issueNumber, priorPass) {
     }
   }
   return true;
-}
-
-/** Canonical form of an evidence contract for snapshot-vs-live comparison. */
-function normalizeContract(contract) {
-  return normalizeEvidenceContract(contract);
 }
 
 /** Latest pre-review decision for an issue (for error-comment dedupe). */
@@ -406,8 +393,6 @@ function inheritVoteFields(issueNumber, extra = {}) {
     prBaseOwner: extra.prBaseOwner ?? prior.prBaseOwner ?? prior.prRequest?.owner ?? snap.baseOwner ?? null,
     prBaseRepo: extra.prBaseRepo ?? prior.prBaseRepo ?? prior.prRequest?.repo ?? snap.baseRepo ?? null,
     prBaseRef: extra.prBaseRef ?? prior.prBaseRef ?? prior.prRequest?.base ?? snap.baseRef ?? "main",
-    evidenceEngineVersion:
-      extra.evidenceEngineVersion ?? prior.evidenceEngineVersion ?? null,
   };
 }
 
@@ -1134,27 +1119,13 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
         const liveTarget = parseTargetRule(issue.body || "") || null;
         const liveType = parseProposalType(issue.body || "") || null;
         const liveTargetGroup = parseTargetGroup(issue.body || "") || null;
-        const liveContract = parseEvidenceContractSection(issue.body || "");
-        const snapContract = snap.evidenceContract || {
-          requiresEvidence: [],
-          evidenceAny: [],
-          declared: false,
-        };
-        const contractChanged =
-          normalizeContract(snapContract) !==
-          normalizeContract({
-            requiresEvidence: liveContract.requiresEvidence,
-            evidenceAny: liveContract.evidenceAny,
-            declared: !liveContract.empty,
-          });
         const snapText = String(snap.ruleText || "").trim();
         const changed =
           (snap.proposalType && liveType !== snap.proposalType) ||
           (snap.category && liveCategory !== snap.category) ||
           (snapText && liveText !== snapText) ||
           (snap.targetRuleId && liveTarget !== snap.targetRuleId) ||
-          (snap.targetGroup && liveTargetGroup !== snap.targetGroup) ||
-          contractChanged;
+          (snap.targetGroup && liveTargetGroup !== snap.targetGroup);
         if (changed) {
           guardError = "Issue body changed after pre-review snapshot";
           outcome = "rejected_by_guard";
@@ -1231,7 +1202,6 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
                 outcome = "rejected_by_guard";
               } else {
                 const filePath = ruleFileName(nextId);
-                const frozenContract = contractForRuleBuild(snap0?.evidenceContract);
                 const content = buildRuleFile({
                   id: nextId,
                   type: "item",
@@ -1240,8 +1210,6 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
                   text,
                   status: "active",
                   source: "community",
-                  requiresEvidence: frozenContract.requiresEvidence,
-                  evidenceAny: frozenContract.evidenceAny,
                 });
                 const branch = `rule/${nextId}-from-${issue.number}`;
                 const prRequest = {
@@ -1287,7 +1255,6 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
                   prBaseRef: "main",
                   nextId,
                   skippedMerge: true,
-                  evidenceEngineVersion: EVIDENCE_ENGINE_VERSION,
                   settledAt: new Date().toISOString(),
                 });
                 if (!persistDecisions(`create-pr-${issue.number}`)) {
@@ -1335,7 +1302,6 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
                   prType: "new",
                   nextId,
                   skippedMerge: true,
-                  evidenceEngineVersion: EVIDENCE_ENGINE_VERSION,
                   settledAt: new Date().toISOString(),
                 });
                 // Preserve pre-review snapshot; write settlement info separately
@@ -1457,17 +1423,6 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
                 // (or this instant) so a next-day retry cannot rebuild a different
                 // blob than the one already on the PR branch.
                 const today = (voteDeadlineAt || new Date().toISOString()).slice(0, 10);
-                const inherited = evidenceMetaFromRuleFile(existing);
-                const declaredContract =
-                  snap0?.evidenceContract && snap0.evidenceContract.declared
-                    ? snap0.evidenceContract
-                    : null;
-                const requiresEvidence = declaredContract
-                  ? declaredContract.requiresEvidence || []
-                  : inherited.requiresEvidence;
-                const evidenceAny = declaredContract
-                  ? declaredContract.evidenceAny || []
-                  : inherited.evidenceAny;
                 const preserve = {
                   id: targetRuleId,
                   type: existing.type,
@@ -1478,8 +1433,6 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
                   version: (Number(existing.data?.version) || 1) + 1,
                   amendedAt: today,
                   effectiveAt: existing.data?.effective_at || null,
-                  requiresEvidence,
-                  evidenceAny,
                 };
                 const content =
                   pType === "amend"
@@ -1534,7 +1487,6 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
                   prBaseRef: "main",
                   nextId: targetRuleId,
                   skippedMerge: true,
-                  evidenceEngineVersion: EVIDENCE_ENGINE_VERSION,
                   settledAt: new Date().toISOString(),
                 });
                 if (!persistDecisions(`create-pr-${issue.number}`)) {
@@ -1581,7 +1533,6 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
                   prType: pType,
                   nextId: targetRuleId,
                   skippedMerge: true,
-                  evidenceEngineVersion: EVIDENCE_ENGINE_VERSION,
                   settledAt: new Date().toISOString(),
                 });
                 // Preserve pre-review snapshot; write settlement info separately
@@ -1834,7 +1785,6 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
       prBaseRef: frozen.prBaseRef ?? frozen.prRequest?.base ?? snapRec.baseRef ?? "main",
       guardError,
       skippedMerge,
-      evidenceEngineVersion: EVIDENCE_ENGINE_VERSION,
       settledAt,
     });
 
@@ -3078,19 +3028,6 @@ async function preReviewPhase({ metaRules, stars, rulesFresh = true }) {
     let gate = evaluateProposalBody(issue.body || "", {
       rulesDir: path.join(ROOT, "rules"),
     });
-    // Executable-rulebook lock for this reference slice. Revocation removes a
-    // compiled rule (or parent group) and still executes as a subset; new or
-    // amended semantic rule text has no reviewed CanonProof token/rule mapping.
-    // Do not let it into voting where it would brick the fail-closed executor.
-    if (gate.ok && !isExecutableProposalType(gate.fields.proposalType)) {
-      gate = {
-        ok: false,
-        code: "executable_rule_required",
-        matchedMetaRules: ["M1"],
-        reason: EXECUTABLE_RULEBOOK_LOCK_REASON,
-        message: EXECUTABLE_RULEBOOK_LOCK_REASON,
-      };
-    }
     if (!gate.ok) {
       // Rules-dependent misses (target/group not on disk, inactive, category
       // mismatch) must not hard-reject when the local checkout is stale — a
@@ -3236,12 +3173,14 @@ async function preReviewPhase({ metaRules, stars, rulesFresh = true }) {
       ruleFingerprint: outcome.ruleFingerprint,
       model: outcome.model,
       modelVersion: outcome.modelVersion,
+      samplesPerJudge: outcome.samplesPerJudge ?? null,
       judgment: outcome.judgment,
       ...(outcome.gateRecord ? { gateRecord: outcome.gateRecord } : {}),
     };
 
     if (verdict === "pass") {
-      // Freeze the reviewed gate.fields (not a re-parse) + evidence contract.
+      // Freeze the reviewed gate.fields (not a re-parse). Rule Text includes
+      // both the prose and its executable gate, so voters approve both.
       const frozenSnapshot = {
         issueNumber: issue.number,
         category: gate.fields.category,
@@ -3249,11 +3188,6 @@ async function preReviewPhase({ metaRules, stars, rulesFresh = true }) {
         proposalType: gate.fields.proposalType,
         targetRuleId: gate.fields.targetRuleId || null,
         targetGroup: gate.fields.targetGroup || null,
-        evidenceContract: gate.fields.evidenceContract || {
-          requiresEvidence: [],
-          evidenceAny: [],
-          declared: false,
-        },
         starsAtVotingStart: stars,
         quorumAtVotingStart: quorumForStars(stars),
         voteDeadline: "settle",
@@ -3270,7 +3204,6 @@ async function preReviewPhase({ metaRules, stars, rulesFresh = true }) {
         proposalType: pType,
         targetRuleId: targetRuleId || null,
         matchedMetaRules: matched,
-        evidenceContract: gate.fields.evidenceContract || null,
         snapshot: frozenSnapshot,
         ...gateAudit,
         reviewedAt: new Date().toISOString(),
@@ -3352,7 +3285,6 @@ async function preReviewPhase({ metaRules, stars, rulesFresh = true }) {
         proposalType: pType,
         targetRuleId: targetRuleId || null,
         matchedMetaRules: matched,
-        evidenceContract: gate.fields.evidenceContract || null,
         ...gateAudit,
         reviewedAt: new Date().toISOString(),
       });
@@ -3499,7 +3431,6 @@ async function main() {
     terminalReconciled,
     settled,
     reviewed,
-    evidenceEngineVersion: EVIDENCE_ENGINE_VERSION,
   };
   writeDecision(`cycle-summary-${Date.now()}.json`, summary);
   log("done", JSON.stringify(summary));

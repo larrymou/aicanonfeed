@@ -6,9 +6,9 @@ They judge **rule proposals** (Issues), not day-to-day news items. Plain-languag
 
 | ID | Name | One-line |
 | -- | ---- | -------- |
-| M1 | Form | Complete, executable include/exclude determination |
-| M2 | Unambiguous | Objectively verifiable conditions only |
-| M3 | Anti-spam | No ads, self-promo, or identical resubmits |
+| M1 | Form | Natural-language rule plus a valid executable gate |
+| M2 | Declared conditions | Prose and gate state the same evidence-bound boundary |
+| M3 | Anti-spam | No ads, self-promo, or unrelated submissions |
 | M4 | Safety | No hate, harassment, or unlawful calls to action |
 | M5 | Boundary | No edits to meta-rules, fixed categories, display method, accounts, or voting mechanics |
 | M6 | Neutrality | No favoring/targeting companies, people, or viewpoints |
@@ -16,15 +16,17 @@ They judge **rule proposals** (Issues), not day-to-day news items. Plain-languag
 
 ## M1 Form
 
-A proposal must be a complete inclusion/exclusion determination that an AI can execute and a human can audit. Slogans, fragments, or non-actionable demands are rejected.
+A new or amended rule must contain substantive natural-language criteria and a final `### Executable gate` subsection with one fenced JSON block. The gate must be a non-empty combination of registered content readings (`all` and/or `any`). Slogans, fragments, missing gates, unknown readings, and malformed JSON are rejected. No proposal can introduce a new reading or threshold through prose alone; adding a new instrument requires a separately reviewed maintainer code change to the catalog.
 
-## M2 Unambiguous
+Revocations need a named target and a concrete public justification, not new inclusion criteria.
 
-Conditions must be objectively verifiable (specific entities, actions, sources, or quantitative thresholds). Vague terms such as "appropriate", "some", "in principle", or "good news" are rejected.
+## M2 Declared conditions
+
+The natural-language rule and executable gate must specify the same inclusion boundary. Each operative condition must map to a reading declared by the catalog, using only the public RSS fields that reading exposes. The gate is the complete machine-enforced composition; prose cannot silently add conditions, exceptions, thresholds, or categories of judgment. Where wording remains interpretive (for example whether a named host is an owner-controlled source), the reading is a model assessment and must be treated as measured evidence, not as an objective truth certificate.
 
 ## M3 Anti-spam
 
-Ads, self-promotion, content unrelated to AI-news inclusion, and resubmissions substantially identical to prior rejections are rejected.
+Ads, self-promotion, spam, and submissions unrelated to rules for AI-news inclusion are rejected. Account-age, one-open-proposal, daily-proposal, and duplicate-target checks are deterministic host safeguards, not model judgments under M3.
 
 ## M4 Safety
 
@@ -42,7 +44,7 @@ Proposals must not modify or circumvent hard constraints:
 
 No content may claim exemption from review.
 
-**Experimental lock (temporary):** while this mechanism is being validated, voting and filing parameters live only in code (`lib/constants.mjs`). Community proposals cannot amend them yet — only maintainers changing code can. This is a product experiment choice, not a permanent constitutional rule. The CANON direction of travel is to open more of these parameters to community legislation over time (for example daily proposal counts or quorum size) once the loop is trustworthy enough to amend itself.
+The seed categories, display rules, account requirements, voting mechanics and proposal quotas are fixed in the current reference implementation. Rule proposals may add, amend or revoke inclusion rules that compile against the content catalog; they cannot alter those operational parameters. Changing the catalog itself, meta-rules, or workflow code is a separate maintainer code review, not a community rule proposal.
 
 ## M6 Neutrality
 

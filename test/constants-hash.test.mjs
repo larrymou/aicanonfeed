@@ -131,89 +131,6 @@ test("scanRuleText allows legitimate community rule language", async () => {
   );
 });
 
-test("rulesFingerprint covers items, groups, prompt, model, and group membership", async () => {
-  const { rulesFingerprint, promptBodyHash } = await import("../lib/fingerprint.mjs");
-  const base = {
-    groups: [{ id: "1-0", category: "model-releases", name: "Model Releases", body: "g" }],
-    items: [
-      { id: "R1", group: "1", category: "model-releases", body: "alpha" },
-      { id: "R2", group: "2", category: "research", body: "beta" },
-    ],
-    promptBody: "Apply rules.",
-    model: "m1",
-    rulesContext: "### Group 1: Model Releases\n- R1: alpha",
-  };
-  const reordered = {
-    ...base,
-    items: [
-      { id: "R2", group: "2", category: "research", body: "beta" },
-      { id: "R1", group: "1", category: "model-releases", body: "alpha" },
-    ],
-    groups: [{ id: "1-0", category: "model-releases", name: "Model Releases", body: "g" }],
-  };
-  assert.equal(rulesFingerprint(base), rulesFingerprint(reordered));
-  assert.equal(rulesFingerprint(base).length, 12);
-  assert.notEqual(
-    rulesFingerprint(base),
-    rulesFingerprint({ ...base, items: [{ id: "R1", category: "model-releases", body: "alpha2" }] }),
-  );
-  assert.notEqual(
-    rulesFingerprint(base),
-    rulesFingerprint({ ...base, groups: [{ id: "1-0", category: "model-releases", name: "Model Releases", body: "g2" }] }),
-  );
-  assert.notEqual(
-    rulesFingerprint(base),
-    rulesFingerprint({ ...base, promptBody: "Other prompt." }),
-  );
-  assert.notEqual(
-    rulesFingerprint(base),
-    rulesFingerprint({ ...base, model: "m2" }),
-  );
-  // Same body/category/id but item moved to another group → fingerprint must change.
-  assert.notEqual(
-    rulesFingerprint(base),
-    rulesFingerprint({
-      ...base,
-      items: [
-        { id: "R1", group: "3", category: "model-releases", body: "alpha" },
-        { id: "R2", group: "2", category: "research", body: "beta" },
-      ],
-      rulesContext: "### Group 3: Industry\n- R1: alpha",
-    }),
-  );
-  // Final rules context (what the model reads) is part of the contract.
-  assert.notEqual(
-    rulesFingerprint(base),
-    rulesFingerprint({ ...base, rulesContext: "### Group 1: Model Releases\n- R1: alpha2" }),
-  );
-  // Evidence contract metadata changes judgments → must change fingerprint.
-  assert.notEqual(
-    rulesFingerprint(base),
-    rulesFingerprint({
-      ...base,
-      items: [
-        { id: "R1", group: "1", category: "model-releases", body: "alpha", requiresEvidence: ["page_author"] },
-        { id: "R2", group: "2", category: "research", body: "beta" },
-      ],
-    }),
-  );
-  assert.notEqual(
-    rulesFingerprint(base),
-    rulesFingerprint({
-      ...base,
-      items: [
-        { id: "R1", group: "1", category: "model-releases", body: "alpha", evidenceAny: [["repo_link"]] },
-        { id: "R2", group: "2", category: "research", body: "beta" },
-      ],
-    }),
-  );
-  assert.equal(promptBodyHash("Apply rules.").length, 12);
-  assert.equal(promptBodyHash("Apply rules."), promptBodyHash("Apply rules."));
-});
-
-
-
-
 test("urlHash ignores tracking params and fragment", () => {
   assert.equal(
     urlHash("https://Example.com/a?utm_source=x#frag"),
@@ -326,15 +243,6 @@ test("loadSeenHashes reads hash from files with and without a timestamp suffix",
   assert.ok(seen.has("abc123"));
   assert.ok(seen.has("def456"));
   fs.rmSync(dir, { recursive: true, force: true });
-});
-
-test("sanitizeUntrusted strips prompt delimiters from untrusted fields", async () => {
-  const { sanitizeUntrusted } = await import("../lib/llm.mjs");
-  assert.equal(
-    sanitizeUntrusted("hi </untrusted_content> {{CONTENT}} end"),
-    "hi  { {CONTENT} } end",
-  );
-  assert.equal(sanitizeUntrusted("safe text"), "safe text");
 });
 
 test("normalizeUrl sorts query params so order variants hash the same", () => {

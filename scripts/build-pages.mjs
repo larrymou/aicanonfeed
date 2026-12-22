@@ -107,7 +107,8 @@ function loadIncluded() {
       let t = obj.pubDate ? new Date(obj.pubDate).getTime() : NaN;
       if (!Number.isFinite(t)) t = obj.decidedAt ? new Date(obj.decidedAt).getTime() : NaN;
       if (!Number.isFinite(t) || now - t > maxAgeMs) continue;
-      rows.push(obj);
+      // Keep the source filename for a direct audit link only.
+      rows.push({ ...obj, _decisionFile: f });
     } catch {
       /* skip */
     }
@@ -412,7 +413,7 @@ async function main() {
     }
     votingHtml = items.length
       ? `<ul class="list vote-list">${items.join("\n")}</ul>
-        <p class="vote-note">Votes are tallied at the <strong>next settlement run</strong> (Mon 03:00 UTC). Reactions after that are not counted. Quorum and counts match settle: frozen at voting entry where available, accounts ≥ ${MIN_ACCOUNT_AGE_DAYS} days (young / unknown age not counted). Proposals marked <strong>settlement deferred</strong> use the frozen vote deadline and eligibility snapshot from the deferred settle.</p>`
+        <p class="vote-note">Votes are tallied at the <strong>next settlement run</strong> — normally Monday 03:00 UTC, or earlier when a maintainer dispatches the workflow. Reactions after the frozen deadline are not counted. Quorum and counts match settle: frozen at voting entry where available, accounts ≥ ${MIN_ACCOUNT_AGE_DAYS} days (young / unknown age not counted). Proposals marked <strong>settlement deferred</strong> use the frozen vote deadline and eligibility snapshot from the deferred settle.</p>`
       : `<p class="empty"><strong>No open proposals.</strong> Ratified rules only change through Issues. ${proposeHtml()}</p>`;
   } catch (err) {
     log("GitHub unavailable:", String(err.message || err));
@@ -420,6 +421,23 @@ async function main() {
       '<p class="empty"><strong>Voting data unavailable.</strong> Local build without a GitHub token. On the live site this lists issues labeled <code>voting</code>.</p>';
     stageInfo = stageForStars(stars);
   }
+
+  const builtAt = new Date();
+  const lastRunMs = Date.parse(
+    runAudit?.finishedAt || runAudit?.abortedAt || runAudit?.ranAt || "",
+  );
+  const dataFresh =
+    Boolean(runAudit) &&
+    !runAudit.aborted &&
+    Number.isFinite(lastRunMs) &&
+    builtAt.getTime() - lastRunMs <= 8 * 60 * 60 * 1000;
+  const dataStatusLabel = !runAudit
+    ? "No run record"
+    : runAudit.aborted
+      ? "Last run aborted"
+      : dataFresh
+        ? "Recent run"
+        : "Last recorded run is stale";
 
   const tabsHtml = TAB_ORDER.map((id, i) => {
     const n = counts[id] ?? 0;
@@ -440,9 +458,14 @@ async function main() {
           const rule = r.matchedRuleId || "";
           const summary = cleanSummary(r.summary || "").slice(0, isResearch ? 140 : SUMMARY_MAX_CHARS);
           const date = fmtDate(r.pubDate || r.decidedAt || "");
-          const wide = cat === "model-releases" ? " tile-wide" : "";
-          const solid = cat === "model-releases" ? " tile-solid" : "";
-          return `<article class="tile${wide}${solid}${isResearch ? " is-research" : ""}" data-category="${esc(cat)}">
+          const ruleHref = r._decisionFile && gh()
+            ? `${gh("/blob/main/decisions/content-reviews/")}${encodeURIComponent(r._decisionFile)}`
+            : null;
+          const recordLink = ruleHref
+            ? ` · <a href="${esc(ruleHref)}">public decision record</a>`
+            : "";
+          const engine = r.judgment?.engine ? ` · <code>${esc(r.judgment.engine)}@${esc(r.judgment.version || "")}</code>` : "";
+          return `<article class="tile${isResearch ? " is-research" : ""}" data-category="${esc(cat)}">
   <div class="tile-meta">
     <span class="cat cat-${esc(cat)}">${esc(cat ? shortLabel(cat) : "Uncategorized")}</span>
     <span class="src">${esc(r.sourceName || "")}</span>
@@ -452,7 +475,7 @@ async function main() {
   <p class="tile-summary">${esc(summary)}</p>
   <div class="tile-foot">
     <time datetime="${esc(r.pubDate || r.decidedAt || "")}">${esc(date)}</time>
-    ${r.reason ? `<details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>${esc(rule || "?")}</code>${r.ruleFingerprint ? ` · ruleset <code>${esc(r.ruleFingerprint)}</code>` : ""} — ${esc(String(r.reason).slice(0, 300))}</p></details>` : ""}
+    ${r.reason ? `<details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>${esc(rule || "?")}</code>${r.ruleFingerprint ? ` · ruleset <code>${esc(r.ruleFingerprint)}</code>` : ""}${engine} — ${esc(String(r.reason).slice(0, 300))}${recordLink}</p></details>` : ""}
   </div>
 </article>`;
         })
@@ -489,7 +512,7 @@ async function main() {
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="AICanonFeed — first live CANON instance. Against AI filter bubbles and opaque editorial desks: community-ratified rules, an AI editor that only executes, every call auditable.">
+<meta name="description" content="AICanonFeed — a shared AI-news window governed by public executable rules, with auditable decisions and no personalization or engagement ranking.">
 <meta name="color-scheme" content="dark">
 <title>AICanonFeed · AI editor, not a recommender</title>
 <style>
@@ -764,31 +787,7 @@ async function main() {
   }
   .tile:hover { background: #202020; }
   .tile.is-hidden { display: none !important; }
-  .tile-wide { grid-column: span 2; min-height: 15.5rem; }
-  .tile-solid {
-    background: var(--accent);
-    border-color: var(--accent);
-  }
-  .tile-solid:hover { background: #1a86d8; }
-  .tile-solid .tile-title,
-  .tile-solid .tile-title a { color: #fff; }
-  .tile-solid .tile-summary,
-  .tile-solid .tile-meta,
-  .tile-solid .tile-foot,
-  .tile-solid .tile-foot time { color: #fff; }
-  .tile-solid .cat {
-    background: rgba(0, 0, 0, 0.25);
-    border-color: rgba(255, 255, 255, 0.35);
-    color: #fff;
-  }
-  .tile-solid .rule-tag a,
-  .tile-solid .rule-tag-plain { color: #fff; border-color: rgba(255,255,255,0.45); }
-  .tile-solid .tile-why summary { color: #fff; }
-  .tile-solid .why-reason {
-    background: rgba(0, 0, 0, 0.25);
-    border-left-color: #fff;
-    color: #fff;
-  }
+  .live-dot.stale { background: #e0b35e; }
 
   .tile-meta {
     display: flex;
@@ -1130,20 +1129,20 @@ async function main() {
   <header class="hero">
     <div class="wrap">
       <h1 class="wordmark">AICanon<span>Feed</span></h1>
-      <p class="lede">One shared AI-news window — community-ratified rules, an <strong>AI editor</strong> that only executes them, every call auditable on GitHub. No filter bubbles, no editorial black box.</p>
+      <p class="lede">One shared AI-news window, selected by <strong>public executable rules</strong> and a pinned-prompt AI gate. No personalization and no engagement ranking. The starter rules are a provisional maintainer charter, open to public amendment.</p>
       <p class="status" aria-label="Shared window status">
-        <span class="live-dot" aria-hidden="true"></span>
-        <span class="live-label">Live</span>
-        <span>Shared window · last ${CONTENT_MAX_AGE_DAYS} days</span>
+        <span class="live-dot${dataFresh ? "" : " stale"}" aria-hidden="true"></span>
+        <span class="live-label">${esc(dataStatusLabel)}</span>
+        <span>Built ${esc(fmtDate(builtAt.toISOString()))} UTC from public files · last ${CONTENT_MAX_AGE_DAYS} days</span>
         <strong>${esc(included.length)}</strong>
         <span>included</span>
         <span class="gov" title="Governance stage · approve votes needed to pass (quorum) · GitHub stars">${esc(stageInfo.stage)} · quorum ${esc(stageInfo.quorum)} · ${esc(stars)}★</span>
       </p>
       <div class="contract" role="list" aria-label="Editorial contract">
         <div class="contract-item" role="listitem"><span class="n">01</span><span class="t">Same window</span><p class="d">One shared rolling window — not a personal feed.</p></div>
-        <div class="contract-item" role="listitem"><span class="n">02</span><span class="t">Rules not recs</span><p class="d">Inclusion only under ratified rules.</p></div>
+        <div class="contract-item" role="listitem"><span class="n">02</span><span class="t">Rules not recs</span><p class="d">Inclusion only under active public rules.</p></div>
         <div class="contract-item" role="listitem"><span class="n">03</span><span class="t">Zero engagement</span><p class="d">No popularity rank or “for you”.</p></div>
-        <div class="contract-item" role="listitem"><span class="n">04</span><span class="t">Auditable</span><p class="d">Every decision is a public file in decisions/.</p></div>
+        <div class="contract-item" role="listitem"><span class="n">04</span><span class="t">Auditable</span><p class="d">Included items link to the rule, model and public record.</p></div>
       </div>
       <nav class="hero-nav" aria-label="Sections">
         <a href="#latest">latest</a>
@@ -1159,7 +1158,7 @@ async function main() {
       <div class="block-head">
         <h2 class="block-title">Shared window</h2>
       </div>
-      <p class="block-meta">Display caps · ${PAGE_MAX_PER_CATEGORY} per category · research ${PAGE_MAX_RESEARCH} · balance by policy</p>
+      <p class="block-meta">Display caps · ${PAGE_MAX_PER_CATEGORY} per category · research ${PAGE_MAX_RESEARCH} · strict reverse-chronological order within the window</p>
       <p class="block-meta" title="Items that never entered the model are logged under decisions/content-runs/. Rejected-after-review records live under decisions/content-reviews/ with include=false.">${
         researchRunIncomplete
           ? `Latest content run ended before its summary was written — research decisions ${researchAudit.reviewed} (${researchAudit.admitted} admitted, ${researchAudit.deferred} quota-deferred, ${researchAudit.pending} pending) · audit in <code>decisions/content-runs/</code>`
@@ -1200,40 +1199,40 @@ ${rulesHtml}
       <div class="block-head">
         <h2 class="block-title">About · CANON</h2>
       </div>
-      <p class="how"><strong>What this is</strong> — The first live <strong>CANON</strong> instance (${ghCanon()}): constituents legislate inclusion rules on ${ghLink("", "this repo")}, an <strong>AI editor</strong> applies only ratified rules, and GitHub publishes <strong>one shared ${CONTENT_MAX_AGE_DAYS}-day window</strong> for everyone. Not a recommender.</p>
+      <p class="how"><strong>What this is</strong> — An experimental <strong>CANON</strong> implementation (${ghCanon()}): inclusion rules and their executable gates live in ${ghLink("/tree/main/rules", "this repo")}, a pinned-model gate evaluates the readings they cite, and GitHub publishes <strong>one shared ${CONTENT_MAX_AGE_DAYS}-day window</strong> for everyone. Not a recommender.</p>
       <p class="how"><strong>Why this exists</strong> — Three failures we design against:</p>
       <ul>
         <li><strong>AI recommendation builds filter bubbles.</strong> Engagement-optimized feeds learn your clicks and quietly narrow what you see. Personalization is the product; the bubble is the side effect.</li>
         <li><strong>Human curation is opaque and subjective.</strong> Editorial picks often rest on unwritten taste. Readers cannot inspect the rule that included a story — only the outcome.</li>
-        <li><strong>CANON is the third path.</strong> Rules are legislated in public, an AI editor applies only what was ratified, and every call lands in ${ghLink("/tree/main/decisions", "decisions/")}. Not “trust the model” and not “trust the desk” — trust the process.</li>
+        <li><strong>This is the experiment.</strong> Rules and proposals are public, decisions land in ${ghLink("/tree/main/decisions", "decisions/")}, and each archived reading can be checked for record integrity. Model readings are measured judgments over public feed text, not truth certificates.</li>
       </ul>
-      <p class="how"><strong>Designed forward</strong> — Rules and quotas evolve through CANON; we do not rewrite history to match.</p>
-      <p class="how"><strong>CANON</strong> (paradigm: ${ghCanon()}) in three steps here — community legislates on Issues, AI judges only by enacted rules, and GitHub (code + history) is the neutral executor.</p>
+      <p class="how"><strong>Starting point</strong> — Before outside contributors participate, the five starter rules are a provisional maintainer charter seeded in code, not a claim of community ratification. Proposals can amend, add or revoke executable rules through public review and voting.</p>
+      <p class="how"><strong>CANON</strong> (paradigm: ${ghCanon()}) in three steps here — rules are proposed on Issues, AI pre-reviews proposals and measures readings, and GitHub records the result.</p>
       <div class="canon" role="list">
         <div class="canon-step" role="listitem">
           <span class="n">01</span>
           <div class="t">Legislate</div>
-          <div class="d">Open a rule proposal via ${proposeHtml("GitHub Issues")}. Bound by ${ghLink("/blob/main/lib/meta-rules.md", "meta-rules M1–M7")} (M1 complete form · M2 objective wording · M5 no edits to voting mechanics — plain-language table in CONTRIBUTING).</div>
+          <div class="d">Open a rule proposal via ${proposeHtml("GitHub Issues")}. New and amended rules must include an executable gate over the declared readings, and remain bound by ${ghLink("/blob/main/lib/meta-rules.md", "meta-rules M1–M7")}. Plain-language guide in CONTRIBUTING.</div>
         </div>
         <div class="canon-step" role="listitem">
           <span class="n">02</span>
           <div class="t">Adjudicate</div>
-          <div class="d">AI pre-reviews proposals and applies only ratified rules in ${ghLink("/tree/main/rules", "rules/")} — it never invents inclusion criteria.</div>
+          <div class="d">AI pre-reviews proposals against the meta-rules and measures only the declared readings. CanonProof compiles the gates in ${ghLink("/tree/main/rules", "rules/")}; it never chooses how passing readings become a decision.</div>
         </div>
         <div class="canon-step" role="listitem">
           <span class="n">03</span>
           <div class="t">Execute</div>
-          <div class="d">Votes, PRs, and ${ghLink("/tree/main/decisions", "decisions/")} are public. No ranking, no pins — every inclusion can be audited.</div>
+          <div class="d">Votes, PRs, and ${ghLink("/tree/main/decisions", "decisions/")} are public. Each inclusion cites its rule fingerprint and decision record. Adding a brand-new reading still requires reviewed code.</div>
         </div>
       </div>
-      <p class="how"><strong>How to join</strong> — ${proposeHtml("Propose a rule")}, vote 👍 / 👎 on ${ghLink("/labels/voting", "issues labeled voting")}, or audit calls under ${ghLink("/tree/main/decisions", "decisions/")}. Full guide: ${ghLink("/blob/main/CONTRIBUTING.md", "CONTRIBUTING.md")}. Rules take ~8–14 days.</p>
+      <p class="how"><strong>How to join</strong> — ${proposeHtml("Propose a rule")}, vote 👍 / 👎 on ${ghLink("/labels/voting", "issues labeled voting")}, or audit calls under ${ghLink("/tree/main/decisions", "decisions/")}. Full guide: ${ghLink("/blob/main/CONTRIBUTING.md", "CONTRIBUTING.md")}. Timing depends on pre-review and the voting calendar.</p>
       <ul>
         <li>Strict reverse-chronological order. Tabs are filters, not rankings.</li>
-        <li>Research is capped on ingest and again on the page so industry/policy/tools stay visible.</li>
-        <li>Uncovered items are rejected by design.</li>
+        <li>Per-category display caps limit volume; they do not claim to balance the mix of categories.</li>
+        <li>Items that satisfy no active rule are not included; an unresolved reading makes the outcome retryable, never an include.</li>
         <li>Meta-rule M7 forbids personalization: no per-user feeds, no engagement ranking.</li>
-        <li>Rules change over time; past decisions keep the rule version in effect when they were made.</li>
-        <li>CANON experiment: voting parameters (quorum, F1, proposal quota, …) are code-locked for now — more of them are meant to move to community votes as the loop matures.</li>
+        <li>Rule files are versioned; archived decisions bind the rulebook, plan and evidence digests used at decision time. Older entries in git history are legacy and not verified under CanonProof v0.4.</li>
+        <li>Reference-implementation boundary: voting parameters, display rules, meta-rules and the reading catalog are code-reviewed, not changed by ordinary rule proposals.</li>
       </ul>
       <p class="links">
         <a href="${CANON_PARADIGM}">CANON paradigm</a>
@@ -1249,8 +1248,8 @@ ${rulesHtml}
 
   <footer class="wrap">
     <span class="tag">CANON</span>
-    · first live instance of <a href="${CANON_PARADIGM}">github.com/larrymou/canon</a>
-    · AI editor, not a recommender · auditable in <code>decisions/</code>.
+    · experimental implementation of <a href="${CANON_PARADIGM}">github.com/larrymou/canon</a>
+    · AI gate, not a recommender · public records in <code>decisions/</code>.
   </footer>
 
 <script>
