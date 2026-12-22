@@ -1,0 +1,43 @@
+{
+  "runId": "run-1797937841276-pimvsf",
+  "urlHash": "012310c802ce84ee",
+  "url": "https://www.techmeme.com/261222/p14#a261222p14",
+  "sourceName": "Techmeme",
+  "title": "Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers (Wall Street Journal)",
+  "summary": "Wall Street Journal: Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers — The company is testing new ad products as it tries to monetize the AI overhaul of its core searc",
+  "pubDate": "2026-12-22T11:02:29.000Z",
+  "decidedAt": "2026-12-22T11:11:14.435Z",
+  "include": true,
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Reports a Google business/ad-monetization product test for AI Overviews and AI Mode, covered by WSJ via Techmeme — an industry business event, not a model release or research result.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "sourceName",
+    "pubDate",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Wall Street Journal: Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers — The company is testing new ad products as it tries to monetize the AI overhaul of its core searc",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261222/p14#a261222p14",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-22T11:02:29.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
