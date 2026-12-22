@@ -1,0 +1,227 @@
+{
+  "runId": "run-1797965867135-cgtv8u",
+  "urlHash": "fd11a2c641581e40",
+  "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+  "sourceName": "TechCrunch AI",
+  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+  "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+  "pubDate": "2026-12-22T13:33:18.000Z",
+  "decidedAt": "2026-12-22T18:57:53.997Z",
+  "include": false,
+  "error": true,
+  "gateStatus": "unknown",
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings); tentative pass under 3-1 is not final until all active rules resolve.",
+  "evidenceStatus": "needs_verification",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "summaryChars": 76,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-22T13:33:18.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "42a681c5d32a",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 2,
+  "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+  "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+  "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+  "samplesPerJudge": 1,
+  "retryAttempts": {
+    "attempt": 1,
+    "maxAttempts": 3
+  },
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 2,
+    "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+    "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+    "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+    "evidenceDigest": "sha256:e260aa4b3b8bc4dee7d9e0268c7e34b6dda1d0b9e62eeba2bf3bdcaa0ff232ff",
+    "status": "unknown",
+    "activeRuleCount": 5,
+    "matchedRuleId": null,
+    "matchedRuleDigest": null,
+    "matchedRecordDigest": null,
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "1",
+        "categoryId": "model-releases",
+        "status": "unknown",
+        "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
+        "caseDigest": "sha256:bdb99e9dfa2e2644e7f9a715dd2732e85fd0a7afb90aa4fb7b095abf2b22f6e4",
+        "evidenceDigest": "sha256:e260aa4b3b8bc4dee7d9e0268c7e34b6dda1d0b9e62eeba2bf3bdcaa0ff232ff",
+        "missing": [],
+        "unresolved": [
+          "official_owner_release_source"
+        ],
+        "resolutions": [
+          {
+            "tokenId": "specific_ai_model_named",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "new_model_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_owner_release_source",
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
+            "abstentions": 0,
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "1",
+        "categoryId": "research",
+        "status": "fail",
+        "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
+        "caseDigest": "sha256:766b99ca9637c9a9768156b32a867e922d7f8f68154a4a967f477b59b0a56641",
+        "evidenceDigest": "sha256:e260aa4b3b8bc4dee7d9e0268c7e34b6dda1d0b9e62eeba2bf3bdcaa0ff232ff",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_result",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "1",
+        "categoryId": "industry",
+        "status": "pass",
+        "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
+        "caseDigest": "sha256:ec19dcf4edc4230ef0373afe3c3c77eb1b8d7d9d9bb4ede7a882afa61a9269ca",
+        "evidenceDigest": "sha256:e260aa4b3b8bc4dee7d9e0268c7e34b6dda1d0b9e62eeba2bf3bdcaa0ff232ff",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_industry_business_event",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "industry_event_evidence_link",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "1",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
+        "caseDigest": "sha256:458217006cc042758a8167335c143b08f32988968616d21fcb9a1653a0705fac",
+        "evidenceDigest": "sha256:e260aa4b3b8bc4dee7d9e0268c7e34b6dda1d0b9e62eeba2bf3bdcaa0ff232ff",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_government_policy_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "policy_action_source_link",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "5-1",
+        "ruleVersion": "1",
+        "categoryId": "tools-oss",
+        "status": "fail",
+        "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
+        "caseDigest": "sha256:e63a98f1d62d54580bdd9a552788cf22c7378d7dc02441c08649a661eae3759b",
+        "evidenceDigest": "sha256:e260aa4b3b8bc4dee7d9e0268c7e34b6dda1d0b9e62eeba2bf3bdcaa0ff232ff",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "open_source_ai_tool_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_tool_source_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  }
+}

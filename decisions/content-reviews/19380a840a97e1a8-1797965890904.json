@@ -1,0 +1,218 @@
+{
+  "runId": "run-1797965867135-cgtv8u",
+  "urlHash": "19380a840a97e1a8",
+  "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+  "sourceName": "Hacker News Front Page",
+  "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+  "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 111 # Comments: 42",
+  "pubDate": "2026-12-22T17:56:45.000Z",
+  "decidedAt": "2026-12-22T18:57:53.997Z",
+  "include": false,
+  "error": false,
+  "gateStatus": "no_matching_rule",
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "linkHost",
+    "link",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 111 # Comments: 42",
+    "summaryChars": 153,
+    "summarySource": "summary",
+    "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+    "linkHost": "www.garygitton.com",
+    "pubDate": "2026-12-22T17:56:45.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "42a681c5d32a",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 2,
+  "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+  "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+  "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 2,
+    "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+    "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+    "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+    "evidenceDigest": "sha256:7fb8e47158dbd719d566608d6e7f80997d40fddaf033e2ca3063c6e1e4ae7017",
+    "status": "no_matching_rule",
+    "activeRuleCount": 5,
+    "matchedRuleId": null,
+    "matchedRuleDigest": null,
+    "matchedRecordDigest": null,
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "1",
+        "categoryId": "model-releases",
+        "status": "fail",
+        "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
+        "caseDigest": "sha256:0837bce78661acc760ebfb9e7cf70f8456df1a492d17ef502c2021e676a86fe8",
+        "evidenceDigest": "sha256:7fb8e47158dbd719d566608d6e7f80997d40fddaf033e2ca3063c6e1e4ae7017",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "specific_ai_model_named",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "new_model_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_owner_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "1",
+        "categoryId": "research",
+        "status": "fail",
+        "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
+        "caseDigest": "sha256:7e7faa72f27e461dc0f34f96bf6a86346ec31fe191009eae10e0974002b07cab",
+        "evidenceDigest": "sha256:7fb8e47158dbd719d566608d6e7f80997d40fddaf033e2ca3063c6e1e4ae7017",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_result",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "1",
+        "categoryId": "industry",
+        "status": "fail",
+        "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
+        "caseDigest": "sha256:3b638e02a76b2aad0d1e88af06b16620292c9be38e6a20bb370bbebd309b1390",
+        "evidenceDigest": "sha256:7fb8e47158dbd719d566608d6e7f80997d40fddaf033e2ca3063c6e1e4ae7017",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_industry_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "industry_event_evidence_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "1",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
+        "caseDigest": "sha256:bad6616f2d2f4d98ebd650b79e60371cf1bc01a5116114fa8a193426acb46640",
+        "evidenceDigest": "sha256:7fb8e47158dbd719d566608d6e7f80997d40fddaf033e2ca3063c6e1e4ae7017",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_government_policy_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "policy_action_source_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "5-1",
+        "ruleVersion": "1",
+        "categoryId": "tools-oss",
+        "status": "fail",
+        "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
+        "caseDigest": "sha256:ea2dbb0717e8585b85744f3d70cea398b82fe6dcef798f8632e877de937ebb5d",
+        "evidenceDigest": "sha256:7fb8e47158dbd719d566608d6e7f80997d40fddaf033e2ca3063c6e1e4ae7017",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "open_source_ai_tool_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_tool_source_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  }
+}

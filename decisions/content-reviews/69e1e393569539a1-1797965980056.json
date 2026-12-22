@@ -1,0 +1,1047 @@
+{
+  "runId": "run-1797965867135-cgtv8u",
+  "urlHash": "69e1e393569539a1",
+  "url": "https://arxiv.org/abs/2612.31455",
+  "sourceName": "arXiv cs.AI",
+  "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+  "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Exis",
+  "pubDate": "2026-12-22T05:00:00.000Z",
+  "decidedAt": "2026-12-22T18:57:53.997Z",
+  "include": true,
+  "error": false,
+  "gateStatus": "matched",
+  "categoryId": "research",
+  "matchedRuleId": "2-1",
+  "reason": "Rule 2-1@1 passed the CanonProof Gate.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Exis",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://arxiv.org/abs/2612.31455",
+    "linkHost": "arxiv.org",
+    "pubDate": "2026-12-22T05:00:00.000Z",
+    "sourceName": "arXiv cs.AI",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "42a681c5d32a",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 2,
+  "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+  "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+  "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 2,
+    "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+    "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+    "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+    "evidenceDigest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+    "status": "matched",
+    "activeRuleCount": 5,
+    "matchedRuleId": "2-1",
+    "matchedRuleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
+    "matchedRecordDigest": "sha256:18b22ae9a3a25016a02a1c4551f421cf8c40b7a7294684ccfc28bcec3fb1ee89",
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "1",
+        "categoryId": "model-releases",
+        "status": "fail",
+        "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
+        "caseDigest": "sha256:a91cc9465247c065721f3327c917f77a2aad3231336a1c62d2b5c2e7d8333ed2",
+        "evidenceDigest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "specific_ai_model_named",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "new_model_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_owner_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "1",
+        "categoryId": "research",
+        "status": "pass",
+        "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
+        "caseDigest": "sha256:263c009dae1c16bec2c3eaa1663fd44e327fbd732005904fc7d29f8f167950ca",
+        "evidenceDigest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_result",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact_link",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "1",
+        "categoryId": "industry",
+        "status": "fail",
+        "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
+        "caseDigest": "sha256:4d491d04e65e52036b1167aac58c032daa2101832eefe6eb06ae19a8eedec355",
+        "evidenceDigest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_industry_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "industry_event_evidence_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "1",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
+        "caseDigest": "sha256:457f461f72060f18dda7bc98c9e12cc0a2d8c7a728ae6d7499931f949d0083a1",
+        "evidenceDigest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_government_policy_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "policy_action_source_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "5-1",
+        "ruleVersion": "1",
+        "categoryId": "tools-oss",
+        "status": "fail",
+        "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
+        "caseDigest": "sha256:7f23ca7b90851c61106e5e29106ef4f6536707f4b51a857e551f11565e665eef",
+        "evidenceDigest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "open_source_ai_tool_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_tool_source_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  },
+  "gateRecord": {
+    "format": "canonproof.gate-record",
+    "formatVersion": "1",
+    "plan": {
+      "digest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+      "instruments": {
+        "ai_government_policy_action": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "ai_industry_business_event": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "industry_event_evidence_link": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "new_ai_research_result": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "new_model_release": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "official_owner_release_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "official_tool_source_link": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "open_source_ai_tool_release": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "original_research_artifact_link": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "policy_action_source_link": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "specific_ai_model_named": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ]
+      },
+      "schema": {
+        "digest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+        "tokens": {
+          "ai_government_policy_action": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_government_policy_action",
+            "question": "Does the title or summary report a concrete AI policy or government action: enacted legislation, adopted regulation, executive order, binding rule, enforcement or sanction, court ruling, adopted government strategy, or concluded intergovernmental agreement concerning AI? Proposals not adopted, consultations, advocacy campaigns, company self-regulation, opinions, and general commentary are false. Abstain only if title and summary are missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "ai_industry_business_event": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_industry_business_event",
+            "question": "Does the title or summary report a corporate, financial, or strategic business event in AI: equity or debt financing, IPO/M&A, a named commercial partnership or contract, revenue/market results, a material layoff or management change, significant company legal action, or launch of a commercial proprietary AI product/feature? Exclude first-party releases of new AI models or model capabilities, original research results, government policy actions, open-source AI developer tool releases, opinion, tutorials, and generic commentary. Abstain only if title and summary are missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "industry_event_evidence_link": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "industry_event_evidence_link",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a first-party company/investor announcement of the reported business event, or a substantive report of that event by an established news organization? Opinion columns, newsletters, aggregators, social posts, generic homepages, and promotional pages unrelated to the event are false. Abstain only if the URL or its relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "new_ai_research_result": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "new_ai_research_result",
+            "question": "Does the title or summary report a new AI research contribution — a paper, preprint, technical report, or an original benchmark or dataset release presenting research results? Surveys, position papers, opinion pieces, news summaries of papers, model or commercial product releases, tutorials, and engineering blog posts without a research result are false. Abstain only if the title and summary are missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "new_model_release": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "new_model_release",
+            "question": "Does the title or summary announce that a new AI model or new model version is now released or available, or that an already named model newly gains an input/output modality, tool-use capability, or a documented larger context window? Pricing cuts, UI changes, routine maintenance, benchmark scores, papers without a released model, product features that are not model changes, financing, and rumors or anticipation are false. Abstain only if the evidence is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "official_owner_release_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "official_owner_release_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page an owner-controlled official publication of the named model's release — the owner's own blog/release post, model card, release notes, or API documentation? Third-party news, newsletters, aggregators, social posts, mirrors, resellers, and generic homepages are false. If the release is not tied to a named owner organization whose own site/documentation is the linked host, answer false. Abstain only if the host/link is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "official_tool_source_link": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "official_tool_source_link",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page the named open-source tool's own source repository/release page, or its official project or lab announcement/documentation for that tool? Third-party articles, tutorials, mirrors, unrelated repositories, and generic homepages are false. Abstain only if the URL or its relation to the tool is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "open_source_ai_tool_release": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "open_source_ai_tool_release",
+            "question": "Does the title or summary announce a new release or launch of an open-source AI developer tool — a library, framework, runtime, CLI, SDK, agent framework, or developer resource available under an open-source license? Exclude proprietary/hosted API features, AI models or model weights, research papers or benchmarks, tutorials/courses, company business news, and general commentary. Abstain only if title and summary are missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "original_research_artifact_link": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "original_research_artifact_link",
+            "question": "Using the title, summary, URL, and linkHost, does the linked URL lead directly to the research artifact itself: a paper/preprint (for example an arXiv abstract/PDF, OpenReview forum, proceedings or publisher page), technical report, or original benchmark/dataset artifact? News articles, newsletters, blog summaries, social posts, code-only repositories without the reported artifact, and unrelated pages are false. Abstain only if the URL or its relation to the stated result is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "policy_action_source_link": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "policy_action_source_link",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page an official government, court, regulator, or intergovernmental publication of the reported action, or a substantive report of that action by an established news organization? Company blogs, think-tank commentary, advocacy pages, social posts, and generic homepages are false. Abstain only if the URL or its relation to the action is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "repo_link": {
+            "id": "repo_link",
+            "source": "external",
+            "type": "boolean"
+          },
+          "specific_ai_model_named": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "specific_ai_model_named",
+            "question": "Does the title or summary explicitly name a specific AI model, branded model family, or numbered model version that belongs to a named organization? Generic phrases such as 'a new model', 'our model', 'frontier AI', or an unnamed system are false. Judge only the text; abstain only if the title and summary are missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          }
+        }
+      },
+      "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681"
+    },
+    "result": {
+      "case": {
+        "evidence": {
+          "digest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+          "parts": [
+            {
+              "content": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+              "digest": "sha256:0dd66052f21a1358e61dd264967af0d45c588bf340464983ff298c5fed8efca5",
+              "id": "title",
+              "kind": "title"
+            },
+            {
+              "content": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Exis",
+              "digest": "sha256:5909a688a9873ccdee80128981b0ec4d56f91bfc9210b2fd20d8e1e00998a1f0",
+              "id": "summary",
+              "kind": "summary"
+            },
+            {
+              "content": "https://arxiv.org/abs/2612.31455",
+              "digest": "sha256:0e4e4d66916d14d6ed3631f80a79c91e3cd784e5aaaf315151e08a3dc9717429",
+              "id": "link",
+              "kind": "link"
+            },
+            {
+              "content": "arxiv.org",
+              "digest": "sha256:4c0073333b5fcb8c89a3ad81b337bf376a93c5aaf9cb7d2dbeff41189d01b165",
+              "id": "linkHost",
+              "kind": "linkHost"
+            },
+            {
+              "content": "2026-12-22T05:00:00.000Z",
+              "digest": "sha256:b0b439792eadd23487c73ab5e422d68e727d520a4b33af97a249be97bf79bedc",
+              "id": "pubDate",
+              "kind": "pubDate"
+            },
+            {
+              "content": "arXiv cs.AI",
+              "digest": "sha256:ee0627e07dc033d3165d235cd42faa3d94fbfc0a81e868ceb03301c323cb18ad",
+              "id": "sourceName",
+              "kind": "sourceName"
+            }
+          ]
+        },
+        "facts": {
+          "new_ai_research_result": {
+            "provenance": "sha256:573cd9697cb088cfd89ba075f88bad40b6ec44268893ce39838c1eef12278118",
+            "status": "derived",
+            "value": true
+          },
+          "original_research_artifact_link": {
+            "provenance": "sha256:b679fcff0816a1154b314e262626e9c2b4f66ed662a1fbb191020a8618f0573c",
+            "status": "derived",
+            "value": true
+          },
+          "repo_link": {
+            "status": "observed",
+            "value": false
+          }
+        },
+        "id": "69e1e393569539a1"
+      },
+      "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+      "resolutions": [
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "title",
+                  "quote": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation"
+                }
+              ],
+              "evidenceDigest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "2",
+              "rawDigest": "sha256:8195b9375791756aff3cf3775d634db7c5e4e20935cd34ad9e26008c35b4c1b9",
+              "rawOutput": "{\"value\":true,\"evidence\":[{\"partId\":\"title\",\"quote\":\"DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation\"}]}",
+              "requestDigest": "sha256:a2d5c0294f304e9df0c73a9c16c053efd6adb4c290a06d49e6af91483a4771fe",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+              "seed": 1090283401,
+              "targetKind": "gate_token",
+              "tokenId": "new_ai_research_result",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+          "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "2"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "new_ai_research_result",
+          "value": true
+        },
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "title",
+                  "quote": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation"
+                },
+                {
+                  "partId": "link",
+                  "quote": "https://arxiv.org/abs/2612.31455"
+                },
+                {
+                  "partId": "linkHost",
+                  "quote": "arxiv.org"
+                }
+              ],
+              "evidenceDigest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "2",
+              "rawDigest": "sha256:072425577260ff4dcd05ae17586d080e67f3b7bebbe5508a634f2ecbc76682f9",
+              "rawOutput": "{\"value\":true,\"evidence\":[{\"partId\":\"title\",\"quote\":\"DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation\"},{\"partId\":\"link\",\"quote\":\"https://arxiv.org/abs/2612.31455\"},{\"partId\":\"linkHost\",\"quote\":\"arxiv.org\"}]}",
+              "requestDigest": "sha256:0fd64703d2c01720d101617d3962b7ac8fa517b35125e3acaceffa0bda929c0e",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+              "seed": 1090283401,
+              "targetKind": "gate_token",
+              "tokenId": "original_research_artifact_link",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+          "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "2"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "original_research_artifact_link",
+          "value": true
+        }
+      ],
+      "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
+      "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+      "verdict": {
+        "caseDigest": "sha256:263c009dae1c16bec2c3eaa1663fd44e327fbd732005904fc7d29f8f167950ca",
+        "checks": [
+          {
+            "cond": "new_ai_research_result|eq|true",
+            "result": true,
+            "via": "new_ai_research_result"
+          },
+          {
+            "cond": "original_research_artifact_link|eq|true",
+            "result": true,
+            "via": "original_research_artifact_link"
+          }
+        ],
+        "evidenceDigest": "sha256:d44d30b2794186d90ebe4f7b347f3c28db47bdf0b9f1bb78004d91e02620cc9c",
+        "missing": [],
+        "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
+        "ruleId": "2-1",
+        "ruleVersion": "1",
+        "status": "pass",
+        "unresolved": []
+      }
+    },
+    "rule": {
+      "all": [
+        {
+          "fact": "new_ai_research_result",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "original_research_artifact_link",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "any": [],
+      "id": "2-1",
+      "intent": "# Research Include a news item only when both conditions hold: 1. **New research result.** The title or summary reports a new AI research contribution: a paper, preprint, technical report, or original benchmark or dataset release presenting results. Surveys, position papers, opinion, news summaries of papers, tutorials, engineering blog posts without a research result, and model or commercial product releases do not qualify. 2. **Original artifact link.** The linked URL leads directly to the paper, preprint, report, benchmark, or dataset itself — for example an arXiv abstract/PDF page, OpenReview forum, proceedings or publisher page, or official research-artifact page. A news article, newsletter, blog summary, social post, code-only repository, or other page about the work does not qualify. This beat records research artifacts themselves, not press coverage or product announcements based on research.",
+      "none": [],
+      "optional": [],
+      "requires": [
+        "new_ai_research_result",
+        "original_research_artifact_link"
+      ],
+      "version": "1"
+    },
+    "digest": "sha256:18b22ae9a3a25016a02a1c4551f421cf8c40b7a7294684ccfc28bcec3fb1ee89"
+  }
+}
