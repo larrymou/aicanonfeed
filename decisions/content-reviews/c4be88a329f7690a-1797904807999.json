@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797904787554-5sz8qm",
+  "urlHash": "c4be88a329f7690a",
+  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 61 # Comments: 7",
+  "pubDate": "2026-12-22T00:09:39.000Z",
+  "decidedAt": "2026-12-22T01:59:54.488Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Title names Claude 5.6 Sonnet/Opus, but Content does not show an availability announcement, an official Anthropic link, or a named author for the linked article; it appears to be commentary, so no rule is established.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "linkHost",
+    "pubDate",
+    "linked_page_author"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 61 # Comments: 7",
+    "summaryChars": 147,
+    "summarySource": "summary",
+    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "linkHost": "simonwillison.net",
+    "pubDate": "2026-12-22T00:09:39.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
