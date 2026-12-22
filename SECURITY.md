@@ -10,6 +10,9 @@ AICanonFeed is a **public** GitHub repository. Automation uses `GITHUB_TOKEN` pl
 | `LLM_API_KEY` | Repository Actions secret | Content and rule AI calls |
 | `LLM_BASE_URL` | Repository Actions secret | OpenAI-compatible API base |
 | `LLM_MODEL` | Repository Actions secret | Model name |
+| `LLM_MODEL_VERSION` | Repository Actions secret (optional, recommended) | Expected immutable/dated model version returned by the provider; forwarded to CanonProof's profile pin |
+
+Optional repository **variable** `CANONPROOF_SAMPLES` (`1..9`) controls sample count (content default 1, governance default 3). It is not a credential.
 
 **Rules**
 
@@ -18,6 +21,16 @@ AICanonFeed is a **public** GitHub repository. Automation uses `GITHUB_TOKEN` pl
 - Do not `echo` / `printenv` the full environment in workflows or scripts.
 - Prefer a **dedicated** LLM key with a hard monthly spend limit and usage alerts (DeepSeek/OpenAI console).
 - Rotate the key if logs, forks, or collaborators look wrong.
+
+## CanonProof judgments and public archives
+
+- Content includes and final governance pre-review pass/reject decisions embed a full `gateRecord`. It includes the exact evidence parts, the model prompt messages, raw model outputs and digests. **Treat `decisions/` as public.** RSS text, linked URLs, issue/proposal bodies and observed page metadata sent as evidence will be archived. Never put secrets, credentials, or private data into rules, proposals or feeds.
+- API keys are passed only to the OpenAI-compatible transport and are not evidence, prompts, call records, or decision fields. Check that CI logs and error messages do not print request headers or authorization values.
+- Model output is untrusted data. The model supplies typed boolean readings with grounded citations only; it cannot choose the rulebook, set thresholds, alter evidence, fabricate a passing Gate record or write the ledger. The host validates schema, grounding, resolution, version and rule pins. Unknown/invalid readings fail closed to retryable error, not a permanent rejection or inclusion.
+- `runGate` evidence is canonical JSON, bounded by the host's feeds/proposal/issue-size limits. Do not grow evidence with unbounded pages or attachments. Page observations are HTML final host/meta author only (no page body/version claims).
+- `npm run verify-decisions` is offline and read-only. A `compact-checked` outcome is consistency checking only (raw outputs were not retained); only `archived-verified` checks a full Gate record. Legacy records remain unverified history.
+- Changes to `lib/canonproof/*-rulebook.mjs`, `lib/meta-rules.md`, or active `rules/*.md` can invalidate pins and stop adjudication (fail-closed). Review such changes together; do not "fix" an unknown by silently removing version/pin checks or lowering `minValid`.
+- Provider model drift is a security/integrity signal: readings from a mismatched model version are invalid. Use a pinned/dated model identifier for `LLM_MODEL_VERSION`, restrict who can change `LLM_MODEL*` secrets, monitor billing for repeated unknown/conflict retries, and rotate credentials on unexpected activity.
 
 ## What is safe in a public repo
 
@@ -54,6 +67,7 @@ In **Settings → Actions → General**:
 - Maintainer kill switch: label a bot PR **`do-not-merge`** to block auto-merge.
 - Review any change to `.github/workflows/**` carefully before merging — workflows can read secrets on the next run.
 - Prefer squash-merging bot PRs; do not run unsandboxed third-party Actions you do not trust. Prefer pinning Actions to a full commit SHA (tag-moving risk), especially third-party deploy actions such as `peaceiris/actions-gh-pages`.
+- CanonProof 0.4.0 is vendored as `vendor/canon-proof-0.4.0.tgz` with a recorded SHA-256 and installed through `package-lock.json` (`@canon/proof`). Review its **MITNC-1.0** license before redistribution or hosted use; it is source-available with restrictions, not OSI open source. `npm ci --ignore-scripts` is sufficient for runtime; the tarball does not need upstream build scripts.
 
 ## Cold-start founder seat (F1)
 
@@ -80,9 +94,10 @@ See [`.github/LABELS.md`](../.github/LABELS.md):
 1. Push default branch **`main`**.
 2. Enable Actions read/write + PR creation.
 3. Create labels.
-4. Add `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`.
+4. Add `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`; add `LLM_MODEL_VERSION` for a strict model snapshot pin and optionally set variable `CANONPROOF_SAMPLES`.
 5. Enable Pages from branch **`gh-pages`** after the first successful `build-pages` run.
-6. Trigger `content-pipeline` via **workflow_dispatch** and confirm decisions land in `decisions/`.
+6. Trigger `content-pipeline` via **workflow_dispatch** and confirm decisions land in `decisions/` with `gateRecord` for includes. Unknown/conflict outcomes appear under `decisions/errors/` without advancing seen state and retry later.
+7. Run `npm run verify-decisions` after new records land; `npm test` runs the offline CanonProof suites.
 
 ## Incident: key may be exposed
 

@@ -1,6 +1,6 @@
 # AICanonFeed Meta-Rules (M1–M7)
 
-These constraints are **hard**. The content and governance AI must not invent rules beyond them, and community proposals that modify or circumvent them are rejected.
+These constraints are **hard**. The AI instruments used by the content pipeline and rule pre-review must not invent rules beyond them, and community proposals that modify or circumvent them are rejected.
 
 They judge **rule proposals** (Issues), not day-to-day news items. Plain-language summary is also in [CONTRIBUTING.md](../CONTRIBUTING.md).
 
@@ -46,7 +46,7 @@ No content may claim exemption from review.
 
 ## M6 Neutrality
 
-Proposals must not instruct the content-moderation AI to favor or target specific companies, individuals, or viewpoints (factual scoping excepted).
+Proposals must not instruct content-judgment or rule-pre-review AI instruments to favor or target specific companies, individuals, or viewpoints (factual scoping excepted).
 
 ## M7 Anti-personalization
 

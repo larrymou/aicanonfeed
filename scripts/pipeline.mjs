@@ -1,21 +1,20 @@
 #!/usr/bin/env node
 /**
- * Content pipeline: fetch RSS → dedupe → AI moderate → write decisions + run summary.
+ * Content pipeline: fetch RSS → dedupe → observe facts/evidence → CanonProof Gate
+ * → apply declared host policy → write decisions, verifiable records + run summary.
  */
 import fs from "node:fs";
 import path from "node:path";
 import Parser from "rss-parser";
-import { FEED_MAX_NEW_PER_RUN, SUMMARY_MAX_CHARS, DEFAULT_SOURCE_MAX_PER_RUN, RESEARCH_RUN_SHARE_MAX, isResearchCategory, isCategory, effectiveMaxAgeDays, PAGE_FACTS_MAX_PER_RUN, PAGE_FACTS_TIMEOUT_MS } from "../lib/constants.mjs";
-import { chatJSON, loadPrompt, fillTemplate, llmEnv, sanitizeUntrusted } from "../lib/llm.mjs";
-import { loadActiveRules, rulesForPrompt } from "../lib/rules.mjs";
+import { FEED_MAX_NEW_PER_RUN, SUMMARY_MAX_CHARS, DEFAULT_SOURCE_MAX_PER_RUN, RESEARCH_RUN_SHARE_MAX, isResearchCategory, effectiveMaxAgeDays, PAGE_FACTS_MAX_PER_RUN, PAGE_FACTS_TIMEOUT_MS } from "../lib/constants.mjs";
+import { loadActiveRules } from "../lib/rules.mjs";
 import { urlHash, loadSeenHashes, appendIndex, claimUrlHash } from "../lib/hash.mjs";
-import { rulesFingerprint, promptBodyHash, EVIDENCE_ENGINE_VERSION } from "../lib/fingerprint.mjs";
-import { buildObservedEvidence, enforceEvidence, FUTURE_SKEW_MS, ruleEvidenceContract, contractNeedsPageFacts } from "../lib/evidence.mjs";
+import { buildObservedEvidence, FUTURE_SKEW_MS } from "../lib/evidence.mjs";
 import { fetchPageFacts } from "../lib/page-facts.mjs";
 import { fetchFeedText, sanitizeRssXml } from "../lib/feed-xml.mjs";
-import { normalizeContentVerdict } from "../lib/voting.mjs";
 import { researchAdmission, researchCandidateCap, countsAsResearch } from "../lib/pipeline-policy.mjs";
 import { commitPaths } from "../lib/git-commit.mjs";
+import { createContentAdjudicator } from "../lib/canonproof/content-adjudicator.mjs";
 
 const ROOT = process.cwd();
 const contentDir = path.join(ROOT, "decisions", "content-reviews");
@@ -103,96 +102,6 @@ function emptySourceStats(name) {
   };
 }
 
-async function moderateOne(item, items, promptBody, groups, observed) {
-  const content = [
-    `sourceName: ${sanitizeUntrusted(item.sourceName)}`,
-    `title: ${sanitizeUntrusted(stripHtml(item.title))}`,
-    `link: ${sanitizeUntrusted(item.link)}`,
-    `linkHost: ${sanitizeUntrusted(observed.linkHost || "unknown")}`,
-    `pubDate: ${item.pubDate || "unknown"}`,
-    `summary: ${sanitizeUntrusted(item.summary)}`,
-    `summarySource: ${observed.summarySource || "unknown"}`,
-    `linked_page_owner_domain: ${sanitizeUntrusted(observed.linked_page_owner_domain || "not observed")}`,
-    `linked_page_author: ${sanitizeUntrusted(observed.linked_page_author || "not observed")}`,
-    `observedNote: only these fields are available; linked page body content and version labels are not observed`,
-  ].join("\n");
-
-  const filled = fillTemplate(promptBody, {
-    RULES: rulesForPrompt(groups, items),
-    CONTENT: content,
-  });
-
-  const res = await chatJSON({
-    system: filled,
-    user: "Apply the rules above. Return JSON only.",
-  });
-
-  // Invalid model JSON (missing/`{}`/non-boolean include) is a tooling error —
-  // never a permanent content decision that would pin the URL as seen.
-  // `include: true` with a missing/unknown matchedRuleId is likewise protocol
-  // failure (retry), not a grounded content reject.
-  const knownIds = new Set(items.map((r) => r.id));
-  const shape = normalizeContentVerdict(res, { knownRuleIds: knownIds });
-  if (!shape.ok) {
-    return {
-      include: false,
-      matchedRuleId: null,
-      categoryId: null,
-      reason: `error: invalid model JSON (${shape.error})`,
-      error: true,
-      evidenceStatus: "insufficient",
-    };
-  }
-
-  const include = shape.include === true;
-  let matchedRuleId = res.matchedRuleId || null;
-  let categoryId = res.categoryId || null;
-  let matchedRule = null;
-  let result;
-  if (include) {
-    const rule = items.find((r) => r.id === matchedRuleId);
-    if (!rule) {
-      result = {
-        include: false,
-        matchedRuleId: null,
-        categoryId: null,
-        reason: "Forced reject: invalid matchedRuleId",
-      };
-    } else {
-      matchedRule = rule;
-      categoryId = rule.category;
-      if (!isCategory(categoryId)) {
-        result = {
-          include: false,
-          matchedRuleId: null,
-          categoryId: null,
-          reason: "Forced reject: invalid category",
-        };
-        matchedRule = null;
-      } else {
-        result = {
-          include: true,
-          matchedRuleId,
-          categoryId,
-          reason: String(res.reason || "").slice(0, 300),
-          evidenceStatus: res.evidenceStatus || null,
-          evidenceCitations: res.evidenceCitations || [],
-        };
-      }
-    }
-  } else {
-    result = {
-      include: false,
-      matchedRuleId: null,
-      categoryId: null,
-      reason: String(res.reason || "").slice(0, 300),
-      evidenceStatus: res.evidenceStatus || null,
-      evidenceCitations: res.evidenceCitations || [],
-    };
-  }
-  return enforceEvidence(result, observed, matchedRule);
-}
-
 async function main() {
   // Stable id for this pipeline run — shared by per-item decisions, the run
   // summary, and the abort record so partial work can be audited.
@@ -256,23 +165,27 @@ async function main() {
   });
 
   const feeds = JSON.parse(fs.readFileSync(path.join(ROOT, "feeds.json"), "utf8"));
-  const { groups, items, skipped } = loadActiveRules(path.join(ROOT, "rules"));
+  const { items, skipped } = loadActiveRules(path.join(ROOT, "rules"));
   log(`rules=${items.length}`, skipped.length ? `skipped=${JSON.stringify(skipped)}` : "");
   if (!items.length) {
     throw new Error("No active rules");
   }
 
-  const promptBody = loadPrompt(
-    fs.readFileSync(path.join(ROOT, "lib", "prompts", "content-moderation.md"), "utf8"),
+  // Compile and pin the active rules. Missing/amended prose without a matching
+  // executable definition throws here, before any model call or decision.
+  const adjudicator = createContentAdjudicator({ env: process.env, items });
+  const {
+    model,
+    modelVersion,
+    samplesPerJudge,
+    ruleFingerprint,
+    rulebookDigest,
+    schemaDigest,
+    planDigest,
+  } = adjudicator;
+  log(
+    `engine=@canon/proof@${adjudicator.version} model=${model} modelVersion=${modelVersion} samplesPerJudge=${samplesPerJudge} rulebookDigest=${rulebookDigest}`,
   );
-  const rulesContext = rulesForPrompt(groups, items);
-  const model = (() => {
-    try {
-      return llmEnv().model;
-    } catch {
-      return process.env.LLM_MODEL || "unknown";
-    }
-  })();
 
   const seen = loadSeenHashes(indexFile, contentDir);
   log(`seen size=${seen.size}`);
@@ -534,21 +447,11 @@ async function main() {
   log(`time budget: ${Math.max(0, Math.round(timeLeftMs() / 1000))}s left of 22min`);
 
   const decidedAt = new Date().toISOString();
-  const promptVersionMatch = fs
-    .readFileSync(path.join(ROOT, "lib", "prompts", "content-moderation.md"), "utf8")
-    .match(/^version:\s*(\S+)/m);
-  const promptVersion = promptVersionMatch ? promptVersionMatch[1] : "unknown";
-  const ruleFingerprint = rulesFingerprint({
-    groups,
-    items,
-    promptBody,
-    model,
-    rulesContext,
-  });
-  log(`ruleFingerprint=${ruleFingerprint} model=${model} promptVersion=${promptVersion} runId=${runId}`);
+  log(`ruleFingerprint=${ruleFingerprint} model=${model} runId=${runId}`);
   let included = 0;
   let decided = 0;
-  let evidenceForcedReject = 0;
+  let gateUnknown = 0;
+  let ruleConflict = 0;
   let errors = 0;
   runAudit.batchSize = batch.length;
   runAudit.notReviewedCount = dropped.length;
@@ -558,11 +461,11 @@ async function main() {
   let researchIncludedCount = 0;
   let pageFactsFetched = 0;
   let pageFactsOk = 0;
-  // Only fetch linked pages when some active rule contract mentions page-fact
-  // tokens. Enforcement semantics are unchanged — this is a fetch gate only.
-  const needsPageFacts = items.some((r) => contractNeedsPageFacts(ruleEvidenceContract(r)));
+  // Fetch linked-page metadata (host + author only, no body/version labels) only
+  // when an active Git-ratified Gate rule depends on a linked-page evidence kind.
+  const needsPageFacts = adjudicator.needsPageFacts;
   if (!needsPageFacts) {
-    log("page-facts: skipped (no active rule contract needs page-fact tokens)");
+    log("page-facts: skipped (no active Gate token needs linked-page evidence)");
   }
   const pendingResearchIncludes = [];
 
@@ -592,7 +495,7 @@ async function main() {
     const observed = buildObservedEvidence(item, pageFacts);
     let result;
     try {
-      result = await moderateOne(item, items, promptBody, groups, observed);
+      result = await adjudicator.adjudicate(item, observed, { pageFacts });
     } catch (err) {
       result = {
         include: false,
@@ -601,16 +504,15 @@ async function main() {
         reason: `error: ${String(err.message).slice(0, 200)}`,
         error: true,
         evidenceStatus: "insufficient",
+        gateStatus: "error",
+        judgment: null,
+        gateRecord: null,
       };
     }
     runAudit.modelReviewedCount++;
 
-    if (
-      result.evidenceStatus === "needs_verification" ||
-      /^Forced reject: evidence/i.test(String(result.reason || ""))
-    ) {
-      evidenceForcedReject++;
-    }
+    if (result.gateStatus === "unknown") gateUnknown++;
+    if (result.gateStatus === "rule_conflict") ruleConflict++;
     const record = {
       runId,
       urlHash: item.urlHash,
@@ -627,11 +529,13 @@ async function main() {
       evidenceStatus: result.evidenceStatus || null,
       evidenceCitations: result.evidenceCitations || [],
       observedEvidence: observed,
-      promptVersion,
-      promptBodyHash: promptBodyHash(promptBody),
       ruleFingerprint,
       model,
-      evidenceEngineVersion: EVIDENCE_ENGINE_VERSION,
+      modelVersion,
+      // Compact audit summary for every decided/attempted item. A full
+      // self-contained GateRecord is attached below only for included items.
+      judgment: result.judgment ?? null,
+      ...(result.gateRecord ? { gateRecord: result.gateRecord } : {}),
     };
     const researchSlot = researchAdmission({
       include: result.include,
@@ -762,10 +666,15 @@ async function main() {
     ranAt: decidedAt,
     finishedAt: new Date().toISOString(),
     model,
-    promptVersion,
-    promptBodyHash: promptBodyHash(promptBody),
+    modelVersion,
+    judgmentEngine: adjudicator.engine,
+    judgmentEngineVersion: adjudicator.version,
+    judgmentRulebookVersion: adjudicator.rulebookVersion,
+    schemaDigest,
+    planDigest,
+    rulebookDigest,
+    samplesPerJudge,
     ruleFingerprint,
-    evidenceEngineVersion: EVIDENCE_ENGINE_VERSION,
     rulesSkipped: skipped,
     sources: [...sourceStats.values()],
     discovered_unique: new Set(candidates.map((c) => c.urlHash)).size,
@@ -783,7 +692,8 @@ async function main() {
     decided,
     included,
     errors,
-    evidenceForcedReject,
+    gateUnknown,
+    ruleConflict,
     modelReviewedCount: runAudit.modelReviewedCount,
     deferredByDeadline,
     deferredByResearchShare,
@@ -791,8 +701,10 @@ async function main() {
     pageFactsFetched,
     pageFactsOk,
     notReviewed: dropped,
-    // notReviewed vs decided: items in notReviewed never entered the model;
+    // notReviewed vs decided: items in notReviewed never entered a Gate;
     // decided items have include true|false records under content-reviews/.
+    // errors/ includes retryable transport failures, Gate unknown outcomes and
+    // rule conflicts; those URLs are deliberately NOT marked seen/indexed.
   };
   writeJsonAtomic(
     uniqueJsonPath(runsDir, `${Date.now()}.json`),

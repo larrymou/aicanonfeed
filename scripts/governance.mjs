@@ -26,7 +26,7 @@ import {
   repoSlug,
 } from "../lib/github.mjs";
 import { stageForStars, quorumForStars, canAutoMerge, AUTO_MERGE_MIN_STARS, MIN_ACCOUNT_AGE_DAYS, LABELS, RULE_MAX_CHARS, RULE_MAX_CHARS_GROUP, isCategory, isGroupRule, FOUNDER_LOGIN, FOUNDER_STAR_CEILING } from "../lib/constants.mjs";
-import { tallyVotes, settleOutcome, applyFounderVote, filterReactionsByWindow, pickVoteWindow, extractReactionList, normalizeModelVerdict, prMatchesFrozenIdentity, prHeadMatchesFrozen, countsTowardProposalQuota, hasFrozenTerminal, missingTargetDisposition, latestFrozenVerdict, snapshotFreezeDisposition, rulesDependentGateDisposition, snapshotRebuildableFrom, sortDecisionRecordsByEventTime, accountAgeVoteLogins } from "../lib/voting.mjs";
+import { tallyVotes, settleOutcome, applyFounderVote, filterReactionsByWindow, pickVoteWindow, extractReactionList, prMatchesFrozenIdentity, prHeadMatchesFrozen, countsTowardProposalQuota, hasFrozenTerminal, missingTargetDisposition, latestFrozenVerdict, snapshotFreezeDisposition, rulesDependentGateDisposition, snapshotRebuildableFrom, sortDecisionRecordsByEventTime, accountAgeVoteLogins } from "../lib/voting.mjs";
 import { commitPaths, syncWithOrigin } from "../lib/git-commit.mjs";
 import {
   settlementCommentIdentity,
@@ -38,7 +38,8 @@ import {
   contractForRuleBuild,
   EVIDENCE_ENGINE_VERSION,
 } from "../lib/evidence.mjs";
-import { chatJSON, loadPrompt, fillTemplate, sanitizeUntrusted } from "../lib/llm.mjs";
+import { createGovernanceAdjudicator } from "../lib/canonproof/governance-adjudicator.mjs";
+import { EXECUTABLE_RULEBOOK_LOCK_REASON, isExecutableProposalType } from "../lib/canonproof/governance-rulebook.mjs";
 import {
   loadActiveRules,
   reservedRuleIds,
@@ -2749,11 +2750,30 @@ async function reconcileOrphanProposals() {
   return results;
 }
 
-async function preReviewPhase({ metaRules, prompt, stars, rulesFresh = true }) {
+async function preReviewPhase({ metaRules, stars, rulesFresh = true }) {
   const proposals = await listOpenIssuesWithLabel(LABELS.proposal);
   log(`pre-review: ${proposals.length} proposal(s)`);
   const results = [];
-  const promptBody = loadPrompt(prompt);
+  // Compile the M1–M7 CanonProof rulebook lazily, only if a proposal reaches
+  // semantic pre-review. Configuration errors become retryable pre-review
+  // errors for that proposal, never a permanent rejection.
+  let gateAdjudicator = null;
+  let gateAdjudicatorError = null;
+  const getGateAdjudicator = () => {
+    if (gateAdjudicator) return gateAdjudicator;
+    if (!gateAdjudicatorError) {
+      try {
+        gateAdjudicator = createGovernanceAdjudicator({ env: process.env, metaRules });
+        log(
+          `pre-review engine=@canon/proof@${gateAdjudicator.version} model=${gateAdjudicator.model} modelVersion=${gateAdjudicator.modelVersion} samplesPerJudge=${gateAdjudicator.samplesPerJudge} ruleFingerprint=${gateAdjudicator.ruleFingerprint}`,
+        );
+      } catch (err) {
+        gateAdjudicatorError = err;
+      }
+    }
+    if (gateAdjudicatorError) throw gateAdjudicatorError;
+    return gateAdjudicator;
+  };
 
   // Proposal quota facts: count ALL in-flight states (proposal/voting/pending merge).
   // If any queue listing fails, the quota picture is incomplete — defer the whole
@@ -3055,9 +3075,22 @@ async function preReviewPhase({ metaRules, prompt, stars, rulesFresh = true }) {
     }
 
     // Hard shape gates (shared with tests via evaluateProposalBody) before any LLM call.
-    const gate = evaluateProposalBody(issue.body || "", {
+    let gate = evaluateProposalBody(issue.body || "", {
       rulesDir: path.join(ROOT, "rules"),
     });
+    // Executable-rulebook lock for this reference slice. Revocation removes a
+    // compiled rule (or parent group) and still executes as a subset; new or
+    // amended semantic rule text has no reviewed CanonProof token/rule mapping.
+    // Do not let it into voting where it would brick the fail-closed executor.
+    if (gate.ok && !isExecutableProposalType(gate.fields.proposalType)) {
+      gate = {
+        ok: false,
+        code: "executable_rule_required",
+        matchedMetaRules: ["M1"],
+        reason: EXECUTABLE_RULEBOOK_LOCK_REASON,
+        message: EXECUTABLE_RULEBOOK_LOCK_REASON,
+      };
+    }
     if (!gate.ok) {
       // Rules-dependent misses (target/group not on disk, inactive, category
       // mismatch) must not hard-reject when the local checkout is stale — a
@@ -3142,26 +3175,28 @@ async function preReviewPhase({ metaRules, prompt, stars, rulesFresh = true }) {
     let category = gate.fields.category;
     const ruleText = gate.fields.ruleText;
 
-    const filled = fillTemplate(promptBody, {
-      META_RULES: metaRules,
-      ISSUE_BODY: sanitizeUntrusted(issue.body || ""),
-    });
-    const verdictRes = await chatJSON({
-      system: filled,
-      user: "Apply the policy above to the untrusted content already included and return JSON.",
-    }).catch((err) => ({
-      verdict: "error",
-      reason: String(err.message).slice(0, 300),
-      error: true,
-    }));
+    let outcome;
+    try {
+      const adjudicator = getGateAdjudicator();
+      outcome = await adjudicator.evaluateProposal({
+        issueNumber: issue.number,
+        body: issue.body || "",
+      });
+    } catch (err) {
+      outcome = {
+        status: "error",
+        verdict: "error",
+        reason: `CanonProof pre-review failed: ${String(err.message || err).slice(0, 300)}`,
+        matchedMetaRules: [],
+        judgment: null,
+        gateRecord: null,
+      };
+    }
 
-    // Infra/LLM failure: keep the proposal open for the next cycle — never hard-reject.
-    // Schema-invalid JSON is also a tooling error (not a permanent reject).
-    const normalized = verdictRes.error === true || verdictRes.verdict === "error"
-      ? { ok: false, error: String(verdictRes.reason || "unknown error").slice(0, 400) }
-      : normalizeModelVerdict(verdictRes);
-    if (!normalized.ok) {
-      const errReason = normalized.error || "unknown error";
+    // Gate unknown / infra failure / drift / abstention: keep the proposal open
+    // for the next cycle — never hard-reject and never freeze a pass.
+    if (outcome.status === "error") {
+      const errReason = String(outcome.reason || "unknown error").slice(0, 400);
       const prev = latestPreReview(issue.number);
       // Dedupe: only comment when the previous outcome was not also an error.
       if (prev?.verdict !== "error") {
@@ -3182,17 +3217,28 @@ async function preReviewPhase({ metaRules, prompt, stars, rulesFresh = true }) {
         verdict: "error",
         reason: errReason,
         matchedMetaRules: [],
+        judgment: outcome.judgment ?? null,
         reviewedAt: new Date().toISOString(),
       });
       results.push({ issueNumber: issue.number, verdict: "error" });
       continue;
     }
 
-    const verdict = normalized.verdict;
-    const reason = String(normalized.reason || verdictRes.reason || "").slice(0, 400);
-    const matched = Array.isArray(verdictRes.matchedMetaRules)
-      ? verdictRes.matchedMetaRules.filter((m) => /^M[1-7]$/.test(m))
+    const verdict = outcome.verdict;
+    const reason = String(outcome.reason || "").slice(0, 400);
+    const matched = Array.isArray(outcome.matchedMetaRules)
+      ? outcome.matchedMetaRules.filter((m) => /^M[1-7]$/.test(m))
       : [];
+    // Passing and concretely failing Gate verdicts archive their full
+    // self-contained record. Unknown retries above keep only the compact
+    // judgment summary and are deliberately not frozen.
+    const gateAudit = {
+      ruleFingerprint: outcome.ruleFingerprint,
+      model: outcome.model,
+      modelVersion: outcome.modelVersion,
+      judgment: outcome.judgment,
+      ...(outcome.gateRecord ? { gateRecord: outcome.gateRecord } : {}),
+    };
 
     if (verdict === "pass") {
       // Freeze the reviewed gate.fields (not a re-parse) + evidence contract.
@@ -3226,6 +3272,7 @@ async function preReviewPhase({ metaRules, prompt, stars, rulesFresh = true }) {
         matchedMetaRules: matched,
         evidenceContract: gate.fields.evidenceContract || null,
         snapshot: frozenSnapshot,
+        ...gateAudit,
         reviewedAt: new Date().toISOString(),
       });
       const snapRel = path.relative(ROOT, snapshotPath(issue.number));
@@ -3306,6 +3353,7 @@ async function preReviewPhase({ metaRules, prompt, stars, rulesFresh = true }) {
         targetRuleId: targetRuleId || null,
         matchedMetaRules: matched,
         evidenceContract: gate.fields.evidenceContract || null,
+        ...gateAudit,
         reviewedAt: new Date().toISOString(),
       });
       if (!persistDecisions(`pre-review-reject-${issue.number}`)) {
@@ -3368,10 +3416,6 @@ async function main() {
   if (skipped.length) log("skipped rules:", skipped);
 
   const metaRules = fs.readFileSync(path.join(ROOT, "lib", "meta-rules.md"), "utf8");
-  const prompt = fs.readFileSync(
-    path.join(ROOT, "lib", "prompts", "rule-pre-review.md"),
-    "utf8",
-  );
 
   // Reserve ids from every rules/*.md plus open rule PR branches.
   const diskIds = reservedRuleIds(path.join(ROOT, "rules"));
@@ -3445,7 +3489,7 @@ async function main() {
     : { ok: false, error: settleCommit.error || "settlement decision commit failed" };
   rulesFresh = Boolean(preReviewSync.ok);
   log("rules sync before pre-review:", JSON.stringify(preReviewSync));
-  const reviewed = await preReviewPhase({ metaRules, prompt, stars, rulesFresh });
+  const reviewed = await preReviewPhase({ metaRules, stars, rulesFresh });
 
   const summary = {
     ranAt: new Date().toISOString(),

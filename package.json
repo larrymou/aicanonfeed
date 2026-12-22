@@ -11,9 +11,11 @@
     "governance": "node scripts/governance.mjs",
     "pipeline": "node scripts/pipeline.mjs",
     "build-pages": "node scripts/build-pages.mjs",
+    "verify-decisions": "node scripts/verify-decisions.mjs",
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
+    "@canon/proof": "file:vendor/canon-proof-0.4.0.tgz",
     "rss-parser": "^3.13.0"
   }
 }

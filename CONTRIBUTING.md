@@ -11,6 +11,7 @@ All product surfaces are **English**: rules, proposals, issue comments from the 
    - `new` — add a rule item to an **existing** group (`## Target Group` = group number, e.g., `3`). MVP does not create new groups.
    - `amend` — **replace** rule text for an existing rule (`## Target Rule` = `group-item`, e.g., `3-1`)
    - `revoke` — mark the target rule `status: revoked` (`## Target Rule` = `group-item`)
+   - **Current executable-rulebook lock (v0.4.0 update):** pre-review deterministically rejects `new` and `amend` proposals with *“A reviewed executable token/rule definition is required before voting”*. Only `revoke` proposals can enter voting in this reference slice, because the five seed rules and M1–M7 are compiled into CanonProof instruments in code. Revoking a rule/group removes it from the active compiled subset. Automatic authoring of executable definitions is not implemented yet.
 3. Fill the target field in your template: **New** → `## Target Group`; **Amend** / **Revoke** → `## Target Rule`. The unused target field is not in the template.
 4. Rule IDs use `<group>-<item>` format: `1-0` = group definition, `1-1` = first rule in group 1. Item numbers auto-increment and are never reused after deletion. **Group definitions (`x-0`) can be amended or revoked** like any other rule; `new` only adds items to an existing group.
 5. Suggested issue title: `[RULE] <type> <target>` (e.g. `[RULE] amend 3-1`). Templates pre-fill the prefix.
@@ -18,7 +19,7 @@ All product surfaces are **English**: rules, proposals, issue comments from the 
    - **Length:** item rules ≤ **1500** chars; group definitions (`x-0`) ≤ **500** chars (`RULE_MAX_CHARS` / `RULE_MAX_CHARS_GROUP`).
    - **Metadata on amend/revoke:** `effective_at` is preserved; `version` increments; `amended_at` (or `revoked_at`) is set to the settlement date.
 7. **Proposal quota:** at most **1 open** proposal and **1 new proposal per UTC day** per author. Extra filings are closed in pre-review. **A filing that is rejected or closed still consumes that UTC day's slot.** While repo stars are **< 200**, `FOUNDER_LOGIN` is exempt (same star gate as F1) so cold-start can exercise the loop.
-8. The next governance cycle runs AI pre-review against meta-rules M1–M7 (hard shape/quota gates first, then LLM). If the LLM call fails, the proposal stays in `proposal` and is **retried next cycle** (not rejected).
+8. The next governance cycle runs AI pre-review against meta-rules M1–M7 through the vendored CanonProof v0.4.0 Gate (hard shape/quota gates first, then seven grounded boolean readings). Governance uses **three samples by default**; every sample must be valid/grounded/unanimous and match the pinned model/version and prompt. A concrete failed reading rejects; abstention, ungrounded citation, missing evidence, version drift, config or provider failure yields **unknown/error**. On error the proposal stays in `proposal` and is **retried next cycle** (not rejected). Passing and final rejecting decisions archive their full `gateRecord`; unknown errors retain only a compact judgment under `decisions/rule-reviews/`.
 9. If it passes, the issue is labeled `voting`. React 👍 or 👎.
 10. The following cycle settles the vote. If ratified, a bot PR updates the rule file.
 
@@ -44,7 +45,7 @@ M2 rejects **undefined** subjectivity, not every judgment. Use this shape:
 2. **Defined terms** — define fuzzy words in the rule itself (“major version” = owner labels it major, or `N.0`).
 3. **Bounded residual judgment** — if an editor call remains, state what is judged and how ties break (“official link wins over media repost”).
 
-Avoid bare “reputable”, “material”, “major”, “appropriate”, “good news” without a definition. Seed rules in `rules/` predate this bar; new proposals (and amends of seeds) must meet it.
+Avoid bare “reputable”, “material”, “major”, “appropriate”, “good news” without a definition. Seed rules in `rules/` predate this bar; new proposals (and amends of seeds) must meet it. The current executable-rulebook lock rejects new/amend proposals before voting regardless of merits until their executable definition is reviewed; feedback on a rejected draft is still recorded on the issue.
 
 ### After your proposal enters `voting`
 
