@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="AICanonFeed — first live CANON instance. Against AI filter bubbles and opaque editorial desks: community-ratified rules, an AI editor that only executes, every call auditable.">
+<meta name="description" content="AICanonFeed — a shared AI-news window governed by public executable rules, with auditable decisions and no personalization or engagement ranking.">
 <meta name="color-scheme" content="dark">
 <title>AICanonFeed · AI editor, not a recommender</title>
 <style>
@@ -279,31 +279,7 @@
   }
   .tile:hover { background: #202020; }
   .tile.is-hidden { display: none !important; }
-  .tile-wide { grid-column: span 2; min-height: 15.5rem; }
-  .tile-solid {
-    background: var(--accent);
-    border-color: var(--accent);
-  }
-  .tile-solid:hover { background: #1a86d8; }
-  .tile-solid .tile-title,
-  .tile-solid .tile-title a { color: #fff; }
-  .tile-solid .tile-summary,
-  .tile-solid .tile-meta,
-  .tile-solid .tile-foot,
-  .tile-solid .tile-foot time { color: #fff; }
-  .tile-solid .cat {
-    background: rgba(0, 0, 0, 0.25);
-    border-color: rgba(255, 255, 255, 0.35);
-    color: #fff;
-  }
-  .tile-solid .rule-tag a,
-  .tile-solid .rule-tag-plain { color: #fff; border-color: rgba(255,255,255,0.45); }
-  .tile-solid .tile-why summary { color: #fff; }
-  .tile-solid .why-reason {
-    background: rgba(0, 0, 0, 0.25);
-    border-left-color: #fff;
-    color: #fff;
-  }
+  .live-dot.stale { background: #e0b35e; }
 
   .tile-meta {
     display: flex;
@@ -645,20 +621,20 @@
   <header class="hero">
     <div class="wrap">
       <h1 class="wordmark">AICanon<span>Feed</span></h1>
-      <p class="lede">One shared AI-news window — community-ratified rules, an <strong>AI editor</strong> that only executes them, every call auditable on GitHub. No filter bubbles, no editorial black box.</p>
+      <p class="lede">One shared AI-news window, selected by <strong>public executable rules</strong> and a pinned-prompt AI gate. No personalization and no engagement ranking. The starter rules are a provisional maintainer charter, open to public amendment.</p>
       <p class="status" aria-label="Shared window status">
         <span class="live-dot" aria-hidden="true"></span>
-        <span class="live-label">Live</span>
-        <span>Shared window · last 5 days</span>
-        <strong>43</strong>
+        <span class="live-label">Recent run</span>
+        <span>Built 2026-12-22 UTC from public files · last 5 days</span>
+        <strong>4</strong>
         <span>included</span>
         <span class="gov" title="Governance stage · approve votes needed to pass (quorum) · GitHub stars">S0 · quorum 3 · 0★</span>
       </p>
       <div class="contract" role="list" aria-label="Editorial contract">
         <div class="contract-item" role="listitem"><span class="n">01</span><span class="t">Same window</span><p class="d">One shared rolling window — not a personal feed.</p></div>
-        <div class="contract-item" role="listitem"><span class="n">02</span><span class="t">Rules not recs</span><p class="d">Inclusion only under ratified rules.</p></div>
+        <div class="contract-item" role="listitem"><span class="n">02</span><span class="t">Rules not recs</span><p class="d">Inclusion only under active public rules.</p></div>
         <div class="contract-item" role="listitem"><span class="n">03</span><span class="t">Zero engagement</span><p class="d">No popularity rank or “for you”.</p></div>
-        <div class="contract-item" role="listitem"><span class="n">04</span><span class="t">Auditable</span><p class="d">Every decision is a public file in decisions/.</p></div>
+        <div class="contract-item" role="listitem"><span class="n">04</span><span class="t">Auditable</span><p class="d">Included items link to the rule, model and public record.</p></div>
       </div>
       <nav class="hero-nav" aria-label="Sections">
         <a href="#latest">latest</a>
@@ -674,103 +650,25 @@
       <div class="block-head">
         <h2 class="block-title">Shared window</h2>
       </div>
-      <p class="block-meta">Display caps · 25 per category · research 10 · balance by policy</p>
-      <p class="block-meta" title="Items that never entered the model are logged under decisions/content-runs/. Rejected-after-review records live under decisions/content-reviews/ with include=false.">Last run · <strong>27</strong> model attempts (<strong>15</strong> finalized: 2 included / 13 rejected; 0 deferred by research quota; 12 retryable errors) · research journal: 0 (0 admitted / 0 deferred / 0 pending) · <strong>1749</strong> not entered review (age, caps, duplicates) · audit in <code>decisions/content-runs/</code></p>
+      <p class="block-meta">Display caps · 25 per category · research 10 · strict reverse-chronological order within the window</p>
+      <p class="block-meta" title="Items that never entered the model are logged under decisions/content-runs/. Rejected-after-review records live under decisions/content-reviews/ with include=false.">Last run · <strong>30</strong> model attempts (<strong>16</strong> finalized: 4 included / 12 rejected; 1 deferred by research quota; 13 retryable errors) · research journal: 3 (2 admitted / 1 deferred / 0 pending) · <strong>2656</strong> not entered review (age, caps, duplicates) · audit in <code>decisions/content-runs/</code></p>
       <div class="rail-wrap">
         <div class="rail" role="group" aria-label="Filter by category">
-          <button type="button" class="tab is-active" data-tab="all" aria-pressed="true">all<span class="count">43</span></button><button type="button" class="tab" data-tab="model-releases" aria-pressed="false">model releases<span class="count">1</span></button><button type="button" class="tab" data-tab="industry" aria-pressed="false">industry<span class="count">24</span></button><button type="button" class="tab" data-tab="research" aria-pressed="false">research<span class="count">3</span></button><button type="button" class="tab" data-tab="tools-oss" aria-pressed="false">tools &amp; oss<span class="count">8</span></button><button type="button" class="tab" data-tab="policy" aria-pressed="false">policy<span class="count">7</span></button>
+          <button type="button" class="tab is-active" data-tab="all" aria-pressed="true">all<span class="count">4</span></button><button type="button" class="tab" data-tab="model-releases" aria-pressed="false">model releases<span class="count">0</span></button><button type="button" class="tab" data-tab="industry" aria-pressed="false">industry<span class="count">1</span></button><button type="button" class="tab" data-tab="research" aria-pressed="false">research<span class="count">2</span></button><button type="button" class="tab" data-tab="tools-oss" aria-pressed="false">tools &amp; oss<span class="count">0</span></button><button type="button" class="tab" data-tab="policy" aria-pressed="false">policy<span class="count">1</span></button>
         </div>
       </div>
       <div id="feed">
 <article class="tile" data-category="industry">
   <div class="tile-meta">
     <span class="cat cat-industry">Industry</span>
-    <span class="src">Techmeme</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.techmeme.com/261222/p14#a261222p14" rel="noopener noreferrer" target="_blank">Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers (Wall Street Journal)</a></h3>
-  <p class="tile-summary">Wall Street Journal: Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers — The company is testing new ad products as it tries to monetize the AI overhaul of its core searc</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-22T11:02:29.000Z">2026-12-22</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports a Google business/ad-monetization product test for AI Overviews and AI Mode, covered by WSJ via Techmeme — an industry business event, not a model release or research result.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Techmeme</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.techmeme.com/261221/p46#a261221p46" rel="noopener noreferrer" target="_blank">Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 (Ana-Maria Stanciuc/The Next Web)</a></h3>
-  <p class="tile-summary">Ana-Maria Stanciuc / The Next Web: Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 — Japanese bank MUFG anchored the financing, nearly three times Apkudo&#39;s last round</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-21T23:30:00.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports an AI company&#39;s $105M financing round (industry business event: financing), sourced via a reputable media report (The Next Web) aggregated on Techmeme; not a model, research, policy, or OSS release.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="policy">
-  <div class="tile-meta">
-    <span class="cat cat-policy">Policy</span>
-    <span class="src">Wired AI</span>
-    <span class="rule-tag"><a href="#rule-4-1">4-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/" rel="noopener noreferrer" target="_blank">Congress Just Took the AI Chip War Against China Into Its Own Hands</a></h3>
-  <p class="tile-summary">Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-21T21:52:38.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>4-1</code> · ruleset <code>e6b37238cc27</code> — Reports a government action: Congress passing sweeping AI chip export measures aimed at slowing China&#39;s advanced AI development, covered by reputable outlet Wired with link.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
     <span class="src">TechCrunch AI</span>
     <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
   </div>
-  <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/" rel="noopener noreferrer" target="_blank">Proton takes on Google Translate with a privacy-focused translation service</a></h3>
-  <p class="tile-summary">The AI-powered service translates text, images, and documents across 75 languages without retaining users&#39; content or using it to train AI models.</p>
+  <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" rel="noopener noreferrer" target="_blank">Cognition brings its AI coding agent Devin to iPhone and iPad</a></h3>
+  <p class="tile-summary">Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.</p>
   <div class="tile-foot">
-    <time datetime="2026-12-21T17:42:29.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — TechCrunch reports Proton&#39;s launch of an AI-powered privacy-focused translation service, a non-model product launch covered by a reputable media outlet under the industry rule.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Techmeme</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.techmeme.com/261221/p31#a261221p31" rel="noopener noreferrer" target="_blank">Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch)</a></h3>
-  <p class="tile-summary">Tim Fernholz / TechCrunch: Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents — The start-up behind Pi, a popular open-source AI model harness, is releasing Pi Roam, a no</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-21T17:20:00.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports Earendil raising a $25M seed round, an AI industry financing event, via a Techmeme item crediting a TechCrunch report.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Techmeme</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.techmeme.com/261221/p27#a261221p27" rel="noopener noreferrer" target="_blank">Instinct will use Amazon&#39;s Shopping MCP for product recommendations; Amazon says sponsored product listings may appear in Instinct&#39;s recommendations (Jason Del Rey/The Aisle)</a></h3>
-  <p class="tile-summary">Jason Del Rey / The Aisle: Instinct will use Amazon&#39;s Shopping MCP for product recommendations; Amazon says sponsored product listings may appear in Instinct&#39;s recommendations — Call it a Christmas week miracle, albeit a little late for the main holiday shopping rush. … Yes, the</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-21T16:15:00.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports an AI industry partnership/integration: Instinct adopting Amazon&#39;s Shopping MCP for product recommendations, with monetized sponsored listings; a media report by a named author, not a model release or OSS tool.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Wired AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/" rel="noopener noreferrer" target="_blank">I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work</a></h3>
-  <p class="tile-summary">The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-21T10:45:00.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Wired reports on Huawei&#39;s Atlas 950 AI hardware and accompanying custom model for companies — a non-model product/business event covered by a reputable media report with no official owner link, fitting the industry rule.</p></details>
+    <time datetime="2026-12-22T16:41:50.000Z">2026-12-22</time>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/4f28525cabac4d26-1797965913206.json">public decision record</a></p></details>
   </div>
 </article>
 <article class="tile is-research" data-category="research">
@@ -779,245 +677,11 @@
     <span class="src">arXiv cs.AI</span>
     <span class="rule-tag"><a href="#rule-2-1">2-1</a></span>
   </div>
-  <h3 class="tile-title"><a href="https://arxiv.org/abs/2612.29654" rel="noopener noreferrer" target="_blank">Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves</a></h3>
-  <p class="tile-summary">Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machi</p>
+  <h3 class="tile-title"><a href="https://arxiv.org/abs/2612.31455" rel="noopener noreferrer" target="_blank">DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation</a></h3>
+  <p class="tile-summary">Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Pr</p>
   <div class="tile-foot">
-    <time datetime="2026-12-21T05:00:00.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>2-1</code> · ruleset <code>e6b37238cc27</code> — arXiv preprint reporting new research results, linked to the original paper on arxiv.org; matches the research rule.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Techmeme</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.techmeme.com/261220/p27#a261220p27" rel="noopener noreferrer" target="_blank">AI Clearing, which uses AI to track construction on energy and infrastructure projects by analyzing drone imagery and job site data, raised a $32M Series B (Katie Fehrenbacher/Axios)</a></h3>
-  <p class="tile-summary">Katie Fehrenbacher / Axios: AI Clearing, which uses AI to track construction on energy and infrastructure projects by analyzing drone imagery and job site data, raised a $32M Series B — AI Clearing, which uses AI to track construction on large energy and infrastructure projects,</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-21T03:40:01.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports an AI industry financing event: AI Clearing raised a $32M Series B, covered by Axios (Katie Fehrenbacher), matching industry business event rule.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="policy">
-  <div class="tile-meta">
-    <span class="cat cat-policy">Policy</span>
-    <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-4-1">4-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/" rel="noopener noreferrer" target="_blank">US Senate passes new chip export controls</a></h3>
-  <p class="tile-summary">The House could take up the bill on Monday.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-20T21:05:06.000Z">2026-12-20</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>4-1</code> · ruleset <code>e6b37238cc27</code> — Reports a Senate vote passing new chip export control legislation — a government policy action — via a reputable media report (TechCrunch).</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Techmeme</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.techmeme.com/261220/p15#a261220p15" rel="noopener noreferrer" target="_blank">Jellyfish: Grok&#39;s usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)</a></h3>
-  <p class="tile-summary">Aaron Tilley / The Information: Jellyfish: Grok&#39;s usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude — After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-20T18:25:01.000Z">2026-12-20</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports market/usage-share data (Grok&#39;s share in Grok Build falling ~39% to ~19%) and SpaceX&#39;s $60B Cursor purchase, via The Information report; fits industry business/market data rule.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Techmeme</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.techmeme.com/261220/p13#a261220p13" rel="noopener noreferrer" target="_blank">Sources: lenders now demand three vs. five years on OpenAI&#39;s chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)</a></h3>
-  <p class="tile-summary">Financial Times: Sources: lenders now demand three vs. five years on OpenAI&#39;s chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals — ChatGPT maker is being offered stricter terms because of ballooning losses and spending</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-20T17:01:19.000Z">2026-12-20</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports AI industry financing terms: lenders tightening terms on OpenAI&#39;s chip-backed debt, Broadcom backstopping Jalapeño, neoclouds seeking Nvidia backing — a business/financing event from a reputable media report (FT via Techmeme).</p></details>
-  </div>
-</article>
-<article class="tile" data-category="tools-oss">
-  <div class="tile-meta">
-    <span class="cat cat-tools-oss">Tools</span>
-    <span class="src">Hacker News Front Page</span>
-    <span class="rule-tag"><a href="#rule-5-1">5-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://github.com/LEXUGE/robotic" rel="noopener noreferrer" target="_blank">Block Anthropic traffic from your websites</a></h3>
-  <p class="tile-summary">Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 315 # Comments: 164</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-20T12:37:23.000Z">2026-12-20</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>5-1</code> · ruleset <code>e6b37238cc27</code> — Title announces an open-source tool to block Anthropic traffic from websites, linked directly to its GitHub repository, matching the OSS developer tool rule.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="tools-oss">
-  <div class="tile-meta">
-    <span class="cat cat-tools-oss">Tools</span>
-    <span class="src">Ollama releases</span>
-    <span class="rule-tag"><a href="#rule-5-1">5-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" rel="noopener noreferrer" target="_blank">v0.40.25</a></h3>
-  <p class="tile-summary">What&#39;s Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner:</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-19T21:04:12.000Z">2026-12-19</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>5-1</code> · ruleset <code>e6b37238cc27</code> — Ollama v0.40.25 release on its GitHub repository: an open-source developer tool/framework update with changes to the mlxrunner and CLI, linked to the official release page.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="policy">
-  <div class="tile-meta">
-    <span class="cat cat-policy">Policy</span>
-    <span class="src">IEEE Spectrum AI</span>
-    <span class="rule-tag"><a href="#rule-4-1">4-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://spectrum.ieee.org/california-deepfake-law" rel="noopener noreferrer" target="_blank">California Compels Big Tech to Label Media to Reveal Deepfakes</a></h3>
-  <p class="tile-summary">Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred €</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-19T14:00:01.000Z">2026-12-19</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>4-1</code> · ruleset <code>e6b37238cc27</code> — Reports a California legal requirement compelling tech companies to label AI-generated media, a new state law/government action, covered by reputable outlet IEEE Spectrum.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="tools-oss">
-  <div class="tile-meta">
-    <span class="cat cat-tools-oss">Tools</span>
-    <span class="src">Ollama releases</span>
-    <span class="rule-tag"><a href="#rule-5-1">5-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0" rel="noopener noreferrer" target="_blank">v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)</a></h3>
-  <p class="tile-summary">mlxrunner: support Muse Glimmer 1.5 Normalize Hugging Face embeddings after lookup and use split-half RoPE for text and vision. Respect the vision position indexing flag while retaining the original flat checkpoint layout. Select the Glimmer 1.5 renderer for numeric reasoning bud</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-19T07:55:59.000Z">2026-12-19</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>5-1</code> · ruleset <code>e6b37238cc27</code> — Ollama release notes announce a framework update (v0.40.25-rc0) adding Muse Glimmer 1.5 support, hosted on the project&#39;s GitHub repository.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Techmeme</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.techmeme.com/261219/p8#a261219p8" rel="noopener noreferrer" target="_blank">A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (Rob Copeland/New York Times)</a></h3>
-  <p class="tile-summary">Rob Copeland / New York Times: A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue — A few hours after he officially became a billionaire, Brian Venturo, visibly perspiring, ros</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-19T07:35:02.000Z">2026-12-19</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Profile of CoreWeave reporting financial/market data (interest payments, Q3 loss, planned spending) — an AI industry business event reported by a reputable media outlet (NYT via Techmeme).</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Techmeme</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.techmeme.com/261219/p6#a261219p6" rel="noopener noreferrer" target="_blank">PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M (Josh Scott/BetaKit)</a></h3>
-  <p class="tile-summary">Josh Scott / BetaKit: PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M — After nearly 30 years as a public company, Montréal technology business Tecsys has struck an $897</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-19T07:05:00.000Z">2026-12-19</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports an M&amp;A deal: Haveli Investments acquiring Tecsys for ~$621M, sourced to BetaKit (named author Josh Scott), fitting industry business events under rule 3-1.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">The Verge AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" rel="noopener noreferrer" target="_blank">ChatGPT’s Skydive voice control is now on Windows</a></h3>
-  <p class="tile-summary">OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it&#39;s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporaril</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T23:04:08.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports OpenAI widening availability of its Skydive voice control feature in the ChatGPT desktop app to Windows and to cheaper plans — a non-model product launch covered by a reputable media report (The Verge), so it fits 3-1 rather than the model-release rule.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="policy">
-  <div class="tile-meta">
-    <span class="cat cat-policy">Policy</span>
-    <span class="src">The Verge AI</span>
-    <span class="rule-tag"><a href="#rule-4-1">4-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" rel="noopener noreferrer" target="_blank">FTC and DOJ say that reverse acquihires need to go through antitrust review</a></h3>
-  <p class="tile-summary">Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these &quot;rev</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T22:37:33.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>4-1</code> · ruleset <code>e6b37238cc27</code> — FTC and DOJ issued an official policy statement on antitrust review of reverse acquihires, a government policy action, reported by The Verge.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" rel="noopener noreferrer" target="_blank">Anthropic wants to pace AI development. Wall Street is betting on acceleration.</a></h3>
-  <p class="tile-summary">Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T20:48:26.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — TechCrunch report on Wall Street revenue projections for Anthropic and industry/regulatory pressure on AI development pace; market/revenue data covered by industry rule with reputable media link.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">AWS Machine Learning Blog</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/" rel="noopener noreferrer" target="_blank">Introducing GLM 5.4 on Amazon Bedrock</a></h3>
-  <p class="tile-summary">GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T19:10:24.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — AWS&#39;s own blog announces that Z.ai&#39;s GLM 5.4 is now available on Amazon Bedrock, a distribution/platform-availability business event announced by a company; no owner-domain link or named author supports model-releases.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Ars Technica AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/" rel="noopener noreferrer" target="_blank">Anthropic wants to solve biology. It needs scientists’ help.</a></h3>
-  <p class="tile-summary">A new program offers up to $100 million to pursue biology conjectures generated by Claude.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T17:00:22.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Anthropic launching a $100M program to fund biology research is an AI industry funding/program announcement, reported by reputable media (Ars Technica); no model release, paper, or policy action.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="policy">
-  <div class="tile-meta">
-    <span class="cat cat-policy">Policy</span>
-    <span class="src">Techmeme</span>
-    <span class="rule-tag"><a href="#rule-4-1">4-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.techmeme.com/261218/p12#a261218p12" rel="noopener noreferrer" target="_blank">Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC)</a></h3>
-  <p class="tile-summary">CNBC: Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream — In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” …</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T13:40:01.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>4-1</code> · ruleset <code>e6b37238cc27</code> — Reports government action on new US export controls and industry compliance enforcement, covered by CNBC via Techmeme, a reputable media source.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="tools-oss">
-  <div class="tile-meta">
-    <span class="cat cat-tools-oss">Tools</span>
-    <span class="src">vLLM releases</span>
-    <span class="rule-tag"><a href="#rule-5-1">5-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1" rel="noopener noreferrer" target="_blank">v0.36.0rc1</a></h3>
-  <p class="tile-summary">[CI/Build] Backport CUDA release runtime locks and torch backend sele…</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T13:18:22.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>5-1</code> · ruleset <code>e6b37238cc27</code> — Release of the open-source vLLM inference framework (v0.36.0rc1), linked to the project&#39;s GitHub release page — an OSS framework/library update.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="tools-oss">
-  <div class="tile-meta">
-    <span class="cat cat-tools-oss">Tools</span>
-    <span class="src">Ollama releases</span>
-    <span class="rule-tag"><a href="#rule-5-1">5-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.24" rel="noopener noreferrer" target="_blank">v0.40.24</a></h3>
-  <p class="tile-summary">MolmoWeb2 Ai2&#39;s molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2&#39;s Chrome exte</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T06:35:52.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>5-1</code> · ruleset <code>e6b37238cc27</code> — Ollama open-source tool release v0.40.24 announces new local support for MolmoWeb2 browser agents; GitHub release tag links to the project repository, fitting the tools/OSS rule.</p></details>
+    <time datetime="2026-12-22T05:00:00.000Z">2026-12-22</time>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>2-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 2-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/69e1e393569539a1-1797965980056.json">public decision record</a></p></details>
   </div>
 </article>
 <article class="tile is-research" data-category="research">
@@ -1026,76 +690,11 @@
     <span class="src">arXiv cs.AI</span>
     <span class="rule-tag"><a href="#rule-2-1">2-1</a></span>
   </div>
-  <h3 class="tile-title"><a href="https://arxiv.org/abs/2612.27282" rel="noopener noreferrer" target="_blank">Reliable Activation Steering under Sampling</a></h3>
-  <p class="tile-summary">Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabil</p>
+  <h3 class="tile-title"><a href="https://arxiv.org/abs/2612.31382" rel="noopener noreferrer" target="_blank">Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review</a></h3>
+  <p class="tile-summary">Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to tu</p>
   <div class="tile-foot">
-    <time datetime="2026-12-18T05:00:00.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>2-1</code> · ruleset <code>e6b37238cc27</code> — arXiv preprint (cs.AI) reporting new AI research results on reliable activation steering, with a direct link to the original paper on arxiv.org.</p></details>
-  </div>
-</article>
-<article class="tile is-research" data-category="research">
-  <div class="tile-meta">
-    <span class="cat cat-research">Research</span>
-    <span class="src">arXiv cs.AI</span>
-    <span class="rule-tag"><a href="#rule-2-1">2-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://arxiv.org/abs/2612.27260" rel="noopener noreferrer" target="_blank">A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation</a></h3>
-  <p class="tile-summary">Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational req</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T05:00:00.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>2-1</code> · ruleset <code>e6b37238cc27</code> — arXiv preprint (new announcement) reporting a new method for duplicate adverse-event report adjudication in pharmacovigilance, with a link to the original paper on arxiv.org.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="tools-oss">
-  <div class="tile-meta">
-    <span class="cat cat-tools-oss">Tools</span>
-    <span class="src">Ollama releases</span>
-    <span class="rule-tag"><a href="#rule-5-1">5-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2" rel="noopener noreferrer" target="_blank">v0.40.24</a></h3>
-  <p class="tile-summary">MolmoWeb2 Ai2&#39;s molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2&#39;s Chrome exte</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T02:19:08.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>5-1</code> · ruleset <code>e6b37238cc27</code> — Ollama release v0.40.24 adds local support for Ai2&#39;s MolmoWeb2 browser-agent models, a developer tool/framework update linked to the official GitHub release page.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" rel="noopener noreferrer" target="_blank">Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</a></h3>
-  <p class="tile-summary">After a bumpy year, Murati&#39;s Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T01:32:25.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Media-only report of Thinking Machines launching its real-time AI model; title/summary name no specific model and no official owner link or named author is observed, so rule 1-1 is unmet and media-only model launch coverage falls under 3-1 as a reputable media report.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="tools-oss">
-  <div class="tile-meta">
-    <span class="cat cat-tools-oss">Tools</span>
-    <span class="src">Ollama releases</span>
-    <span class="rule-tag"><a href="#rule-5-1">5-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1" rel="noopener noreferrer" target="_blank">v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)</a></h3>
-  <p class="tile-summary">server: abort interrupted cloud responses after gin recovery server: combine early cloud response failure tests Co-authored-by: milennalim 6766266+milennalim@users.noreply.github.com</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T00:39:27.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>5-1</code> · ruleset <code>e6b37238cc27</code> — Ollama release tag for open-source AI runtime; new version release linked to official GitHub repository, matching tools-oss rule for library/framework releases.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">OpenAI Blog</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://openai.com/index/market-beyond-your-means" rel="noopener noreferrer" target="_blank">Market beyond your means</a></h3>
-  <p class="tile-summary">Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-18T00:00:00.000Z">2026-12-18</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Announces a non-model product launch: new ChatGPT Marketing plugin for generating campaign briefs, emails, ads and videos, linked to OpenAI&#39;s own announcement page (openai.com). Not a model release or OSS tool.</p></details>
+    <time datetime="2026-12-22T05:00:00.000Z">2026-12-22</time>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>2-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 2-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/c0a7a1ab0e5c13e4-1797965980055.json">public decision record</a></p></details>
   </div>
 </article>
 <article class="tile" data-category="policy">
@@ -1104,141 +703,11 @@
     <span class="src">The Verge AI</span>
     <span class="rule-tag"><a href="#rule-4-1">4-1</a></span>
   </div>
-  <h3 class="tile-title"><a href="https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing" rel="noopener noreferrer" target="_blank">Congress found a guy they’re madder at than Jensen Huang</a></h3>
-  <p class="tile-summary">Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with &quot;LFG&quot; energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senator</p>
+  <h3 class="tile-title"><a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" rel="noopener noreferrer" target="_blank">Nvidia scandal propels Congress to crack down on chip exports</a></h3>
+  <p class="tile-summary">Congress has sent three chip export control bills to President Donald Trump&#39;s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the M</p>
   <div class="tile-foot">
-    <time datetime="2026-12-17T21:56:23.000Z">2026-12-17</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>4-1</code> · ruleset <code>e6b37238cc27</code> — Reports a congressional Senate hearing questioning Commerce Secretary Lutnick over enforcement of advanced Nvidia chip export controls to China; government oversight action covered by a reputable source.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">AWS Machine Learning Blog</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/" rel="noopener noreferrer" target="_blank">Build and refine dashboards through conversation in AWS Quick</a></h3>
-  <p class="tile-summary">AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks th</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-17T21:02:54.000Z">2026-12-17</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — AWS Quick product feature (conversational dashboard building) announced on AWS&#39;s own blog; not a named model release or open-source tool, so it fits non-model product launch under industry.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="tools-oss">
-  <div class="tile-meta">
-    <span class="cat cat-tools-oss">Tools</span>
-    <span class="src">Ollama releases</span>
-    <span class="rule-tag"><a href="#rule-5-1">5-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0" rel="noopener noreferrer" target="_blank">v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)</a></h3>
-  <p class="tile-summary">Render MolmoWeb2 prompts with thinking disabled and preserve browser actions as assistant text so the agent can replay them verbatim. Keep literal markup in typed text and avoid advertising generic tools or thinking inherited from Qwen3.5.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-17T20:00:19.000Z">2026-12-17</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>5-1</code> · ruleset <code>e6b37238cc27</code> — Ollama v0.40.24-rc0 is an open-source framework update adding MolmoWeb2 renderer/browser-action support, announced via an official GitHub release.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="policy">
-  <div class="tile-meta">
-    <span class="cat cat-policy">Policy</span>
-    <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-4-1">4-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" rel="noopener noreferrer" target="_blank">Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China</a></h3>
-  <p class="tile-summary">Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-17T19:55:41.000Z">2026-12-17</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>4-1</code> · ruleset <code>e6b37238cc27</code> — Reports a government policy action: Commerce Secretary Lutnick requiring chipmakers to add software to brick export-controlled chips diverted to banned locations, covered by reputable outlet TechCrunch.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Ars Technica AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/" rel="noopener noreferrer" target="_blank">LG announces &quot;AI sidekick&quot; software for its 2027 monitors</a></h3>
-  <p class="tile-summary">With AIbyME, the new monitors can have an area dedicated to a chatbot.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-17T19:18:22.000Z">2026-12-17</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports LG&#39;s non-model AI software product launch for monitors, covered by a reputable media outlet with publication date, so it fits the industry rule for non-model product launches.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/" rel="noopener noreferrer" target="_blank">Lovable now lets you vibe-code native iOS and Android apps</a></h3>
-  <p class="tile-summary">The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple&#39;s and Google&#39;s app stores.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-17T18:09:35.000Z">2026-12-17</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Lovable&#39;s expansion to native iOS/Android app building is a non-model product launch reported by TechCrunch, a reputable media source, matching rule 3-1.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/" rel="noopener noreferrer" target="_blank">Pocket says it has sold 600K devices as it preps to launch an agent for work automation</a></h3>
-  <p class="tile-summary">Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-17T17:00:00.000Z">2026-12-17</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports AI hardware company business metrics (600K devices sold, $200M run-rate revenue) and a planned product; reputable media report with publication date.</p></details>
-  </div>
-</article>
-<article class="tile tile-wide tile-solid" data-category="model-releases">
-  <div class="tile-meta">
-    <span class="cat cat-model-releases">Models</span>
-    <span class="src">Google AI Blog</span>
-    <span class="rule-tag"><a href="#rule-1-1">1-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" rel="noopener noreferrer" target="_blank">Introducing EmbeddingGemma for Biomedicine</a></h3>
-  <p class="tile-summary">Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-17T17:00:00.000Z">2026-12-17</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>1-1</code> · ruleset <code>e6b37238cc27</code> — Google AI Blog announces EmbeddingGemma for Biomedicine, an EmbeddingGemma model capability for private multimodal search and classification across text, images, and single-cell data, hosted on Google&#39;s own blog.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Google AI Blog</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app/" rel="noopener noreferrer" target="_blank">Try the new Google Finance app on iOS for real-time market data and instant insights.</a></h3>
-  <p class="tile-summary">The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-17T17:00:00.000Z">2026-12-17</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Announces a non-model product launch (Google Finance iOS app with AI insights) with a link to Google&#39;s official blog post, matching rule 3-1.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">AWS Machine Learning Blog</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/" rel="noopener noreferrer" target="_blank">From baseline to best model: Customizing and hosting models with SageMaker AI optimizer</a></h3>
-  <p class="tile-summary">Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tu</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-17T16:02:12.000Z">2026-12-17</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — AWS blog announces SageMaker AI optimizer, a new proprietary agentic product feature (non-model product launch) with a link to the company&#39;s own announcement on aws.amazon.com.</p></details>
-  </div>
-</article>
-<article class="tile" data-category="industry">
-  <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
-    <span class="src">Techmeme</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
-  </div>
-  <h3 class="tile-title"><a href="https://www.techmeme.com/261217/p31#a261217p31" rel="noopener noreferrer" target="_blank">Sources: Alibaba, ByteDance, and Tencent are trying to reduce committed volumes and lower prices on multiyear DRAM and NAND contracts with Samsung and SK Hynix (Qianer Liu/The Information)</a></h3>
-  <p class="tile-summary">Qianer Liu / The Information: Sources: Alibaba, ByteDance, and Tencent are trying to reduce committed volumes and lower prices on multiyear DRAM and NAND contracts with Samsung and SK Hynix — China&#39;s biggest buyers of AI servers are trying to back away from their memory chip purc</p>
-  <div class="tile-foot">
-    <time datetime="2026-12-17T13:40:53.000Z">2026-12-17</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>e6b37238cc27</code> — Reports an AI industry business/market event: major Chinese AI-server buyers seeking to cut memory (DRAM/NAND) contract volumes and prices, sourced to The Information via Techmeme.</p></details>
+    <time datetime="2026-12-21T23:05:26.000Z">2026-12-21</time>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>4-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 4-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/aa140ca0ac26bc4a-1797965970327.json">public decision record</a></p></details>
   </div>
 </article>
       </div>
@@ -1265,21 +734,33 @@
   </div>
   <p class="rule-body"><strong>Model Releases</strong>
 
-New AI models, major versions, and capability announcements from model owners.</p>
+First-party announcements of new AI models, model versions, and model capability releases.</p>
   <div class="rule-item" id="rule-1-1">
     <div class="rule-item-head">
       <span class="rule-id">1-1</span>
-      <span class="rule-version">v2</span>
+      <span class="rule-version">v1</span>
     </div>
-    <p class="rule-body">Include an item when ALL of the following hold:
+    <p class="rule-body"><strong>Model Releases</strong>
 
-1. Named model. The title or summary names a specific AI model or model line from a named lab, company, or product owner. A generic phrase such as &quot;our new model&quot; is not a name.
+Include a news item only when all three conditions hold:
 
-2. Release action. The item announces availability of (a) a new model, (b) a major version, or (c) a new model capability. For this rule, &quot;major version&quot; means a version the owner labels as major on the announcement page, or a version number of the form N.0 (N &gt;= 1). For this rule, &quot;new model capability&quot; means a change to what the model can do (new modality, tool use, or context-length class), not a UI, pricing, hiring, or partnership update.
+1. <strong>Named model.</strong> The title or summary identifies a specific AI model, model family, or version owned by a named organization. An unnamed “new model” or generic capability does not qualify.
+2. <strong>Release event.</strong> The item announces that a new AI model or model version is released or available, or that an already named model newly gains an input/output modality, tool-use capability, or documented larger context window. Pricing, UI changes, routine updates, benchmark scores, papers, financing, and rumors do not qualify.
+3. <strong>Owner’s own publication.</strong> The link is an official owner-controlled page: the owner’s release post, model card, release notes, or API documentation. Third-party media reports, newsletters, aggregators, social posts, and mirrors do not qualify here.
 
-3. Evidence link. The item links to either (a) an official announcement page on the owner&#39;s site (blog, model card, or release page), or (b) a full news article on a domain that is not the owner&#39;s domain, with a named author and a publication date. If both (a) and (b) exist, classify under this rule using (a).
+This beat records first-party release artifacts. Independent research, commercial business events, government policy, and open-source developer tools belong to their own beats and are excluded even when they mention a model.
 
-Exclude generic product features, infrastructure, financing, and partnerships (those belong under group 3 or 5). Media-only launches with no official owner link stay under this rule; do not also count a media repost when an official owner link is present.</p>
+### Executable gate
+
+```json
+{
+  &quot;all&quot;: [
+    &quot;specific_ai_model_named&quot;,
+    &quot;new_model_release&quot;,
+    &quot;official_owner_release_source&quot;
+  ]
+}
+```</p>
   </div>
   <p class="rule-cta"><a href="https://github.com/larrymou/aicanonfeed/issues/new/choose">Propose a change</a></p>
 </li>
@@ -1291,13 +772,31 @@ Exclude generic product features, infrastructure, financing, and partnerships (t
   </div>
   <p class="rule-body"><strong>Research</strong>
 
-AI research papers, preprints, and academic publications.</p>
+Original AI research results with a link to the paper, preprint, report, or research artifact.</p>
   <div class="rule-item" id="rule-2-1">
     <div class="rule-item-head">
       <span class="rule-id">2-1</span>
       <span class="rule-version">v1</span>
     </div>
-    <p class="rule-body">Include items that report <strong>new AI research results</strong>: peer-reviewed papers, arXiv preprints, or major benchmark releases, with a link to the original paper or official source. Do <strong>not</strong> use this rule for industry news, product launches, or commentary without a research artifact.</p>
+    <p class="rule-body"><strong>Research</strong>
+
+Include a news item only when both conditions hold:
+
+1. <strong>New research result.</strong> The title or summary reports a new AI research contribution: a paper, preprint, technical report, or original benchmark or dataset release presenting results. Surveys, position papers, opinion, news summaries of papers, tutorials, engineering blog posts without a research result, and model or commercial product releases do not qualify.
+2. <strong>Original artifact link.</strong> The linked URL leads directly to the paper, preprint, report, benchmark, or dataset itself — for example an arXiv abstract/PDF page, OpenReview forum, proceedings or publisher page, or official research-artifact page. A news article, newsletter, blog summary, social post, code-only repository, or other page about the work does not qualify.
+
+This beat records research artifacts themselves, not press coverage or product announcements based on research.
+
+### Executable gate
+
+```json
+{
+  &quot;all&quot;: [
+    &quot;new_ai_research_result&quot;,
+    &quot;original_research_artifact_link&quot;
+  ]
+}
+```</p>
   </div>
   <p class="rule-cta"><a href="https://github.com/larrymou/aicanonfeed/issues/new/choose">Propose a change</a></p>
 </li>
@@ -1309,13 +808,31 @@ AI research papers, preprints, and academic publications.</p>
   </div>
   <p class="rule-body"><strong>Industry</strong>
 
-AI industry business events: financing, M&amp;A, partnerships, product launches.</p>
+Corporate, financial, and strategic AI business events, excluding model releases, research, policy, and open-source tool releases.</p>
   <div class="rule-item" id="rule-3-1">
     <div class="rule-item-head">
       <span class="rule-id">3-1</span>
       <span class="rule-version">v1</span>
     </div>
-    <p class="rule-body">Include items that report <strong>AI industry business events</strong>: financing, M&amp;A, partnerships, market/revenue data, or non-model product launches, with a link to a company announcement, deal announcement, or reputable media report. If the item is a model/capability release <strong>with an official owner announcement</strong>, use group 1 instead; if it is open-source tooling, use group 5. Media-only coverage of a model launch (no official owner link) stays under this group.</p>
+    <p class="rule-body"><strong>Industry</strong>
+
+Include a news item only when both conditions hold:
+
+1. <strong>Business event.</strong> The title or summary reports a corporate, financial, or strategic AI event: equity or debt financing, an IPO or M&amp;A, a named commercial partnership or contract, revenue or market results, a material layoff or management change, significant company legal action, or launch of a commercial proprietary AI product or feature. Releases of new AI models or model capabilities, original research results, government policy actions, open-source AI developer tool releases, opinion, tutorials, and generic commentary do not qualify.
+2. <strong>Event source.</strong> The link is a first-party company or investor announcement about that event, or a substantive report of the event from an established news organization. Opinion columns, newsletters, aggregators, social posts, generic homepages, and unrelated marketing pages do not qualify.
+
+This beat records commercial and corporate AI news. A media report about a model release is not converted into a model-release record, and a product release must be a business event rather than a new model or open-source tool.
+
+### Executable gate
+
+```json
+{
+  &quot;all&quot;: [
+    &quot;ai_industry_business_event&quot;,
+    &quot;industry_event_evidence_link&quot;
+  ]
+}
+```</p>
   </div>
   <p class="rule-cta"><a href="https://github.com/larrymou/aicanonfeed/issues/new/choose">Propose a change</a></p>
 </li>
@@ -1327,13 +844,31 @@ AI industry business events: financing, M&amp;A, partnerships, product launches.
   </div>
   <p class="rule-body"><strong>Policy</strong>
 
-AI regulation, government actions, and policy developments.</p>
+Concrete AI policy actions taken by governments, regulators, courts, or intergovernmental bodies.</p>
   <div class="rule-item" id="rule-4-1">
     <div class="rule-item-head">
       <span class="rule-id">4-1</span>
       <span class="rule-version">v1</span>
     </div>
-    <p class="rule-body">Include items that report <strong>AI policy, regulation, or government action</strong>: new laws, executive orders, regulatory enforcement, or official policy announcements, with a link to the official document or reputable source. Do <strong>not</strong> use this rule for industry self-regulation or commentary without a policy action.</p>
+    <p class="rule-body"><strong>Policy</strong>
+
+Include a news item only when both conditions hold:
+
+1. <strong>Concrete government action.</strong> The title or summary reports an AI policy action actually taken by a government, legislature, regulator, court, or intergovernmental body: enacted legislation, adopted regulation, an executive order, binding rule, enforcement action or sanction, court ruling, adopted government strategy, or concluded intergovernmental agreement concerning AI. Unadopted proposals, consultations, advocacy, company self-regulation, opinions, and general commentary do not qualify.
+2. <strong>Action source.</strong> The link is an official publication of that action by the public authority, or a substantive report of the action from an established news organization. Company blogs, think-tank commentary, advocacy pages, social posts, and generic homepages do not qualify.
+
+This beat records concrete public-authority action, not policy debate or predictions.
+
+### Executable gate
+
+```json
+{
+  &quot;all&quot;: [
+    &quot;ai_government_policy_action&quot;,
+    &quot;policy_action_source_link&quot;
+  ]
+}
+```</p>
   </div>
   <p class="rule-cta"><a href="https://github.com/larrymou/aicanonfeed/issues/new/choose">Propose a change</a></p>
 </li>
@@ -1345,13 +880,34 @@ AI regulation, government actions, and policy developments.</p>
   </div>
   <p class="rule-body"><strong>Tools &amp; OSS</strong>
 
-Open-source AI tools, frameworks, and developer resources.</p>
+Open-source AI developer tools, libraries, frameworks, and runtimes — not models, hosted services, or tutorials.</p>
   <div class="rule-item" id="rule-5-1">
     <div class="rule-item-head">
       <span class="rule-id">5-1</span>
       <span class="rule-version">v1</span>
     </div>
-    <p class="rule-body">Include items that announce <strong>new open-source AI tools, frameworks, or developer resources</strong>: library releases, framework updates, or developer tool launches, with a link to the repository or official announcement. Do <strong>not</strong> use this rule for proprietary product features or industry business events.</p>
+    <p class="rule-body"><strong>Tools &amp; OSS</strong>
+
+Include a news item only when both conditions hold:
+
+1. <strong>Open-source tool release.</strong> The title or summary announces a new release or launch of an open-source AI developer tool: a library, framework, runtime, CLI, SDK, agent framework, or comparable developer resource available under an open-source license. Proprietary or hosted API features, AI models or model weights, research papers and benchmarks, tutorials or courses, and general company news do not qualify.
+2. <strong>Project source.</strong> The link is the tool’s own repository or release page, or its official project or sponsoring lab announcement/documentation for that specific tool. Third-party articles, tutorials, mirrors, unrelated repositories, and generic homepages do not qualify.
+
+This beat records developer tooling artifacts, not model releases, hosted services, or commentary about open source.
+
+### Executable gate
+
+```json
+{
+  &quot;all&quot;: [
+    &quot;open_source_ai_tool_release&quot;
+  ],
+  &quot;any&quot;: [
+    [&quot;repo_link&quot;],
+    [&quot;official_tool_source_link&quot;]
+  ]
+}
+```</p>
   </div>
   <p class="rule-cta"><a href="https://github.com/larrymou/aicanonfeed/issues/new/choose">Propose a change</a></p>
 </li>
@@ -1362,40 +918,40 @@ Open-source AI tools, frameworks, and developer resources.</p>
       <div class="block-head">
         <h2 class="block-title">About · CANON</h2>
       </div>
-      <p class="how"><strong>What this is</strong> — The first live <strong>CANON</strong> instance (<a href="https://github.com/larrymou/canon">github.com/larrymou/canon</a>): constituents legislate inclusion rules on <a href="https://github.com/larrymou/aicanonfeed">this repo</a>, an <strong>AI editor</strong> applies only ratified rules, and GitHub publishes <strong>one shared 5-day window</strong> for everyone. Not a recommender.</p>
+      <p class="how"><strong>What this is</strong> — An experimental <strong>CANON</strong> implementation (<a href="https://github.com/larrymou/canon">github.com/larrymou/canon</a>): inclusion rules and their executable gates live in <a href="https://github.com/larrymou/aicanonfeed/tree/main/rules">this repo</a>, a pinned-model gate evaluates the readings they cite, and GitHub publishes <strong>one shared 5-day window</strong> for everyone. Not a recommender.</p>
       <p class="how"><strong>Why this exists</strong> — Three failures we design against:</p>
       <ul>
         <li><strong>AI recommendation builds filter bubbles.</strong> Engagement-optimized feeds learn your clicks and quietly narrow what you see. Personalization is the product; the bubble is the side effect.</li>
         <li><strong>Human curation is opaque and subjective.</strong> Editorial picks often rest on unwritten taste. Readers cannot inspect the rule that included a story — only the outcome.</li>
-        <li><strong>CANON is the third path.</strong> Rules are legislated in public, an AI editor applies only what was ratified, and every call lands in <a href="https://github.com/larrymou/aicanonfeed/tree/main/decisions">decisions/</a>. Not “trust the model” and not “trust the desk” — trust the process.</li>
+        <li><strong>This is the experiment.</strong> Rules and proposals are public, decisions land in <a href="https://github.com/larrymou/aicanonfeed/tree/main/decisions">decisions/</a>, and each archived reading can be checked for record integrity. Model readings are measured judgments over public feed text, not truth certificates.</li>
       </ul>
-      <p class="how"><strong>Designed forward</strong> — Rules and quotas evolve through CANON; we do not rewrite history to match.</p>
-      <p class="how"><strong>CANON</strong> (paradigm: <a href="https://github.com/larrymou/canon">github.com/larrymou/canon</a>) in three steps here — community legislates on Issues, AI judges only by enacted rules, and GitHub (code + history) is the neutral executor.</p>
+      <p class="how"><strong>Starting point</strong> — Before outside contributors participate, the five starter rules are a provisional maintainer charter seeded in code, not a claim of community ratification. Proposals can amend, add or revoke executable rules through public review and voting.</p>
+      <p class="how"><strong>CANON</strong> (paradigm: <a href="https://github.com/larrymou/canon">github.com/larrymou/canon</a>) in three steps here — rules are proposed on Issues, AI pre-reviews proposals and measures readings, and GitHub records the result.</p>
       <div class="canon" role="list">
         <div class="canon-step" role="listitem">
           <span class="n">01</span>
           <div class="t">Legislate</div>
-          <div class="d">Open a rule proposal via <a href="https://github.com/larrymou/aicanonfeed/issues/new/choose">GitHub Issues</a>. Bound by <a href="https://github.com/larrymou/aicanonfeed/blob/main/lib/meta-rules.md">meta-rules M1–M7</a> (M1 complete form · M2 objective wording · M5 no edits to voting mechanics — plain-language table in CONTRIBUTING).</div>
+          <div class="d">Open a rule proposal via <a href="https://github.com/larrymou/aicanonfeed/issues/new/choose">GitHub Issues</a>. New and amended rules must include an executable gate over the declared readings, and remain bound by <a href="https://github.com/larrymou/aicanonfeed/blob/main/lib/meta-rules.md">meta-rules M1–M7</a>. Plain-language guide in CONTRIBUTING.</div>
         </div>
         <div class="canon-step" role="listitem">
           <span class="n">02</span>
           <div class="t">Adjudicate</div>
-          <div class="d">AI pre-reviews proposals and applies only ratified rules in <a href="https://github.com/larrymou/aicanonfeed/tree/main/rules">rules/</a> — it never invents inclusion criteria.</div>
+          <div class="d">AI pre-reviews proposals against the meta-rules and measures only the declared readings. CanonProof compiles the gates in <a href="https://github.com/larrymou/aicanonfeed/tree/main/rules">rules/</a>; it never chooses how passing readings become a decision.</div>
         </div>
         <div class="canon-step" role="listitem">
           <span class="n">03</span>
           <div class="t">Execute</div>
-          <div class="d">Votes, PRs, and <a href="https://github.com/larrymou/aicanonfeed/tree/main/decisions">decisions/</a> are public. No ranking, no pins — every inclusion can be audited.</div>
+          <div class="d">Votes, PRs, and <a href="https://github.com/larrymou/aicanonfeed/tree/main/decisions">decisions/</a> are public. Each inclusion cites its rule fingerprint and decision record. Adding a brand-new reading still requires reviewed code.</div>
         </div>
       </div>
-      <p class="how"><strong>How to join</strong> — <a href="https://github.com/larrymou/aicanonfeed/issues/new/choose">Propose a rule</a>, vote 👍 / 👎 on <a href="https://github.com/larrymou/aicanonfeed/labels/voting">issues labeled voting</a>, or audit calls under <a href="https://github.com/larrymou/aicanonfeed/tree/main/decisions">decisions/</a>. Full guide: <a href="https://github.com/larrymou/aicanonfeed/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>. Rules take ~8–14 days.</p>
+      <p class="how"><strong>How to join</strong> — <a href="https://github.com/larrymou/aicanonfeed/issues/new/choose">Propose a rule</a>, vote 👍 / 👎 on <a href="https://github.com/larrymou/aicanonfeed/labels/voting">issues labeled voting</a>, or audit calls under <a href="https://github.com/larrymou/aicanonfeed/tree/main/decisions">decisions/</a>. Full guide: <a href="https://github.com/larrymou/aicanonfeed/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>. Timing depends on pre-review and the voting calendar.</p>
       <ul>
         <li>Strict reverse-chronological order. Tabs are filters, not rankings.</li>
-        <li>Research is capped on ingest and again on the page so industry/policy/tools stay visible.</li>
-        <li>Uncovered items are rejected by design.</li>
+        <li>Per-category display caps limit volume; they do not claim to balance the mix of categories.</li>
+        <li>Items that satisfy no active rule are not included; an unresolved reading makes the outcome retryable, never an include.</li>
         <li>Meta-rule M7 forbids personalization: no per-user feeds, no engagement ranking.</li>
-        <li>Rules change over time; past decisions keep the rule version in effect when they were made.</li>
-        <li>CANON experiment: voting parameters (quorum, F1, proposal quota, …) are code-locked for now — more of them are meant to move to community votes as the loop matures.</li>
+        <li>Rule files are versioned; archived decisions bind the rulebook, plan and evidence digests used at decision time. Older entries in git history are legacy and not verified under CanonProof v0.4.</li>
+        <li>Reference-implementation boundary: voting parameters, display rules, meta-rules and the reading catalog are code-reviewed, not changed by ordinary rule proposals.</li>
       </ul>
       <p class="links">
         <a href="https://github.com/larrymou/canon">CANON paradigm</a>
@@ -1411,8 +967,8 @@ Open-source AI tools, frameworks, and developer resources.</p>
 
   <footer class="wrap">
     <span class="tag">CANON</span>
-    · first live instance of <a href="https://github.com/larrymou/canon">github.com/larrymou/canon</a>
-    · AI editor, not a recommender · auditable in <code>decisions/</code>.
+    · experimental implementation of <a href="https://github.com/larrymou/canon">github.com/larrymou/canon</a>
+    · AI gate, not a recommender · public records in <code>decisions/</code>.
   </footer>
 
 <script>
