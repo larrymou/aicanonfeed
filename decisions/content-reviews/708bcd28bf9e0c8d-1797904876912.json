@@ -1,0 +1,43 @@
+{
+  "runId": "run-1797904787554-5sz8qm",
+  "urlHash": "708bcd28bf9e0c8d",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+  "sourceName": "AWS Machine Learning Blog",
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+  "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+  "pubDate": "2026-12-21T19:58:28.000Z",
+  "decidedAt": "2026-12-22T01:59:54.488Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Rule 1-1 is unmet: the model owner is not named in the Content, and no official owner domain or named author is observed. linkHost is AWS, which is not established as the Claude models' owner. Other rules do not cover this item.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "linked_page_owner_domain",
+    "linked_page_author"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+    "summaryChars": 215,
+    "summarySource": "summary",
+    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+    "linkHost": "aws.amazon.com",
+    "pubDate": "2026-12-21T19:58:28.000Z",
+    "sourceName": "AWS Machine Learning Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
