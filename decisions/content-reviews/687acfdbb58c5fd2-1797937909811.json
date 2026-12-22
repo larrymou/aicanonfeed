@@ -1,0 +1,37 @@
+{
+  "runId": "run-1797937841276-pimvsf",
+  "urlHash": "687acfdbb58c5fd2",
+  "url": "https://news.ycombinator.com/item?id=51004152",
+  "sourceName": "Hacker News Front Page",
+  "title": "Astra Refuses to Write Code",
+  "summary": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded ",
+  "pubDate": "2026-12-22T09:46:26.000Z",
+  "decidedAt": "2026-12-22T11:11:14.435Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Hacker News post describes an individual's SAT solver project work with chatbots; no named model release, no paper/preprint/benchmark link, no business, policy, or OSS tool announcement. No rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded ",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://news.ycombinator.com/item?id=51004152",
+    "linkHost": "news.ycombinator.com",
+    "pubDate": "2026-12-22T09:46:26.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
