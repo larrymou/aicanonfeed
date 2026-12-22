@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797937841276-pimvsf",
+  "urlHash": "6097368bb0ac6f3f",
+  "url": "https://github.com/AdamBoulton/dacia-api",
+  "sourceName": "Hacker News Front Page",
+  "title": "Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI",
+  "summary": "Article URL: https://github.com/AdamBoulton/dacia-api Comments URL: https://news.ycombinator.com/item?id=51004284 Points: 4 # Comments: 0",
+  "pubDate": "2026-12-22T10:00:21.000Z",
+  "decidedAt": "2026-12-22T11:11:14.435Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Item is an unofficial GitHub CLI/API wrapper for Dacia (Renault) vehicles; no AI model, AI research, industry event, policy action, or AI/OSS tooling is indicated, so no active rule covers it.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://github.com/AdamBoulton/dacia-api Comments URL: https://news.ycombinator.com/item?id=51004284 Points: 4 # Comments: 0",
+    "summaryChars": 137,
+    "summarySource": "summary",
+    "link": "https://github.com/AdamBoulton/dacia-api",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-22T10:00:21.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
