@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797937841276-pimvsf",
+  "urlHash": "2fff01a0f22d1059",
+  "url": "https://news.ycombinator.com/item?id=51004044",
+  "sourceName": "Hacker News Front Page",
+  "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+  "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 170 # Comments: 60",
+  "pubDate": "2026-12-22T09:36:14.000Z",
+  "decidedAt": "2026-12-22T11:11:14.435Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Ask HN post requesting a non-AI frontpage filter; a site feature request with no model release, research artifact, business event, policy action, or OSS tool launch.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 170 # Comments: 60",
+    "summaryChars": 186,
+    "summarySource": "summary",
+    "link": "https://news.ycombinator.com/item?id=51004044",
+    "linkHost": "news.ycombinator.com",
+    "pubDate": "2026-12-22T09:36:14.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
