@@ -1,0 +1,42 @@
+{
+  "runId": "run-1797904787554-5sz8qm",
+  "urlHash": "ca99dd0febf6829c",
+  "url": "https://mesmer.tools/free-tools/tts-generator",
+  "sourceName": "Hacker News Front Page",
+  "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+  "summary": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 9 # Comments: 2",
+  "pubDate": "2026-12-22T00:48:53.000Z",
+  "decidedAt": "2026-12-22T01:59:54.488Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Show HN links to a hosted TTS generator page (mesmer.tools), not a repository or official lab announcement. No evidence of open-source release, and no named owner announcement of the distilled Kokoro model; no rule conditions met.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 9 # Comments: 2",
+    "summaryChars": 142,
+    "summarySource": "summary",
+    "link": "https://mesmer.tools/free-tools/tts-generator",
+    "linkHost": "mesmer.tools",
+    "pubDate": "2026-12-22T00:48:53.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
