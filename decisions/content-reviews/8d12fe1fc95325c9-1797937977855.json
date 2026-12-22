@@ -1,0 +1,41 @@
+{
+  "runId": "run-1797937841276-pimvsf",
+  "urlHash": "8d12fe1fc95325c9",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "sourceName": "OpenAI Blog",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+  "pubDate": "2026-12-21T00:00:00.000Z",
+  "decidedAt": "2026-12-22T11:11:14.435Z",
+  "include": false,
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Customer story about Hebbia using GPT-6.3, not an announcement of a new model/version/capability, research result, business event, policy action, or OSS tool release.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "summaryChars": 123,
+    "summarySource": "summary",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-21T00:00:00.000Z",
+    "sourceName": "OpenAI Blog",
+    "notObserved": [
+      "linked_page_content",
+      "linked_page_author",
+      "linked_page_owner_domain",
+      "announcement_page_version_label"
+    ]
+  },
+  "promptVersion": "5",
+  "promptBodyHash": "480a1103c723",
+  "ruleFingerprint": "e6b37238cc27",
+  "model": "deepseek-flash",
+  "evidenceEngineVersion": "3"
+}
