@@ -1,0 +1,218 @@
+{
+  "runId": "run-1797984882849-qgfs0k",
+  "urlHash": "ad09a26e66940a74",
+  "url": "https://www.techmeme.com/261222/p45#a261222p45",
+  "sourceName": "Techmeme",
+  "title": "Trump leaves world guessing on chip crackdown spurred by Nvidia (Politico)",
+  "summary": "Politico: Trump leaves world guessing on chip crackdown spurred by Nvidia — President Donald Trump has given little indication whether he'll sign a sweeping chip export control package, leaving the tech industry and foreign leaders uncertain whether new limits on the sale of adva",
+  "pubDate": "2026-12-22T22:30:38.000Z",
+  "decidedAt": "2026-12-23T00:14:54.983Z",
+  "include": false,
+  "error": false,
+  "gateStatus": "no_matching_rule",
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "link"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Politico: Trump leaves world guessing on chip crackdown spurred by Nvidia — President Donald Trump has given little indication whether he'll sign a sweeping chip export control package, leaving the tech industry and foreign leaders uncertain whether new limits on the sale of adva",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261222/p45#a261222p45",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-22T22:30:38.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "42a681c5d32a",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 2,
+  "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+  "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+  "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 2,
+    "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+    "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+    "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+    "evidenceDigest": "sha256:c1387f8f21311f28bbeccc92de043bd47fca3532d57bc18f650d0a326f4cb544",
+    "status": "no_matching_rule",
+    "activeRuleCount": 5,
+    "matchedRuleId": null,
+    "matchedRuleDigest": null,
+    "matchedRecordDigest": null,
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "1",
+        "categoryId": "model-releases",
+        "status": "fail",
+        "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
+        "caseDigest": "sha256:a505ddc3df854bdd76df3b3d3d6cd6e4e0f2ba91d9e6bb3efeb45155595f5cc7",
+        "evidenceDigest": "sha256:c1387f8f21311f28bbeccc92de043bd47fca3532d57bc18f650d0a326f4cb544",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "specific_ai_model_named",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "new_model_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_owner_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "1",
+        "categoryId": "research",
+        "status": "fail",
+        "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
+        "caseDigest": "sha256:07f07571391eba7933c89b3e44542d38457fb59920995f0d0389b65f53f2b264",
+        "evidenceDigest": "sha256:c1387f8f21311f28bbeccc92de043bd47fca3532d57bc18f650d0a326f4cb544",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_result",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "1",
+        "categoryId": "industry",
+        "status": "fail",
+        "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
+        "caseDigest": "sha256:c94c54bbe0fa72482f4183baccf2a87de52cf31061b54e6ea1ed37c9e652aae3",
+        "evidenceDigest": "sha256:c1387f8f21311f28bbeccc92de043bd47fca3532d57bc18f650d0a326f4cb544",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_industry_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "industry_event_evidence_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "1",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
+        "caseDigest": "sha256:d8bb498ef5d16410abb4f4c8136f0d110a1a74d43c5ae264ec19dab487cee6c0",
+        "evidenceDigest": "sha256:c1387f8f21311f28bbeccc92de043bd47fca3532d57bc18f650d0a326f4cb544",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_government_policy_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "policy_action_source_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "5-1",
+        "ruleVersion": "1",
+        "categoryId": "tools-oss",
+        "status": "fail",
+        "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
+        "caseDigest": "sha256:3ddf624ff557b0a6f1d439470944c9ad1517b5d50a4f36ffc11943d698c81473",
+        "evidenceDigest": "sha256:c1387f8f21311f28bbeccc92de043bd47fca3532d57bc18f650d0a326f4cb544",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "open_source_ai_tool_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_tool_source_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  }
+}

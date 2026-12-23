@@ -1,34 +1,34 @@
 {
-  "runId": "run-1797965867135-cgtv8u",
-  "urlHash": "5deaeedc4f145dbf",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-  "sourceName": "Google AI Blog",
-  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-  "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-  "pubDate": "2026-12-18T16:00:00.000Z",
-  "decidedAt": "2026-12-22T18:57:53.997Z",
+  "runId": "run-1797984882849-qgfs0k",
+  "urlHash": "90356b0017d0fd5e",
+  "url": "https://www.techmeme.com/261222/p46#a261222p46",
+  "sourceName": "Techmeme",
+  "title": "OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 (Sebastian Pellejero/Wall Street Journal)",
+  "summary": "Sebastian Pellejero / Wall Street Journal: OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 — The database giant has the money for its data center build-out, but getting",
+  "pubDate": "2026-12-22T23:15:21.000Z",
+  "decidedAt": "2026-12-23T00:14:54.983Z",
   "include": false,
   "error": true,
   "gateStatus": "unknown",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 3-1 unknown (reasons: insufficient_valid_readings).",
+  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings).",
   "evidenceStatus": "needs_verification",
   "evidenceCitations": [
     "title",
     "summary",
-    "linkHost",
-    "link"
+    "link",
+    "linkHost"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-    "summaryChars": 103,
+    "summary": "Sebastian Pellejero / Wall Street Journal: OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 — The database giant has the money for its data center build-out, but getting",
+    "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "linkHost": "blog.google",
-    "pubDate": "2026-12-18T16:00:00.000Z",
-    "sourceName": "Google AI Blog",
+    "link": "https://www.techmeme.com/261222/p46#a261222p46",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-22T23:15:21.000Z",
+    "sourceName": "Techmeme",
     "notObserved": [
       "page_content",
       "page_author",
@@ -57,7 +57,7 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:d1661425c659719e0ade43f4fd5a6e400a55a6aa73de6afc91801e981d0cc856",
+    "evidenceDigest": "sha256:634d61be0152a4b4274c8b1879a31bb01e0968d31473d271ecebe17ebda33e5a",
     "status": "unknown",
     "activeRuleCount": 5,
     "matchedRuleId": null,
@@ -68,12 +68,14 @@
         "ruleId": "1-1",
         "ruleVersion": "1",
         "categoryId": "model-releases",
-        "status": "fail",
+        "status": "unknown",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:c57db12650c6bea5ee51dc37aa6a189439cd9a2463f4b6b82fa0dec32495f8d0",
-        "evidenceDigest": "sha256:d1661425c659719e0ade43f4fd5a6e400a55a6aa73de6afc91801e981d0cc856",
+        "caseDigest": "sha256:b56bfa2bf983930de4def1e7f13eaf438cd925ab23c4a9cb2ac79a35a413f6a5",
+        "evidenceDigest": "sha256:634d61be0152a4b4274c8b1879a31bb01e0968d31473d271ecebe17ebda33e5a",
         "missing": [],
-        "unresolved": [],
+        "unresolved": [
+          "official_owner_release_source"
+        ],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
@@ -93,11 +95,14 @@
           },
           {
             "tokenId": "official_owner_release_source",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
             "abstentions": 0,
-            "invalidAttempts": 0
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
           }
         ]
       },
@@ -107,8 +112,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:416b40c089b060d2b5b8b46d5247c232c54c40ee1d3e1a886f8341ea61c2e852",
-        "evidenceDigest": "sha256:d1661425c659719e0ade43f4fd5a6e400a55a6aa73de6afc91801e981d0cc856",
+        "caseDigest": "sha256:878f450594e8dbc383f8aacab49d87c032dadfc40edd8729e552a618e48c8da6",
+        "evidenceDigest": "sha256:634d61be0152a4b4274c8b1879a31bb01e0968d31473d271ecebe17ebda33e5a",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -134,33 +139,28 @@
         "ruleId": "3-1",
         "ruleVersion": "1",
         "categoryId": "industry",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:867fc4685c47c526bba4267aa761513e2c24f7e311d2e555bfa1bfc156132891",
-        "evidenceDigest": "sha256:d1661425c659719e0ade43f4fd5a6e400a55a6aa73de6afc91801e981d0cc856",
+        "caseDigest": "sha256:f8801916b1c27c26304c8d124724f60400774f7a7c592f33a8103eda8621b682",
+        "evidenceDigest": "sha256:634d61be0152a4b4274c8b1879a31bb01e0968d31473d271ecebe17ebda33e5a",
         "missing": [],
-        "unresolved": [
-          "industry_event_evidence_link"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_industry_business_event",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
           },
           {
             "tokenId": "industry_event_evidence_link",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -170,8 +170,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:78096e2a736f4b550398b7785e0c379241c866a80cf2f514ba28c823f5a9c35c",
-        "evidenceDigest": "sha256:d1661425c659719e0ade43f4fd5a6e400a55a6aa73de6afc91801e981d0cc856",
+        "caseDigest": "sha256:4db54d6e46cae414047090382d61e2391c104cff46494c8737a7904188f908fa",
+        "evidenceDigest": "sha256:634d61be0152a4b4274c8b1879a31bb01e0968d31473d271ecebe17ebda33e5a",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -199,8 +199,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:9569e5b0d13d074f7b15308f8bc8cf8fd340e6123e7e141b792c808f1d9b9958",
-        "evidenceDigest": "sha256:d1661425c659719e0ade43f4fd5a6e400a55a6aa73de6afc91801e981d0cc856",
+        "caseDigest": "sha256:becc547058da78d34f7fb3eb0c0154f38ba68bded2320a7713fd66e86b9442d8",
+        "evidenceDigest": "sha256:634d61be0152a4b4274c8b1879a31bb01e0968d31473d271ecebe17ebda33e5a",
         "missing": [],
         "unresolved": [],
         "resolutions": [

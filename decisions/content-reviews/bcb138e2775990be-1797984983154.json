@@ -1,19 +1,19 @@
 {
-  "runId": "run-1797965867135-cgtv8u",
-  "urlHash": "18e4b181a3c3b1c4",
-  "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-  "sourceName": "Wired AI",
-  "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-  "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-  "pubDate": "2026-12-22T11:00:00.000Z",
-  "decidedAt": "2026-12-22T18:57:53.997Z",
+  "runId": "run-1797984882849-qgfs0k",
+  "urlHash": "bcb138e2775990be",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "sourceName": "OpenAI Blog",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+  "pubDate": "2026-12-22T12:00:00.000Z",
+  "decidedAt": "2026-12-23T00:14:54.983Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
@@ -22,13 +22,13 @@
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-    "summaryChars": 174,
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "summaryChars": 141,
     "summarySource": "summary",
-    "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-    "linkHost": "www.wired.com",
-    "pubDate": "2026-12-22T11:00:00.000Z",
-    "sourceName": "Wired AI",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "linkHost": "openai.com",
+    "pubDate": "2026-12-22T12:00:00.000Z",
+    "sourceName": "OpenAI Blog",
     "notObserved": [
       "page_content",
       "page_author",
@@ -46,10 +46,6 @@
   "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -57,8 +53,8 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:6925a8f6532f302459623d559b72166a61ba12d05ad99330b8f970b699d49b17",
-    "status": "unknown",
+    "evidenceDigest": "sha256:5c53ad65ec86c177e3fe4b34e1b05eef7ea0409d3e699160f9a7955a7ee841fc",
+    "status": "no_matching_rule",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -68,14 +64,12 @@
         "ruleId": "1-1",
         "ruleVersion": "1",
         "categoryId": "model-releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:f01925468b84b10bf810022b07fd1fda325adaab59b01f623e2e6fb73b537c6e",
-        "evidenceDigest": "sha256:6925a8f6532f302459623d559b72166a61ba12d05ad99330b8f970b699d49b17",
+        "caseDigest": "sha256:beb7bf96e9833c14878568c8ae1ef132939810f259e6508ad139ddbdb7a4390b",
+        "evidenceDigest": "sha256:5c53ad65ec86c177e3fe4b34e1b05eef7ea0409d3e699160f9a7955a7ee841fc",
         "missing": [],
-        "unresolved": [
-          "official_owner_release_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
@@ -95,14 +89,11 @@
           },
           {
             "tokenId": "official_owner_release_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -112,8 +103,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:588e7d5958ffc0a625118f2c48bb326ddf0af090bd0559c3e9e9188409b6da3f",
-        "evidenceDigest": "sha256:6925a8f6532f302459623d559b72166a61ba12d05ad99330b8f970b699d49b17",
+        "caseDigest": "sha256:917a439590a1dcace19f3ee4c222311c6ba3181dd7ef1593e4393d7053fd7373",
+        "evidenceDigest": "sha256:5c53ad65ec86c177e3fe4b34e1b05eef7ea0409d3e699160f9a7955a7ee841fc",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -141,8 +132,8 @@
         "categoryId": "industry",
         "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:cddc05b51f998802aaea6b520b9f5ae3f92c76bd8a4817ba0fdaeb67b4643bbc",
-        "evidenceDigest": "sha256:6925a8f6532f302459623d559b72166a61ba12d05ad99330b8f970b699d49b17",
+        "caseDigest": "sha256:809256ae4fe43220a522c8dfdc9c4d128aa9fbded9563892ee4282c4419460a2",
+        "evidenceDigest": "sha256:5c53ad65ec86c177e3fe4b34e1b05eef7ea0409d3e699160f9a7955a7ee841fc",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -157,7 +148,7 @@
           {
             "tokenId": "industry_event_evidence_link",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -170,8 +161,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:299f3a19b9dced2f9c7d9839f6281e8b22671c78bd1995856e5c7cfbcae7549f",
-        "evidenceDigest": "sha256:6925a8f6532f302459623d559b72166a61ba12d05ad99330b8f970b699d49b17",
+        "caseDigest": "sha256:1dc01ec6fe86db359d00effb611fc276746ede910de2396ffce83cc9245e01a9",
+        "evidenceDigest": "sha256:5c53ad65ec86c177e3fe4b34e1b05eef7ea0409d3e699160f9a7955a7ee841fc",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -199,8 +190,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:ceb947827e3bf0068130bb27ee9fa6df4e87f28d0e813d9b25f0f411a396da8a",
-        "evidenceDigest": "sha256:6925a8f6532f302459623d559b72166a61ba12d05ad99330b8f970b699d49b17",
+        "caseDigest": "sha256:facb8e6efc158f9a1cbfc2987a2b8c49ad9465c4b56bec01de74bfbf06339c16",
+        "evidenceDigest": "sha256:5c53ad65ec86c177e3fe4b34e1b05eef7ea0409d3e699160f9a7955a7ee841fc",
         "missing": [],
         "unresolved": [],
         "resolutions": [

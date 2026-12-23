@@ -1,34 +1,34 @@
 {
-  "runId": "run-1797965867135-cgtv8u",
-  "urlHash": "9b477168eaddfa08",
-  "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-  "sourceName": "TechCrunch AI",
-  "title": "Are we in the middle of the next crypto war?",
-  "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-  "pubDate": "2026-12-22T15:00:00.000Z",
-  "decidedAt": "2026-12-22T18:57:53.997Z",
+  "runId": "run-1797984882849-qgfs0k",
+  "urlHash": "f44b85b2e300cc74",
+  "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+  "sourceName": "Hacker News Front Page",
+  "title": "A woman who mapped the moon",
+  "summary": "Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ Comments URL: https://news.ycombinator.com/item?id=51016173 Points: 6 # Comments: 0",
+  "pubDate": "2026-12-23T00:08:06.000Z",
+  "decidedAt": "2026-12-23T00:14:54.983Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
-    "link",
-    "linkHost"
+    "linkHost",
+    "link"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-    "summaryChars": 204,
+    "summary": "Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ Comments URL: https://news.ycombinator.com/item?id=51016173 Points: 6 # Comments: 0",
+    "summaryChars": 158,
     "summarySource": "summary",
-    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "linkHost": "techcrunch.com",
-    "pubDate": "2026-12-22T15:00:00.000Z",
-    "sourceName": "TechCrunch AI",
+    "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+    "linkHost": "www.themarginalian.org",
+    "pubDate": "2026-12-23T00:08:06.000Z",
+    "sourceName": "Hacker News Front Page",
     "notObserved": [
       "page_content",
       "page_author",
@@ -46,10 +46,6 @@
   "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -57,8 +53,8 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:6d21b3de9d7cd5e12c3a54ce89240bd7858422ccf2e696cc70943e2c4870c313",
-    "status": "unknown",
+    "evidenceDigest": "sha256:115733f3a41ec4eff5e6528a210425987fd9857dc08ea4f0fe163a78415d3a32",
+    "status": "no_matching_rule",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -68,14 +64,12 @@
         "ruleId": "1-1",
         "ruleVersion": "1",
         "categoryId": "model-releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:01e99f9bae1c8c502619c9758fe24aa3e337b969c5bdf155ac61733e34a2b50d",
-        "evidenceDigest": "sha256:6d21b3de9d7cd5e12c3a54ce89240bd7858422ccf2e696cc70943e2c4870c313",
+        "caseDigest": "sha256:2cd2c08fbea77caafd5ce0cfda0459cb548ec91336e125ad1558b70bf850fb74",
+        "evidenceDigest": "sha256:115733f3a41ec4eff5e6528a210425987fd9857dc08ea4f0fe163a78415d3a32",
         "missing": [],
-        "unresolved": [
-          "official_owner_release_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
@@ -95,14 +89,11 @@
           },
           {
             "tokenId": "official_owner_release_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -112,8 +103,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:de255781cad53c3e891882c0732a2e9b2c1f63c20624b408fb0fceb909bcd996",
-        "evidenceDigest": "sha256:6d21b3de9d7cd5e12c3a54ce89240bd7858422ccf2e696cc70943e2c4870c313",
+        "caseDigest": "sha256:dbad7dd87284051a2dd89274695d5f8e7aed59434c1e49ec9251cc53183971ce",
+        "evidenceDigest": "sha256:115733f3a41ec4eff5e6528a210425987fd9857dc08ea4f0fe163a78415d3a32",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -141,8 +132,8 @@
         "categoryId": "industry",
         "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:496effbbf992d0c29a7162d119d2c984270d2582da1ef605669a70d89f098152",
-        "evidenceDigest": "sha256:6d21b3de9d7cd5e12c3a54ce89240bd7858422ccf2e696cc70943e2c4870c313",
+        "caseDigest": "sha256:6f9c69edf83525d934dde50e879ff2ace14d896e83f65561735f0d863d4bdb35",
+        "evidenceDigest": "sha256:115733f3a41ec4eff5e6528a210425987fd9857dc08ea4f0fe163a78415d3a32",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -157,7 +148,7 @@
           {
             "tokenId": "industry_event_evidence_link",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -170,8 +161,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:8e9ab4b3a6e8ea8ca7a2ba60c13304715cfc7a28915ed4997ea86cc71c625528",
-        "evidenceDigest": "sha256:6d21b3de9d7cd5e12c3a54ce89240bd7858422ccf2e696cc70943e2c4870c313",
+        "caseDigest": "sha256:20ebc9af59571b874e4ee62c24bcf1149bd42c3d9f564a1d6b7fa74332b6915e",
+        "evidenceDigest": "sha256:115733f3a41ec4eff5e6528a210425987fd9857dc08ea4f0fe163a78415d3a32",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -186,7 +177,7 @@
           {
             "tokenId": "policy_action_source_link",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -199,8 +190,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:0cf35d1193044645aae1ae2adc68ff196f63c94c5079514973e2c7bc23b065c1",
-        "evidenceDigest": "sha256:6d21b3de9d7cd5e12c3a54ce89240bd7858422ccf2e696cc70943e2c4870c313",
+        "caseDigest": "sha256:5d686d43f059faa7f07dd1274c0b0aba526d08a77519d5113e163f9b2567fc6e",
+        "evidenceDigest": "sha256:115733f3a41ec4eff5e6528a210425987fd9857dc08ea4f0fe163a78415d3a32",
         "missing": [],
         "unresolved": [],
         "resolutions": [
