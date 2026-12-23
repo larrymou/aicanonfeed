@@ -1,33 +1,33 @@
 {
-  "runId": "run-1797984882849-qgfs0k",
-  "urlHash": "d65a5b447cc5d71c",
-  "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+  "runId": "run-1798024575353-qzt376",
+  "urlHash": "5ba9d45ee51988b7",
+  "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
   "sourceName": "TechCrunch AI",
-  "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-  "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-  "pubDate": "2026-12-22T21:13:30.000Z",
-  "decidedAt": "2026-12-23T00:14:54.983Z",
+  "title": "AI agents are asking questions about their consciousness",
+  "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+  "pubDate": "2026-12-22T20:43:51.000Z",
+  "decidedAt": "2026-12-23T11:16:22.286Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings); tentative pass under 3-1 is not final until all active rules resolve.",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
-    "link",
-    "linkHost"
+    "linkHost",
+    "link"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-    "summaryChars": 121,
+    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+    "summaryChars": 133,
     "summarySource": "summary",
-    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
     "linkHost": "techcrunch.com",
-    "pubDate": "2026-12-22T21:13:30.000Z",
+    "pubDate": "2026-12-22T20:43:51.000Z",
     "sourceName": "TechCrunch AI",
     "notObserved": [
       "page_content",
@@ -46,10 +46,6 @@
   "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -57,8 +53,8 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
-    "status": "unknown",
+    "evidenceDigest": "sha256:0b394424d31e9f49c9dbc6f4877408543e9da545f18d543b459b363751ee0bf7",
+    "status": "no_matching_rule",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -68,14 +64,12 @@
         "ruleId": "1-1",
         "ruleVersion": "1",
         "categoryId": "model-releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:1b27eb552fd9d615751af44f8bb8270e0b2a49c7ab3609cb76d61132a387e956",
-        "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+        "caseDigest": "sha256:c1041cb54098258814b1928dc2fddb0bdac6ca27fe55218a4d2f57e15dd77270",
+        "evidenceDigest": "sha256:0b394424d31e9f49c9dbc6f4877408543e9da545f18d543b459b363751ee0bf7",
         "missing": [],
-        "unresolved": [
-          "official_owner_release_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
@@ -95,14 +89,11 @@
           },
           {
             "tokenId": "official_owner_release_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -112,8 +103,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:afccedacdd5e5b12bbdd3e671696d92102f64abbf9f25b00ff773d7d8f0e7d7e",
-        "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+        "caseDigest": "sha256:34ff72bb5cea932c3de111c1373112986735d7c23f425f8b424b75c8acb3802c",
+        "evidenceDigest": "sha256:0b394424d31e9f49c9dbc6f4877408543e9da545f18d543b459b363751ee0bf7",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -139,17 +130,17 @@
         "ruleId": "3-1",
         "ruleVersion": "1",
         "categoryId": "industry",
-        "status": "pass",
+        "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:dacc94207e01792a6c7121a5644f5a743d8c34847ad25484ffa8db0bce250147",
-        "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+        "caseDigest": "sha256:290227711ac635b78ad38f8a31f7f7cdfe030a558f20c9de4a02a687417cb280",
+        "evidenceDigest": "sha256:0b394424d31e9f49c9dbc6f4877408543e9da545f18d543b459b363751ee0bf7",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_industry_business_event",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -157,7 +148,7 @@
           {
             "tokenId": "industry_event_evidence_link",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -170,8 +161,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:867b82e3ccd838cc04886addd703641a233bd907343ed3e00fba7ae90bf60260",
-        "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+        "caseDigest": "sha256:0bbb9f0a499d1e6c378b16dc1db01c844680a6aa84671fcec2cf058cd177e557",
+        "evidenceDigest": "sha256:0b394424d31e9f49c9dbc6f4877408543e9da545f18d543b459b363751ee0bf7",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -199,8 +190,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:e0f4ab4a3a51a68b74f4cd6af167dd5d75036224462f356fdf295ff13ae1f71c",
-        "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+        "caseDigest": "sha256:bcbd9a4e6cd563789f2c3fa53c70b80323f9dd799a863a2370041df9d03f19ca",
+        "evidenceDigest": "sha256:0b394424d31e9f49c9dbc6f4877408543e9da545f18d543b459b363751ee0bf7",
         "missing": [],
         "unresolved": [],
         "resolutions": [

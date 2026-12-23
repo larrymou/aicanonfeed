@@ -1,18 +1,18 @@
 {
-  "runId": "run-1797984882849-qgfs0k",
+  "runId": "run-1798024575353-qzt376",
   "urlHash": "485b3725f878d0a2",
   "url": "https://openai.com/index/chatgpt-financial-services-updates",
   "sourceName": "OpenAI Blog",
   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
   "pubDate": "2026-12-22T19:00:00.000Z",
-  "decidedAt": "2026-12-23T00:14:54.983Z",
+  "decidedAt": "2026-12-23T11:16:22.286Z",
   "include": false,
   "error": true,
-  "gateStatus": "rule_conflict",
+  "gateStatus": "unknown",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Rule conflict: active rules 1-1 and 3-1 all passed; no host precedence is declared.",
+  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings); 4-1 unknown (reasons: insufficient_valid_readings); tentative pass under 3-1 is not final until all active rules resolve.",
   "evidenceStatus": "needs_verification",
   "evidenceCitations": [
     "title",
@@ -47,7 +47,7 @@
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
   "retryAttempts": {
-    "attempt": 1,
+    "attempt": 2,
     "maxAttempts": 3
   },
   "judgment": {
@@ -58,7 +58,7 @@
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
     "evidenceDigest": "sha256:52ac0a67a1619a75a6f3b6683f2fe082314af067d4795b444b40f35c72d59a8d",
-    "status": "rule_conflict",
+    "status": "unknown",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -68,12 +68,14 @@
         "ruleId": "1-1",
         "ruleVersion": "1",
         "categoryId": "model-releases",
-        "status": "pass",
+        "status": "unknown",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:8918e186333f7133660416b50e25ba1eb1d22a8d691260f241ee3f69d23fc423",
+        "caseDigest": "sha256:9d04a71a84e57572801dbef07d7921fe606961e7a1cf9ec1427e699bd28183d3",
         "evidenceDigest": "sha256:52ac0a67a1619a75a6f3b6683f2fe082314af067d4795b444b40f35c72d59a8d",
         "missing": [],
-        "unresolved": [],
+        "unresolved": [
+          "official_owner_release_source"
+        ],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
@@ -93,11 +95,14 @@
           },
           {
             "tokenId": "official_owner_release_source",
-            "status": "resolved",
-            "value": true,
-            "concreteReadings": 1,
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
             "abstentions": 0,
-            "invalidAttempts": 0
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
           }
         ]
       },
@@ -107,7 +112,7 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:c5a0a205c0e238b9b82e719b76b0e31db1544c19fea7111323723e3ac10409bb",
+        "caseDigest": "sha256:376e5cdca66e6d4eae676053b286abde6a0804eee753fc86698702d078711f53",
         "evidenceDigest": "sha256:52ac0a67a1619a75a6f3b6683f2fe082314af067d4795b444b40f35c72d59a8d",
         "missing": [],
         "unresolved": [],
@@ -199,7 +204,7 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:28ec1549f666bfa9a11c17fd54def73091640f921b3b81a38ebd05e856b0d336",
+        "caseDigest": "sha256:0d1826af253b9fe619a9ba9249418ee6fe81920cb78953f381779ef0b2008af3",
         "evidenceDigest": "sha256:52ac0a67a1619a75a6f3b6683f2fe082314af067d4795b444b40f35c72d59a8d",
         "missing": [],
         "unresolved": [],

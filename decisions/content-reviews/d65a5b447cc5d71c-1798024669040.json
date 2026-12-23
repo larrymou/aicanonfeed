@@ -1,0 +1,1051 @@
+{
+  "runId": "run-1798024575353-qzt376",
+  "urlHash": "d65a5b447cc5d71c",
+  "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+  "sourceName": "TechCrunch AI",
+  "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+  "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+  "pubDate": "2026-12-22T21:13:30.000Z",
+  "decidedAt": "2026-12-23T11:16:22.286Z",
+  "include": true,
+  "error": false,
+  "gateStatus": "matched",
+  "categoryId": "industry",
+  "matchedRuleId": "3-1",
+  "reason": "Rule 3-1@1 passed the CanonProof Gate.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "summaryChars": 121,
+    "summarySource": "summary",
+    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-22T21:13:30.000Z",
+    "sourceName": "TechCrunch AI",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "42a681c5d32a",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 2,
+  "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+  "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+  "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 2,
+    "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+    "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+    "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+    "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+    "status": "matched",
+    "activeRuleCount": 5,
+    "matchedRuleId": "3-1",
+    "matchedRuleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
+    "matchedRecordDigest": "sha256:bebd66aef3651a32891ff226d5fa7d9869ce8ba2fab6cba43e65540d31455555",
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "1",
+        "categoryId": "model-releases",
+        "status": "fail",
+        "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
+        "caseDigest": "sha256:b6b12a1d329f1e8b294ec4ca3c09557d7882e09b1b7853f82b8a5464877b4a75",
+        "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "specific_ai_model_named",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "new_model_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_owner_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "1",
+        "categoryId": "research",
+        "status": "fail",
+        "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
+        "caseDigest": "sha256:78166d72ed811e9f25949e99b1e5ddaef68013109779a41417c4cb36e8da6c30",
+        "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_result",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "1",
+        "categoryId": "industry",
+        "status": "pass",
+        "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
+        "caseDigest": "sha256:fd56c7a05b32571b259c6f645f47aa0fae679335048e9dc0dc88537578c96563",
+        "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_industry_business_event",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "industry_event_evidence_link",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "1",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
+        "caseDigest": "sha256:8983c616b41003fd07705657bc3ebc4f8788005838826ee5c1aedd0a66d9257b",
+        "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_government_policy_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "policy_action_source_link",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "5-1",
+        "ruleVersion": "1",
+        "categoryId": "tools-oss",
+        "status": "fail",
+        "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
+        "caseDigest": "sha256:3e72fb3b37c50317e5b98d12be2cf8a945d0b974b52e7528cda7de4bdb3b7779",
+        "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "open_source_ai_tool_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_tool_source_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  },
+  "gateRecord": {
+    "format": "canonproof.gate-record",
+    "formatVersion": "1",
+    "plan": {
+      "digest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+      "instruments": {
+        "ai_government_policy_action": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "ai_industry_business_event": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "industry_event_evidence_link": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "new_ai_research_result": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "new_model_release": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "official_owner_release_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "official_tool_source_link": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "open_source_ai_tool_release": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "original_research_artifact_link": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "policy_action_source_link": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ],
+        "specific_ai_model_named": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "2"
+          }
+        ]
+      },
+      "schema": {
+        "digest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+        "tokens": {
+          "ai_government_policy_action": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_government_policy_action",
+            "question": "Does the title or summary report a concrete AI policy or government action: enacted legislation, adopted regulation, executive order, binding rule, enforcement or sanction, court ruling, adopted government strategy, or concluded intergovernmental agreement concerning AI? Proposals not adopted, consultations, advocacy campaigns, company self-regulation, opinions, and general commentary are false. Abstain only if title and summary are missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "ai_industry_business_event": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_industry_business_event",
+            "question": "Does the title or summary report a corporate, financial, or strategic business event in AI: equity or debt financing, IPO/M&A, a named commercial partnership or contract, revenue/market results, a material layoff or management change, significant company legal action, or launch of a commercial proprietary AI product/feature? Exclude first-party releases of new AI models or model capabilities, original research results, government policy actions, open-source AI developer tool releases, opinion, tutorials, and generic commentary. Abstain only if title and summary are missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "industry_event_evidence_link": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "industry_event_evidence_link",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a first-party company/investor announcement of the reported business event, or a substantive report of that event by an established news organization? Opinion columns, newsletters, aggregators, social posts, generic homepages, and promotional pages unrelated to the event are false. Abstain only if the URL or its relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "new_ai_research_result": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "new_ai_research_result",
+            "question": "Does the title or summary report a new AI research contribution — a paper, preprint, technical report, or an original benchmark or dataset release presenting research results? Surveys, position papers, opinion pieces, news summaries of papers, model or commercial product releases, tutorials, and engineering blog posts without a research result are false. Abstain only if the title and summary are missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "new_model_release": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "new_model_release",
+            "question": "Does the title or summary announce that a new AI model or new model version is now released or available, or that an already named model newly gains an input/output modality, tool-use capability, or a documented larger context window? Pricing cuts, UI changes, routine maintenance, benchmark scores, papers without a released model, product features that are not model changes, financing, and rumors or anticipation are false. Abstain only if the evidence is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "official_owner_release_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "official_owner_release_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page an owner-controlled official publication of the named model's release — the owner's own blog/release post, model card, release notes, or API documentation? Third-party news, newsletters, aggregators, social posts, mirrors, resellers, and generic homepages are false. If the release is not tied to a named owner organization whose own site/documentation is the linked host, answer false. Abstain only if the host/link is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "official_tool_source_link": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "official_tool_source_link",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page the named open-source tool's own source repository/release page, or its official project or lab announcement/documentation for that tool? Third-party articles, tutorials, mirrors, unrelated repositories, and generic homepages are false. Abstain only if the URL or its relation to the tool is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "open_source_ai_tool_release": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "open_source_ai_tool_release",
+            "question": "Does the title or summary announce a new release or launch of an open-source AI developer tool — a library, framework, runtime, CLI, SDK, agent framework, or developer resource available under an open-source license? Exclude proprietary/hosted API features, AI models or model weights, research papers or benchmarks, tutorials/courses, company business news, and general commentary. Abstain only if title and summary are missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "original_research_artifact_link": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "original_research_artifact_link",
+            "question": "Using the title, summary, URL, and linkHost, does the linked URL lead directly to the research artifact itself: a paper/preprint (for example an arXiv abstract/PDF, OpenReview forum, proceedings or publisher page), technical report, or original benchmark/dataset artifact? News articles, newsletters, blog summaries, social posts, code-only repositories without the reported artifact, and unrelated pages are false. Abstain only if the URL or its relation to the stated result is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "policy_action_source_link": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "policy_action_source_link",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page an official government, court, regulator, or intergovernmental publication of the reported action, or a substantive report of that action by an established news organization? Company blogs, think-tank commentary, advocacy pages, social posts, and generic homepages are false. Abstain only if the URL or its relation to the action is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "repo_link": {
+            "id": "repo_link",
+            "source": "external",
+            "type": "boolean"
+          },
+          "specific_ai_model_named": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "specific_ai_model_named",
+            "question": "Does the title or summary explicitly name a specific AI model, branded model family, or numbered model version that belongs to a named organization? Generic phrases such as 'a new model', 'our model', 'frontier AI', or an unnamed system are false. Judge only the text; abstain only if the title and summary are missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          }
+        }
+      },
+      "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681"
+    },
+    "result": {
+      "case": {
+        "evidence": {
+          "digest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+          "parts": [
+            {
+              "content": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+              "digest": "sha256:4cf5e5f44fb1ceda4d1ec844b82e12bfb6efd0f7c9155f909266626eac02b69a",
+              "id": "title",
+              "kind": "title"
+            },
+            {
+              "content": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+              "digest": "sha256:bdbd8a12a9934ccbf8bd4fd95eae4921102fcd5b3ba827d4489243ec52a3b12b",
+              "id": "summary",
+              "kind": "summary"
+            },
+            {
+              "content": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+              "digest": "sha256:5f340042dd5530411bcfeb2dc9e243f2ad433ac0898c230241eb12afb83b775d",
+              "id": "link",
+              "kind": "link"
+            },
+            {
+              "content": "techcrunch.com",
+              "digest": "sha256:ee5bc6a0cce98e817e45747599a5f82b4fcce0a8ea9de469e95c29748194ce36",
+              "id": "linkHost",
+              "kind": "linkHost"
+            },
+            {
+              "content": "2026-12-22T21:13:30.000Z",
+              "digest": "sha256:9caad110c7df1f0e7d1e74039812946dcc829c3ed1947eac79d297a9edd43270",
+              "id": "pubDate",
+              "kind": "pubDate"
+            },
+            {
+              "content": "TechCrunch AI",
+              "digest": "sha256:e4aef7f164ce2016a3ea5ebf3ff161e2afe17fcf5947a2bba4c8086ea69fa18c",
+              "id": "sourceName",
+              "kind": "sourceName"
+            }
+          ]
+        },
+        "facts": {
+          "ai_industry_business_event": {
+            "provenance": "sha256:37373a64ed5edbe7942833e86f5ce59180a85c4276d23105d9d17f33bb646c3f",
+            "status": "derived",
+            "value": true
+          },
+          "industry_event_evidence_link": {
+            "provenance": "sha256:189a94ecd5f3c84a2523bcc61b4b8a8beae160911ed6bb73f473fd7f0fd7d652",
+            "status": "derived",
+            "value": true
+          },
+          "repo_link": {
+            "status": "observed",
+            "value": false
+          }
+        },
+        "id": "d65a5b447cc5d71c"
+      },
+      "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+      "resolutions": [
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "title",
+                  "quote": "Friend’s AI pendant now does errands — for a whopping $999 a month"
+                },
+                {
+                  "partId": "summary",
+                  "quote": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+                }
+              ],
+              "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "2",
+              "rawDigest": "sha256:e1abb15b6e9af3cf6d1a76dda4b4f05d80ad54f38673abaa0899b8cff185b127",
+              "rawOutput": "{\"value\":true,\"evidence\":[{\"partId\":\"title\",\"quote\":\"Friend’s AI pendant now does errands — for a whopping $999 a month\"},{\"partId\":\"summary\",\"quote\":\"The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.\"}]}",
+              "requestDigest": "sha256:5310aa434190e65a74bdb1f3317029a34d39803524aac1a55fc9fb44e8afee68",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+              "seed": 1090283401,
+              "targetKind": "gate_token",
+              "tokenId": "ai_industry_business_event",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+          "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "2"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "ai_industry_business_event",
+          "value": true
+        },
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "title",
+                  "quote": "Friend’s AI pendant now does errands — for a whopping $999 a month"
+                },
+                {
+                  "partId": "summary",
+                  "quote": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+                },
+                {
+                  "partId": "linkHost",
+                  "quote": "techcrunch.com"
+                }
+              ],
+              "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "2",
+              "rawDigest": "sha256:161b1a58ab5ec22753a2b2eae19f5be37cdfa31ff5572ed1093f27866dbc90c6",
+              "rawOutput": "{\"value\":true,\"evidence\":[{\"partId\":\"title\",\"quote\":\"Friend’s AI pendant now does errands — for a whopping $999 a month\"},{\"partId\":\"summary\",\"quote\":\"The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.\"},{\"partId\":\"linkHost\",\"quote\":\"techcrunch.com\"}]}",
+              "requestDigest": "sha256:7d4cf2b7c400314e50761faa2eda01ada546a5ccd65e9cbc43cc9d73f1a86594",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+              "seed": 1090283401,
+              "targetKind": "gate_token",
+              "tokenId": "industry_event_evidence_link",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+          "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "2"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "industry_event_evidence_link",
+          "value": true
+        }
+      ],
+      "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
+      "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+      "verdict": {
+        "caseDigest": "sha256:fd56c7a05b32571b259c6f645f47aa0fae679335048e9dc0dc88537578c96563",
+        "checks": [
+          {
+            "cond": "ai_industry_business_event|eq|true",
+            "result": true,
+            "via": "ai_industry_business_event"
+          },
+          {
+            "cond": "industry_event_evidence_link|eq|true",
+            "result": true,
+            "via": "industry_event_evidence_link"
+          }
+        ],
+        "evidenceDigest": "sha256:9d969450c495b63778ab479d6bed01015ec1eb1937b49f67ea71f6d32e7652c8",
+        "missing": [],
+        "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
+        "ruleId": "3-1",
+        "ruleVersion": "1",
+        "status": "pass",
+        "unresolved": []
+      }
+    },
+    "rule": {
+      "all": [
+        {
+          "fact": "ai_industry_business_event",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "industry_event_evidence_link",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "any": [],
+      "id": "3-1",
+      "intent": "# Industry Include a news item only when both conditions hold: 1. **Business event.** The title or summary reports a corporate, financial, or strategic AI event: equity or debt financing, an IPO or M&A, a named commercial partnership or contract, revenue or market results, a material layoff or management change, significant company legal action, or launch of a commercial proprietary AI product or feature. Releases of new AI models or model capabilities, original research results, government policy actions, open-source AI developer tool releases, opinion, tutorials, and generic commentary do not qualify. 2. **Event source.** The link is a first-party company or investor announcement about that event, or a substantive report of the event from an established news organization. Opinion columns, newsletters, aggregators, social posts, generic homepages, and unrelated marketing pages do not qualify. This beat records commercial and corporate AI news. A media report about a model release is not converted into a model-release record, and a product release must be a business event rather than a new model or open-source tool.",
+      "none": [],
+      "optional": [],
+      "requires": [
+        "ai_industry_business_event",
+        "industry_event_evidence_link"
+      ],
+      "version": "1"
+    },
+    "digest": "sha256:bebd66aef3651a32891ff226d5fa7d9869ce8ba2fab6cba43e65540d31455555"
+  }
+}

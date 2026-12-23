@@ -1,34 +1,34 @@
 {
-  "runId": "run-1797965867135-cgtv8u",
-  "urlHash": "f0d10c2831494cc6",
-  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-  "sourceName": "OpenAI Blog",
-  "title": "Opening an OpenAI Office in Canada",
-  "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-  "pubDate": "2026-12-22T00:00:00.000Z",
-  "decidedAt": "2026-12-22T18:57:53.997Z",
+  "runId": "run-1798024575353-qzt376",
+  "urlHash": "48563e6cfd429872",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "sourceName": "The Verge AI",
+  "title": "Anthropic debuts new models with controversial restrictions on AI research",
+  "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its m",
+  "pubDate": "2026-12-21T19:00:00.000Z",
+  "decidedAt": "2026-12-23T11:16:22.286Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 4-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
-    "title",
     "summary",
+    "title",
     "linkHost",
     "link"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-    "summaryChars": 144,
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its m",
+    "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "linkHost": "openai.com",
-    "pubDate": "2026-12-22T00:00:00.000Z",
-    "sourceName": "OpenAI Blog",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-21T19:00:00.000Z",
+    "sourceName": "The Verge AI",
     "notObserved": [
       "page_content",
       "page_author",
@@ -46,10 +46,6 @@
   "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -57,8 +53,8 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:ebbf5e08280e3be4a8dacbc546c7bbec70fc5fafa561ae645a19c2b969394e35",
-    "status": "unknown",
+    "evidenceDigest": "sha256:e4f75250e5be10e47dd132c2a39608d1b1ec79c0c7b467ed495faa4d648cb29d",
+    "status": "no_matching_rule",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -70,15 +66,15 @@
         "categoryId": "model-releases",
         "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:43e6d59a0c4cf4a5b74e8e0ea822ce6e978fd25fb9b72d205ea43d3f7952c40a",
-        "evidenceDigest": "sha256:ebbf5e08280e3be4a8dacbc546c7bbec70fc5fafa561ae645a19c2b969394e35",
+        "caseDigest": "sha256:ead595a08ed5becb127eb85fa6b4f3ce76843a85356c833048cbecdb83d4fd8b",
+        "evidenceDigest": "sha256:e4f75250e5be10e47dd132c2a39608d1b1ec79c0c7b467ed495faa4d648cb29d",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -86,7 +82,7 @@
           {
             "tokenId": "new_model_release",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -107,8 +103,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:0222b07d0cd2053050676c3f33515bfbefb0eb0aa25ec5e7b93d000130aef0c1",
-        "evidenceDigest": "sha256:ebbf5e08280e3be4a8dacbc546c7bbec70fc5fafa561ae645a19c2b969394e35",
+        "caseDigest": "sha256:cc4833bee3574c8abc70b2ca8fec46214afbdaf584fc96246283936e3dd54e95",
+        "evidenceDigest": "sha256:e4f75250e5be10e47dd132c2a39608d1b1ec79c0c7b467ed495faa4d648cb29d",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -136,8 +132,8 @@
         "categoryId": "industry",
         "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:14b8aa20561015b8b922fe60fc171161fd3405b3081eb879a3e73cc136ca8f56",
-        "evidenceDigest": "sha256:ebbf5e08280e3be4a8dacbc546c7bbec70fc5fafa561ae645a19c2b969394e35",
+        "caseDigest": "sha256:306249a5cc5a93e7660479b342fba9d038eddba411d93fbb6f1cee7af1958fa4",
+        "evidenceDigest": "sha256:e4f75250e5be10e47dd132c2a39608d1b1ec79c0c7b467ed495faa4d648cb29d",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -163,14 +159,12 @@
         "ruleId": "4-1",
         "ruleVersion": "1",
         "categoryId": "policy",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:8b61eacaf5c195ddd29b1d0e03ffeecf26f54c47132f4e03ff4437fca51794d5",
-        "evidenceDigest": "sha256:ebbf5e08280e3be4a8dacbc546c7bbec70fc5fafa561ae645a19c2b969394e35",
+        "caseDigest": "sha256:7fcb1898a4c0470a1d784795d9d951fe437219af60157bb4cb43e24a67bba71f",
+        "evidenceDigest": "sha256:e4f75250e5be10e47dd132c2a39608d1b1ec79c0c7b467ed495faa4d648cb29d",
         "missing": [],
-        "unresolved": [
-          "policy_action_source_link"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_government_policy_action",
@@ -182,14 +176,11 @@
           },
           {
             "tokenId": "policy_action_source_link",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -199,8 +190,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:e180a76f0f8b9c7667142f11a4a106eab36df1237f1b829f7fb3bfcf38a700e9",
-        "evidenceDigest": "sha256:ebbf5e08280e3be4a8dacbc546c7bbec70fc5fafa561ae645a19c2b969394e35",
+        "caseDigest": "sha256:a12cd85e0fce083767065e36c8b7ed7be90c295ce0fbb4e5bb17fe58e54b842a",
+        "evidenceDigest": "sha256:e4f75250e5be10e47dd132c2a39608d1b1ec79c0c7b467ed495faa4d648cb29d",
         "missing": [],
         "unresolved": [],
         "resolutions": [

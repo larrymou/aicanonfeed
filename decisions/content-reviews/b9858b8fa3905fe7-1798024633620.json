@@ -1,19 +1,19 @@
 {
-  "runId": "run-1797984882849-qgfs0k",
-  "urlHash": "cc1108cc3182595c",
-  "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-  "sourceName": "The Verge AI",
-  "title": "Meta Muses can now talk to each other",
-  "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and",
-  "pubDate": "2026-12-22T10:41:22.000Z",
-  "decidedAt": "2026-12-23T00:14:54.983Z",
+  "runId": "run-1798024575353-qzt376",
+  "urlHash": "b9858b8fa3905fe7",
+  "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+  "sourceName": "Hacker News Front Page",
+  "title": "Microsoft's 1.4B Buildings",
+  "summary": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 69 # Comments: 12",
+  "pubDate": "2026-12-23T07:44:01.000Z",
+  "decidedAt": "2026-12-23T11:16:22.286Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings); tentative pass under 3-1 is not final until all active rules resolve.",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
@@ -22,13 +22,13 @@
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and",
-    "summaryChars": 280,
+    "summary": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 69 # Comments: 12",
+    "summaryChars": 152,
     "summarySource": "summary",
-    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-    "linkHost": "www.theverge.com",
-    "pubDate": "2026-12-22T10:41:22.000Z",
-    "sourceName": "The Verge AI",
+    "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+    "linkHost": "tech.marksblogg.com",
+    "pubDate": "2026-12-23T07:44:01.000Z",
+    "sourceName": "Hacker News Front Page",
     "notObserved": [
       "page_content",
       "page_author",
@@ -46,10 +46,6 @@
   "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 2,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -57,8 +53,8 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:33e15494f5dcf1d99c2061d23574446c613e9d6fa32d247e1495cba696c04a4e",
-    "status": "unknown",
+    "evidenceDigest": "sha256:6c68d584263d39311d8ba9b77e51ccfcceaff5b100e5e12f12a54bdbea7e07eb",
+    "status": "no_matching_rule",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -68,14 +64,12 @@
         "ruleId": "1-1",
         "ruleVersion": "1",
         "categoryId": "model-releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:db89f7dc4e8839d740322a1e7c5c19d9556f22f1dc1abda73019d38b9bd00b15",
-        "evidenceDigest": "sha256:33e15494f5dcf1d99c2061d23574446c613e9d6fa32d247e1495cba696c04a4e",
+        "caseDigest": "sha256:eea77806709930f21a12bed19733dd36cc5939d96a2b024ea8c1f62836d18555",
+        "evidenceDigest": "sha256:6c68d584263d39311d8ba9b77e51ccfcceaff5b100e5e12f12a54bdbea7e07eb",
         "missing": [],
-        "unresolved": [
-          "official_owner_release_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
@@ -95,14 +89,11 @@
           },
           {
             "tokenId": "official_owner_release_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -112,8 +103,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:8a2aa19fdedafc6f3bd2606b2f5c2fc9fb4305b09f67f944e1c3dae179878c26",
-        "evidenceDigest": "sha256:33e15494f5dcf1d99c2061d23574446c613e9d6fa32d247e1495cba696c04a4e",
+        "caseDigest": "sha256:ab3ff7051431a9e02977cb1e77786ec6a571c867372ce19dabb9ec46b4ff6a04",
+        "evidenceDigest": "sha256:6c68d584263d39311d8ba9b77e51ccfcceaff5b100e5e12f12a54bdbea7e07eb",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -139,17 +130,17 @@
         "ruleId": "3-1",
         "ruleVersion": "1",
         "categoryId": "industry",
-        "status": "pass",
+        "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:fba98d2f69db5bd1e56b24f13c1172a13c36538c78f110186a4ce51e4666badb",
-        "evidenceDigest": "sha256:33e15494f5dcf1d99c2061d23574446c613e9d6fa32d247e1495cba696c04a4e",
+        "caseDigest": "sha256:415a90f3c5c21655a2a0d1c5ccc4c8f56f2c70bc89dce99c9791fac4a74a54fe",
+        "evidenceDigest": "sha256:6c68d584263d39311d8ba9b77e51ccfcceaff5b100e5e12f12a54bdbea7e07eb",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_industry_business_event",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -157,7 +148,7 @@
           {
             "tokenId": "industry_event_evidence_link",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -170,8 +161,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:4e78e901ff4e02e518d9fe0ac5d8a2b2ebe3f668a22d286ed49803aa743faf4d",
-        "evidenceDigest": "sha256:33e15494f5dcf1d99c2061d23574446c613e9d6fa32d247e1495cba696c04a4e",
+        "caseDigest": "sha256:f08f5b432c7d043cb83d738167d87a720b2e06f780c6cb61b19a5860a0628841",
+        "evidenceDigest": "sha256:6c68d584263d39311d8ba9b77e51ccfcceaff5b100e5e12f12a54bdbea7e07eb",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -186,7 +177,7 @@
           {
             "tokenId": "policy_action_source_link",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -199,8 +190,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:88d3d2c14ab92e30a13305d9bc0b0d106de81e8a6f1c3c687bdad54de4d12ad7",
-        "evidenceDigest": "sha256:33e15494f5dcf1d99c2061d23574446c613e9d6fa32d247e1495cba696c04a4e",
+        "caseDigest": "sha256:818f3e0c1b0a27b0b70ac66f297305cb835b46705798558d56a9beb5d7a70ade",
+        "evidenceDigest": "sha256:6c68d584263d39311d8ba9b77e51ccfcceaff5b100e5e12f12a54bdbea7e07eb",
         "missing": [],
         "unresolved": [],
         "resolutions": [

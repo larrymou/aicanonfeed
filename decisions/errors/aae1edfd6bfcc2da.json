@@ -1,34 +1,34 @@
 {
-  "runId": "run-1797984882849-qgfs0k",
-  "urlHash": "71e961dcc15b7cd5",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-  "sourceName": "Google AI Blog",
-  "title": "70 of our most helpful tips and prompts of 2026",
-  "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-  "pubDate": "2026-12-21T16:00:00.000Z",
-  "decidedAt": "2026-12-23T00:14:54.983Z",
+  "runId": "run-1798024575353-qzt376",
+  "urlHash": "aae1edfd6bfcc2da",
+  "url": "https://www.techmeme.com/261223/p10#a261223p10",
+  "sourceName": "Techmeme",
+  "title": "Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 (New York Times)",
+  "summary": "New York Times: Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 — The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in priv",
+  "pubDate": "2026-12-23T10:45:39.000Z",
+  "decidedAt": "2026-12-23T11:16:22.286Z",
   "include": false,
   "error": true,
   "gateStatus": "unknown",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 4-1 unknown (reasons: insufficient_valid_readings).",
+  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings); 2-1 unknown (reasons: insufficient_valid_readings).",
   "evidenceStatus": "needs_verification",
   "evidenceCitations": [
-    "summary",
     "title",
-    "linkHost",
-    "link"
+    "summary",
+    "link",
+    "linkHost"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-    "summaryChars": 139,
+    "summary": "New York Times: Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 — The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in priv",
+    "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "linkHost": "blog.google",
-    "pubDate": "2026-12-21T16:00:00.000Z",
-    "sourceName": "Google AI Blog",
+    "link": "https://www.techmeme.com/261223/p10#a261223p10",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-23T10:45:39.000Z",
+    "sourceName": "Techmeme",
     "notObserved": [
       "page_content",
       "page_author",
@@ -47,7 +47,7 @@
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
   "retryAttempts": {
-    "attempt": 2,
+    "attempt": 1,
     "maxAttempts": 3
   },
   "judgment": {
@@ -57,7 +57,7 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:911d7d258959458f277723b395a2d6b4131c13a5d269fa26ddf4e492a1026185",
+    "evidenceDigest": "sha256:041950ea6b0790d91d750b47753a0f62f2757d9ae80e3e93ecbbc236b06af813",
     "status": "unknown",
     "activeRuleCount": 5,
     "matchedRuleId": null,
@@ -68,17 +68,19 @@
         "ruleId": "1-1",
         "ruleVersion": "1",
         "categoryId": "model-releases",
-        "status": "fail",
+        "status": "unknown",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:345ea7488c5f1eb42cd648c782e627d8ec8385e803df0441eecedd0336f40d47",
-        "evidenceDigest": "sha256:911d7d258959458f277723b395a2d6b4131c13a5d269fa26ddf4e492a1026185",
+        "caseDigest": "sha256:9e69ccb59302e9201050695ee349bd9e0012a1950b81178b36de05716c00f112",
+        "evidenceDigest": "sha256:041950ea6b0790d91d750b47753a0f62f2757d9ae80e3e93ecbbc236b06af813",
         "missing": [],
-        "unresolved": [],
+        "unresolved": [
+          "official_owner_release_source"
+        ],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -93,11 +95,14 @@
           },
           {
             "tokenId": "official_owner_release_source",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
             "abstentions": 0,
-            "invalidAttempts": 0
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
           }
         ]
       },
@@ -105,12 +110,14 @@
         "ruleId": "2-1",
         "ruleVersion": "1",
         "categoryId": "research",
-        "status": "fail",
+        "status": "unknown",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:9d5f5fa3913a08d7604e5304a5202c66cdab53552c1319f67a6624a2014b2682",
-        "evidenceDigest": "sha256:911d7d258959458f277723b395a2d6b4131c13a5d269fa26ddf4e492a1026185",
+        "caseDigest": "sha256:efc64538c2ccad388d6041ba1d4155e3ab47f8194398e02a306933df4c5ad9fa",
+        "evidenceDigest": "sha256:041950ea6b0790d91d750b47753a0f62f2757d9ae80e3e93ecbbc236b06af813",
         "missing": [],
-        "unresolved": [],
+        "unresolved": [
+          "original_research_artifact_link"
+        ],
         "resolutions": [
           {
             "tokenId": "new_ai_research_result",
@@ -122,11 +129,14 @@
           },
           {
             "tokenId": "original_research_artifact_link",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
             "abstentions": 0,
-            "invalidAttempts": 0
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
           }
         ]
       },
@@ -136,15 +146,15 @@
         "categoryId": "industry",
         "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:1ff5588d906c133d2f3f9bdb27898a40f45164bf52a83beb3cfb7091266b42b7",
-        "evidenceDigest": "sha256:911d7d258959458f277723b395a2d6b4131c13a5d269fa26ddf4e492a1026185",
+        "caseDigest": "sha256:2a6e2260ced6a17887048530bda5e7685a84f6306092062e5ca0ef3d41382ab0",
+        "evidenceDigest": "sha256:041950ea6b0790d91d750b47753a0f62f2757d9ae80e3e93ecbbc236b06af813",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_industry_business_event",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -163,14 +173,12 @@
         "ruleId": "4-1",
         "ruleVersion": "1",
         "categoryId": "policy",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:813e48d73e34c6d3ff8d84bdf519bc4fa5eb547876f147d456afe08cc4eb180a",
-        "evidenceDigest": "sha256:911d7d258959458f277723b395a2d6b4131c13a5d269fa26ddf4e492a1026185",
+        "caseDigest": "sha256:e4f269d098154e481373f838b75d86a1feb6739bec3645dc9eb907ed92e5a6de",
+        "evidenceDigest": "sha256:041950ea6b0790d91d750b47753a0f62f2757d9ae80e3e93ecbbc236b06af813",
         "missing": [],
-        "unresolved": [
-          "policy_action_source_link"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_government_policy_action",
@@ -182,14 +190,11 @@
           },
           {
             "tokenId": "policy_action_source_link",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -199,8 +204,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:94c3bf28be16f061224eb01d08c2c4a9e87d6bf3a06d5d5fbd67d2a0dc0d040b",
-        "evidenceDigest": "sha256:911d7d258959458f277723b395a2d6b4131c13a5d269fa26ddf4e492a1026185",
+        "caseDigest": "sha256:ad6cbd4206d982564b5d22a3d69c21c1f763004ea9fe2e2fbaedf31163910b53",
+        "evidenceDigest": "sha256:041950ea6b0790d91d750b47753a0f62f2757d9ae80e3e93ecbbc236b06af813",
         "missing": [],
         "unresolved": [],
         "resolutions": [
