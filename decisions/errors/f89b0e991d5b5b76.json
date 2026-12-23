@@ -1,0 +1,231 @@
+{
+  "runId": "run-1798051809276-1q65tx",
+  "urlHash": "f89b0e991d5b5b76",
+  "url": "https://www.techmeme.com/261223/p26#a261223p26",
+  "sourceName": "Techmeme",
+  "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
+  "summary": "Samuel Marks / @saprmarks: An Anthropic researcher describes a “shadow company” of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules — Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems",
+  "pubDate": "2026-12-23T17:05:13.000Z",
+  "decidedAt": "2026-12-23T18:50:15.837Z",
+  "include": false,
+  "error": true,
+  "gateStatus": "unknown",
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings); 4-1 unknown (reasons: insufficient_valid_readings).",
+  "evidenceStatus": "needs_verification",
+  "evidenceCitations": [
+    "title",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Samuel Marks / @saprmarks: An Anthropic researcher describes a “shadow company” of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules — Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261223/p26#a261223p26",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-23T17:05:13.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "42a681c5d32a",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 2,
+  "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+  "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+  "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+  "samplesPerJudge": 1,
+  "retryAttempts": {
+    "attempt": 1,
+    "maxAttempts": 3
+  },
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 2,
+    "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+    "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+    "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+    "evidenceDigest": "sha256:53b4753a1f8c6885e1df6aafa5709f890c509259f3f6feef90d90534c3bca587",
+    "status": "unknown",
+    "activeRuleCount": 5,
+    "matchedRuleId": null,
+    "matchedRuleDigest": null,
+    "matchedRecordDigest": null,
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "1",
+        "categoryId": "model-releases",
+        "status": "fail",
+        "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
+        "caseDigest": "sha256:95499dd8a048ab2100c04542864604c1a442f990dea9a9c859d9528c428a2720",
+        "evidenceDigest": "sha256:53b4753a1f8c6885e1df6aafa5709f890c509259f3f6feef90d90534c3bca587",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "specific_ai_model_named",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "new_model_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_owner_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "1",
+        "categoryId": "research",
+        "status": "unknown",
+        "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
+        "caseDigest": "sha256:20525ce87df6543a16582986dab7fb9b6299e088f177cd03166886b09e001118",
+        "evidenceDigest": "sha256:53b4753a1f8c6885e1df6aafa5709f890c509259f3f6feef90d90534c3bca587",
+        "missing": [],
+        "unresolved": [
+          "original_research_artifact_link"
+        ],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_result",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact_link",
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
+            "abstentions": 0,
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "1",
+        "categoryId": "industry",
+        "status": "fail",
+        "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
+        "caseDigest": "sha256:0790af9b419113660a860c36bc2bba3f2423977b779c777d0985fe1ab7bdeb66",
+        "evidenceDigest": "sha256:53b4753a1f8c6885e1df6aafa5709f890c509259f3f6feef90d90534c3bca587",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_industry_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "industry_event_evidence_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "1",
+        "categoryId": "policy",
+        "status": "unknown",
+        "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
+        "caseDigest": "sha256:f9e9e7dfc3a6da469c3d5f8fd13c030abe585510a90f7d165e3cc667642faae5",
+        "evidenceDigest": "sha256:53b4753a1f8c6885e1df6aafa5709f890c509259f3f6feef90d90534c3bca587",
+        "missing": [],
+        "unresolved": [
+          "policy_action_source_link"
+        ],
+        "resolutions": [
+          {
+            "tokenId": "ai_government_policy_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "policy_action_source_link",
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
+            "abstentions": 0,
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
+          }
+        ]
+      },
+      {
+        "ruleId": "5-1",
+        "ruleVersion": "1",
+        "categoryId": "tools-oss",
+        "status": "fail",
+        "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
+        "caseDigest": "sha256:2646ae853a84936f60828d057d3bfb3403fdf3aed0afd2d36409a42f22bbfb7f",
+        "evidenceDigest": "sha256:53b4753a1f8c6885e1df6aafa5709f890c509259f3f6feef90d90534c3bca587",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "open_source_ai_tool_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_tool_source_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  }
+}

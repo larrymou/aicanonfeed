@@ -1,24 +1,24 @@
 {
-  "runId": "run-1798024575353-qzt376",
+  "runId": "run-1798051809276-1q65tx",
   "urlHash": "3f473db9be9bde8c",
   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
   "sourceName": "The Verge AI",
   "title": "This $99 phone has a vibe-codable OS",
   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, ",
   "pubDate": "2026-12-23T10:39:56.000Z",
-  "decidedAt": "2026-12-23T11:16:22.286Z",
+  "decidedAt": "2026-12-23T18:50:15.837Z",
   "include": false,
   "error": true,
   "gateStatus": "unknown",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings); tentative pass under 3-1 is not final until all active rules resolve.",
+  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings); 2-1 unknown (reasons: insufficient_valid_readings); tentative pass under 3-1 is not final until all active rules resolve.",
   "evidenceStatus": "needs_verification",
   "evidenceCitations": [
     "title",
     "summary",
-    "link",
-    "linkHost"
+    "linkHost",
+    "link"
   ],
   "observedEvidence": {
     "titlePresent": true,
@@ -47,7 +47,7 @@
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
   "retryAttempts": {
-    "attempt": 1,
+    "attempt": 2,
     "maxAttempts": 3
   },
   "judgment": {
@@ -70,7 +70,7 @@
         "categoryId": "model-releases",
         "status": "unknown",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:443d80f8891ad68ba925243f6c7bb02971617ec607721e7233509e16a8549693",
+        "caseDigest": "sha256:c9cc011c4b0a4253c585b54b58b00567104ea8d9ffc1b49d027223e1e13ffa61",
         "evidenceDigest": "sha256:274581396bdb30b52b9aecef60d09ff1b452afa6516165e84978f0812efb981c",
         "missing": [],
         "unresolved": [
@@ -110,12 +110,14 @@
         "ruleId": "2-1",
         "ruleVersion": "1",
         "categoryId": "research",
-        "status": "fail",
+        "status": "unknown",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:3fa1705a7e4e41a61c58bc94821142a517ae5e029e789f515b97c828d96782e1",
+        "caseDigest": "sha256:5003ca61a381278ea36d919c9daeb6ec31a5ede9e3fddcacb66def43d073a922",
         "evidenceDigest": "sha256:274581396bdb30b52b9aecef60d09ff1b452afa6516165e84978f0812efb981c",
         "missing": [],
-        "unresolved": [],
+        "unresolved": [
+          "original_research_artifact_link"
+        ],
         "resolutions": [
           {
             "tokenId": "new_ai_research_result",
@@ -127,11 +129,14 @@
           },
           {
             "tokenId": "original_research_artifact_link",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
             "abstentions": 0,
-            "invalidAttempts": 0
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
           }
         ]
       },
@@ -141,7 +146,7 @@
         "categoryId": "industry",
         "status": "pass",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:12215eb7aa12007badd39c6cd7c836998309f2ce0bf615beddd43c014d7a2ada",
+        "caseDigest": "sha256:0a16e90ddbecf7633bb66e0f06157acc49ccc03a21c09f0dd6dc838501fc4b76",
         "evidenceDigest": "sha256:274581396bdb30b52b9aecef60d09ff1b452afa6516165e84978f0812efb981c",
         "missing": [],
         "unresolved": [],
@@ -170,7 +175,7 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:f7a27f0da65e66943d394952e20d69b775f981c8e73d856b05f4c3cd5f314648",
+        "caseDigest": "sha256:c29c1825295dc7c748148bb40b9e691d2018e3b4c0dfb275476d19b4ee8438fb",
         "evidenceDigest": "sha256:274581396bdb30b52b9aecef60d09ff1b452afa6516165e84978f0812efb981c",
         "missing": [],
         "unresolved": [],
@@ -199,7 +204,7 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:fbe1cdc18039fb84682ded26fac053490697c21294f7b35df265bc4b4606944d",
+        "caseDigest": "sha256:80ba59eb2bbe75a5885de54f70272e512b347f52533d4d697f24edc2847f6e1e",
         "evidenceDigest": "sha256:274581396bdb30b52b9aecef60d09ff1b452afa6516165e84978f0812efb981c",
         "missing": [],
         "unresolved": [],

@@ -1,34 +1,33 @@
 {
-  "runId": "run-1798024575353-qzt376",
-  "urlHash": "e702e41132f0761d",
-  "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-  "sourceName": "AWS Machine Learning Blog",
-  "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-  "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3%",
-  "pubDate": "2026-12-22T23:26:22.000Z",
-  "decidedAt": "2026-12-23T11:16:22.286Z",
+  "runId": "run-1798051809276-1q65tx",
+  "urlHash": "e1d252eadd3f2b29",
+  "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+  "sourceName": "IEEE Spectrum AI",
+  "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+  "summary": "This article is brought to you by The Lee Company. Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand ",
+  "pubDate": "2026-12-23T12:17:45.000Z",
+  "decidedAt": "2026-12-23T18:50:15.837Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 4-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
-    "summary",
-    "linkHost",
     "title",
-    "link"
+    "summary",
+    "linkHost"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3%",
+    "summary": "This article is brought to you by The Lee Company. Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand ",
     "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-    "linkHost": "aws.amazon.com",
-    "pubDate": "2026-12-22T23:26:22.000Z",
-    "sourceName": "AWS Machine Learning Blog",
+    "link": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+    "linkHost": "spectrum.ieee.org",
+    "pubDate": "2026-12-23T12:17:45.000Z",
+    "sourceName": "IEEE Spectrum AI",
     "notObserved": [
       "page_content",
       "page_author",
@@ -46,10 +45,6 @@
   "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 2,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -57,8 +52,8 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:e14f97fc5cf8e730691261afd2283e0784a85462dd34dc9c23a3247c16ed039a",
-    "status": "unknown",
+    "evidenceDigest": "sha256:008b0f7d5bd655127218fd2ccc9f6de3847d050c96a4e325b7e41544f16c604d",
+    "status": "no_matching_rule",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -70,15 +65,15 @@
         "categoryId": "model-releases",
         "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:a7a7c0afe0ead0040d7274ea88d204e5ec9529dd7d4f893b603164bfae2f1969",
-        "evidenceDigest": "sha256:e14f97fc5cf8e730691261afd2283e0784a85462dd34dc9c23a3247c16ed039a",
+        "caseDigest": "sha256:3d26d3a0fd9f9f49604c0d926cd976f3b6fa09dc702cc01e832273e2cde20d7f",
+        "evidenceDigest": "sha256:008b0f7d5bd655127218fd2ccc9f6de3847d050c96a4e325b7e41544f16c604d",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -107,8 +102,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:84f88e90ab54cd52a89e0d28aba478828ea8338b8462e8f8eb8ebfbe70dfe3b1",
-        "evidenceDigest": "sha256:e14f97fc5cf8e730691261afd2283e0784a85462dd34dc9c23a3247c16ed039a",
+        "caseDigest": "sha256:9d5fcbbacd731d164d73cdefd0f8e1225ae6fb57d33e5a1d1a3877a0bd858777",
+        "evidenceDigest": "sha256:008b0f7d5bd655127218fd2ccc9f6de3847d050c96a4e325b7e41544f16c604d",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -136,8 +131,8 @@
         "categoryId": "industry",
         "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:e4e0ecd46de3f072eafb931c6c3ff93bc6294e6a1b5b58b3b1a536a5d40b7715",
-        "evidenceDigest": "sha256:e14f97fc5cf8e730691261afd2283e0784a85462dd34dc9c23a3247c16ed039a",
+        "caseDigest": "sha256:b55176ddb4116555b201918633dec3f316bb0cfefec17592cf2597d955d60009",
+        "evidenceDigest": "sha256:008b0f7d5bd655127218fd2ccc9f6de3847d050c96a4e325b7e41544f16c604d",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -163,14 +158,12 @@
         "ruleId": "4-1",
         "ruleVersion": "1",
         "categoryId": "policy",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:7ff2cdedca3241d0211b823e8ac4e8240de8e76d14f747d25f6596094eaf4274",
-        "evidenceDigest": "sha256:e14f97fc5cf8e730691261afd2283e0784a85462dd34dc9c23a3247c16ed039a",
+        "caseDigest": "sha256:fb168072c80e8f9fdb8f201e5405a62f997613a39879f89b8a8b1049beebc084",
+        "evidenceDigest": "sha256:008b0f7d5bd655127218fd2ccc9f6de3847d050c96a4e325b7e41544f16c604d",
         "missing": [],
-        "unresolved": [
-          "policy_action_source_link"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_government_policy_action",
@@ -182,14 +175,11 @@
           },
           {
             "tokenId": "policy_action_source_link",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -199,8 +189,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:d4f50c6a501fc1365a6ac5807d8efd4725098c1a3a679122d800aa039c7c4a04",
-        "evidenceDigest": "sha256:e14f97fc5cf8e730691261afd2283e0784a85462dd34dc9c23a3247c16ed039a",
+        "caseDigest": "sha256:773e2c70993108c9ddd79f5e7dee47eef1375a323f3d1a8932caffd3f5cab9ce",
+        "evidenceDigest": "sha256:008b0f7d5bd655127218fd2ccc9f6de3847d050c96a4e325b7e41544f16c604d",
         "missing": [],
         "unresolved": [],
         "resolutions": [

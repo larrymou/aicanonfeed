@@ -1,19 +1,19 @@
 {
-  "runId": "run-1798024575353-qzt376",
-  "urlHash": "3a8ca996351b1452",
-  "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-  "sourceName": "AWS Machine Learning Blog",
-  "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-  "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes o",
-  "pubDate": "2026-12-22T22:45:37.000Z",
-  "decidedAt": "2026-12-23T11:16:22.286Z",
+  "runId": "run-1798051809276-1q65tx",
+  "urlHash": "0c03e5f7c0aca42b",
+  "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+  "sourceName": "Ars Technica AI",
+  "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+  "summary": "Without good prompts, AI writes too many words too quickly.",
+  "pubDate": "2026-12-23T18:30:32.000Z",
+  "decidedAt": "2026-12-23T18:50:15.837Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 4-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
@@ -22,13 +22,13 @@
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes o",
-    "summaryChars": 280,
+    "summary": "Without good prompts, AI writes too many words too quickly.",
+    "summaryChars": 59,
     "summarySource": "summary",
-    "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-    "linkHost": "aws.amazon.com",
-    "pubDate": "2026-12-22T22:45:37.000Z",
-    "sourceName": "AWS Machine Learning Blog",
+    "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "linkHost": "arstechnica.com",
+    "pubDate": "2026-12-23T18:30:32.000Z",
+    "sourceName": "Ars Technica AI",
     "notObserved": [
       "page_content",
       "page_author",
@@ -46,10 +46,6 @@
   "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 2,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -57,8 +53,8 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:ffaf14f3c1d918bc988ffd658a0a3c7fa80a0b3804f1aa65598f59ac4ef42918",
-    "status": "unknown",
+    "evidenceDigest": "sha256:07091775d81fc39b5a7a9c733cd517089344405624ae5963f2b62d3eeccb0014",
+    "status": "no_matching_rule",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -70,8 +66,8 @@
         "categoryId": "model-releases",
         "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:5fbe6b54e79ed1c2d81887e445b04d42ff7e235bc857070641d88d9975e3dd36",
-        "evidenceDigest": "sha256:ffaf14f3c1d918bc988ffd658a0a3c7fa80a0b3804f1aa65598f59ac4ef42918",
+        "caseDigest": "sha256:0e890dfede185b3abac45eced79756823a2000315621bcbab0543dc30fc1394d",
+        "evidenceDigest": "sha256:07091775d81fc39b5a7a9c733cd517089344405624ae5963f2b62d3eeccb0014",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -107,8 +103,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:03478b3c54dbf8b2441d83a6d85809ac5a849727563c7cea7bfa565e547789f2",
-        "evidenceDigest": "sha256:ffaf14f3c1d918bc988ffd658a0a3c7fa80a0b3804f1aa65598f59ac4ef42918",
+        "caseDigest": "sha256:3187b02d7fb86f71e700188f992680a88dbdadf931cdeeb9419aa0df460197da",
+        "evidenceDigest": "sha256:07091775d81fc39b5a7a9c733cd517089344405624ae5963f2b62d3eeccb0014",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -136,8 +132,8 @@
         "categoryId": "industry",
         "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:7eaa951d82ecb191414387852932af886bfbe6857e7353d575929a7b442e77f9",
-        "evidenceDigest": "sha256:ffaf14f3c1d918bc988ffd658a0a3c7fa80a0b3804f1aa65598f59ac4ef42918",
+        "caseDigest": "sha256:9760f064d840e64e69c6993111d71b5946f9cb573e608068d334b262baa3ec56",
+        "evidenceDigest": "sha256:07091775d81fc39b5a7a9c733cd517089344405624ae5963f2b62d3eeccb0014",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -152,7 +148,7 @@
           {
             "tokenId": "industry_event_evidence_link",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -163,14 +159,12 @@
         "ruleId": "4-1",
         "ruleVersion": "1",
         "categoryId": "policy",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:7f3420212c962e575d980bfea4ba21043dce2e06f7159e0b0ff586cb70212a15",
-        "evidenceDigest": "sha256:ffaf14f3c1d918bc988ffd658a0a3c7fa80a0b3804f1aa65598f59ac4ef42918",
+        "caseDigest": "sha256:8f87463672690a54776ecfc03c65dc27f04d9b5c274fd67b6a870dd2dd1cf196",
+        "evidenceDigest": "sha256:07091775d81fc39b5a7a9c733cd517089344405624ae5963f2b62d3eeccb0014",
         "missing": [],
-        "unresolved": [
-          "policy_action_source_link"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_government_policy_action",
@@ -182,14 +176,11 @@
           },
           {
             "tokenId": "policy_action_source_link",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -199,8 +190,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:f31518ca1bf0c613e3cf0c6d39de971e98218fc3a55b2335d649b4f1c2aae685",
-        "evidenceDigest": "sha256:ffaf14f3c1d918bc988ffd658a0a3c7fa80a0b3804f1aa65598f59ac4ef42918",
+        "caseDigest": "sha256:2be584c74139aff8d9b47f0da2c1b14cdb2efaec416c0e6cf1b527eac6e06600",
+        "evidenceDigest": "sha256:07091775d81fc39b5a7a9c733cd517089344405624ae5963f2b62d3eeccb0014",
         "missing": [],
         "unresolved": [],
         "resolutions": [

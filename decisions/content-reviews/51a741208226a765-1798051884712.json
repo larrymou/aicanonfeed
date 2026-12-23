@@ -1,34 +1,34 @@
 {
-  "runId": "run-1798024575353-qzt376",
-  "urlHash": "d5ed2dfb937b54aa",
-  "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-  "sourceName": "Wired AI",
-  "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-  "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-  "pubDate": "2026-12-21T21:52:38.000Z",
-  "decidedAt": "2026-12-23T11:16:22.286Z",
+  "runId": "run-1798051809276-1q65tx",
+  "urlHash": "51a741208226a765",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "sourceName": "The Verge AI",
+  "title": "Claude is refusing to do a ton of math now",
+  "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain",
+  "pubDate": "2026-12-23T15:13:22.000Z",
+  "decidedAt": "2026-12-23T18:50:15.837Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings); tentative pass under 4-1 is not final until all active rules resolve.",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
-    "title",
     "summary",
+    "title",
     "linkHost",
     "link"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-    "summaryChars": 132,
+    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain",
+    "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-    "linkHost": "www.wired.com",
-    "pubDate": "2026-12-21T21:52:38.000Z",
-    "sourceName": "Wired AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-23T15:13:22.000Z",
+    "sourceName": "The Verge AI",
     "notObserved": [
       "page_content",
       "page_author",
@@ -46,10 +46,6 @@
   "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -57,8 +53,8 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:2d18ebdbe78f40f09f5e7e616d7629ebc572feb9e1815e235d2389237e6ea3af",
-    "status": "unknown",
+    "evidenceDigest": "sha256:d52380e034f7a4afa77aefad2241963e6f7ead43dbb14e8e6022b29d81ce164f",
+    "status": "no_matching_rule",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -68,19 +64,17 @@
         "ruleId": "1-1",
         "ruleVersion": "1",
         "categoryId": "model-releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:0397cf3180c6257c172e9bfc387a459e25021617b54827bf2d662eeac93c5e3b",
-        "evidenceDigest": "sha256:2d18ebdbe78f40f09f5e7e616d7629ebc572feb9e1815e235d2389237e6ea3af",
+        "caseDigest": "sha256:6d24fcf56bbcfb1e5580997c1bd916cf95754c521dd94673c62ba32021f5316d",
+        "evidenceDigest": "sha256:d52380e034f7a4afa77aefad2241963e6f7ead43dbb14e8e6022b29d81ce164f",
         "missing": [],
-        "unresolved": [
-          "official_owner_release_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -88,21 +82,18 @@
           {
             "tokenId": "new_model_release",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
           },
           {
             "tokenId": "official_owner_release_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -112,8 +103,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:2e518d7b6493bd7e71f7bdf48a2c118d4a6d899d948dd2bfbf441357842f785a",
-        "evidenceDigest": "sha256:2d18ebdbe78f40f09f5e7e616d7629ebc572feb9e1815e235d2389237e6ea3af",
+        "caseDigest": "sha256:336228ae14408fcebf022d01c3eed17fb21a49ce2b102bb518a82b7e4dca6ae7",
+        "evidenceDigest": "sha256:d52380e034f7a4afa77aefad2241963e6f7ead43dbb14e8e6022b29d81ce164f",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -141,8 +132,8 @@
         "categoryId": "industry",
         "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:81b32159c6b3d4e2f2aaf5c0c47e31968077349c8c0b914a4a2263e73459c301",
-        "evidenceDigest": "sha256:2d18ebdbe78f40f09f5e7e616d7629ebc572feb9e1815e235d2389237e6ea3af",
+        "caseDigest": "sha256:f2b4ae2be536579076103ad97bd5e1380ec4d029525245ebe8b8d427c5eba94d",
+        "evidenceDigest": "sha256:d52380e034f7a4afa77aefad2241963e6f7ead43dbb14e8e6022b29d81ce164f",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -168,17 +159,17 @@
         "ruleId": "4-1",
         "ruleVersion": "1",
         "categoryId": "policy",
-        "status": "pass",
+        "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:9be83ea3432dc0e2c078d8966b6f5b3bdf8b76882371bb5bec5215a339bea87e",
-        "evidenceDigest": "sha256:2d18ebdbe78f40f09f5e7e616d7629ebc572feb9e1815e235d2389237e6ea3af",
+        "caseDigest": "sha256:8ea9b2541bd814d33ddcb9501fdbbde0c4f32f120b6c0009d110fab2233c5e2d",
+        "evidenceDigest": "sha256:d52380e034f7a4afa77aefad2241963e6f7ead43dbb14e8e6022b29d81ce164f",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_government_policy_action",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -199,8 +190,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:4c82b2685300b27ea3d1d13746b92e235c3f830feee6753b26a203940cccc031",
-        "evidenceDigest": "sha256:2d18ebdbe78f40f09f5e7e616d7629ebc572feb9e1815e235d2389237e6ea3af",
+        "caseDigest": "sha256:aa1914165af65f22181e8bad78232b5f9e716f9b1bdbdafe418a396a3a707429",
+        "evidenceDigest": "sha256:d52380e034f7a4afa77aefad2241963e6f7ead43dbb14e8e6022b29d81ce164f",
         "missing": [],
         "unresolved": [],
         "resolutions": [

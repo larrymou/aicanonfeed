@@ -1,33 +1,33 @@
 {
-  "runId": "run-1798024575353-qzt376",
-  "urlHash": "485b3725f878d0a2",
-  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "runId": "run-1798051809276-1q65tx",
+  "urlHash": "7c825765ca7384c2",
+  "url": "https://openai.com/index/animating-worlds",
   "sourceName": "OpenAI Blog",
-  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-  "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-  "pubDate": "2026-12-22T19:00:00.000Z",
-  "decidedAt": "2026-12-23T11:16:22.286Z",
+  "title": "Animating worlds",
+  "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+  "pubDate": "2026-12-23T00:00:00.000Z",
+  "decidedAt": "2026-12-23T18:50:15.837Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings); 4-1 unknown (reasons: insufficient_valid_readings); tentative pass under 3-1 is not final until all active rules resolve.",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
-    "link",
-    "linkHost"
+    "linkHost",
+    "link"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-    "summaryChars": 177,
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "summaryChars": 90,
     "summarySource": "summary",
-    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "link": "https://openai.com/index/animating-worlds",
     "linkHost": "openai.com",
-    "pubDate": "2026-12-22T19:00:00.000Z",
+    "pubDate": "2026-12-23T00:00:00.000Z",
     "sourceName": "OpenAI Blog",
     "notObserved": [
       "page_content",
@@ -46,10 +46,6 @@
   "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 2,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -57,8 +53,8 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:52ac0a67a1619a75a6f3b6683f2fe082314af067d4795b444b40f35c72d59a8d",
-    "status": "unknown",
+    "evidenceDigest": "sha256:1acdd6b193971786783d5cbf2d93de68aacf634f7f68a5ebe9c68eecb7a8a60b",
+    "status": "no_matching_rule",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -68,19 +64,17 @@
         "ruleId": "1-1",
         "ruleVersion": "1",
         "categoryId": "model-releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:9d04a71a84e57572801dbef07d7921fe606961e7a1cf9ec1427e699bd28183d3",
-        "evidenceDigest": "sha256:52ac0a67a1619a75a6f3b6683f2fe082314af067d4795b444b40f35c72d59a8d",
+        "caseDigest": "sha256:759691c99501a3a5bae0580991a095fd0d737e8b9c5a14dd79cfb355b200eabb",
+        "evidenceDigest": "sha256:1acdd6b193971786783d5cbf2d93de68aacf634f7f68a5ebe9c68eecb7a8a60b",
         "missing": [],
-        "unresolved": [
-          "official_owner_release_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -88,21 +82,18 @@
           {
             "tokenId": "new_model_release",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
           },
           {
             "tokenId": "official_owner_release_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -112,8 +103,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:376e5cdca66e6d4eae676053b286abde6a0804eee753fc86698702d078711f53",
-        "evidenceDigest": "sha256:52ac0a67a1619a75a6f3b6683f2fe082314af067d4795b444b40f35c72d59a8d",
+        "caseDigest": "sha256:a1dc1c5f3e56950449b1b9ca68c481c93990d9e7894aaa5cf27b86d94c59e268",
+        "evidenceDigest": "sha256:1acdd6b193971786783d5cbf2d93de68aacf634f7f68a5ebe9c68eecb7a8a60b",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -139,17 +130,17 @@
         "ruleId": "3-1",
         "ruleVersion": "1",
         "categoryId": "industry",
-        "status": "pass",
+        "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:8314ec235ffec376b4c613287398c32413fe42ad33a19823357d3ba75a222de5",
-        "evidenceDigest": "sha256:52ac0a67a1619a75a6f3b6683f2fe082314af067d4795b444b40f35c72d59a8d",
+        "caseDigest": "sha256:3371a6f482ceeba0279c1fd1affe0e5b6419a4be2841ac14080e1438a4433c56",
+        "evidenceDigest": "sha256:1acdd6b193971786783d5cbf2d93de68aacf634f7f68a5ebe9c68eecb7a8a60b",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_industry_business_event",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -168,14 +159,12 @@
         "ruleId": "4-1",
         "ruleVersion": "1",
         "categoryId": "policy",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:467926eb2998fca5b5c4b1bcd802f26be0dd159f8cb18cc5fb86679686d71012",
-        "evidenceDigest": "sha256:52ac0a67a1619a75a6f3b6683f2fe082314af067d4795b444b40f35c72d59a8d",
+        "caseDigest": "sha256:b81261eba6da9e8a400cfa4ef4e25ac7734a85ab9db8033885f37ee07278270d",
+        "evidenceDigest": "sha256:1acdd6b193971786783d5cbf2d93de68aacf634f7f68a5ebe9c68eecb7a8a60b",
         "missing": [],
-        "unresolved": [
-          "policy_action_source_link"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_government_policy_action",
@@ -187,14 +176,11 @@
           },
           {
             "tokenId": "policy_action_source_link",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -204,8 +190,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:0d1826af253b9fe619a9ba9249418ee6fe81920cb78953f381779ef0b2008af3",
-        "evidenceDigest": "sha256:52ac0a67a1619a75a6f3b6683f2fe082314af067d4795b444b40f35c72d59a8d",
+        "caseDigest": "sha256:8aa00defeaf5f6b0edd9cde5c7ca5801df68789683b33d82e5e43728b7b9aaec",
+        "evidenceDigest": "sha256:1acdd6b193971786783d5cbf2d93de68aacf634f7f68a5ebe9c68eecb7a8a60b",
         "missing": [],
         "unresolved": [],
         "resolutions": [
