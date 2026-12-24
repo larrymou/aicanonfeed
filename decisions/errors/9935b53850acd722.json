@@ -1,18 +1,18 @@
 {
-  "runId": "run-1798070544597-gbqxru",
+  "runId": "run-1798110908314-avf557",
   "urlHash": "9935b53850acd722",
   "url": "https://openai.com/index/voyager",
   "sourceName": "OpenAI Blog",
   "title": "Introducing OpenAI Voyager",
   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
   "pubDate": "2026-12-21T14:00:00.000Z",
-  "decidedAt": "2026-12-24T00:02:35.394Z",
+  "decidedAt": "2026-12-24T11:15:17.082Z",
   "include": false,
   "error": true,
   "gateStatus": "unknown",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 4-1 unknown (reasons: insufficient_valid_readings).",
+  "reason": "Gate unknown: 4-1 unknown (reasons: insufficient_valid_readings); tentative pass under 3-1 is not final until all active rules resolve.",
   "evidenceStatus": "needs_verification",
   "evidenceCitations": [
     "title",
@@ -47,7 +47,7 @@
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
   "retryAttempts": {
-    "attempt": 1,
+    "attempt": 2,
     "maxAttempts": 3
   },
   "judgment": {
@@ -70,7 +70,7 @@
         "categoryId": "model-releases",
         "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:dd34ea08da44a3a4e85a149d990dfaa7a28d2464c1e1b5b161b59c91e299200c",
+        "caseDigest": "sha256:5614c9be2941c7368eaa209c3933b336a17ea9f8a520d35c2c25421c6e464ca7",
         "evidenceDigest": "sha256:706449dfafa52fcf3e4e083127e433d355cb19ac72df6a02cae721a11cd7e945",
         "missing": [],
         "unresolved": [],
@@ -134,9 +134,9 @@
         "ruleId": "3-1",
         "ruleVersion": "1",
         "categoryId": "industry",
-        "status": "fail",
+        "status": "pass",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:c672f378c16f1fe600e7afef84e22e0b78c2086a9199db7419ff84a64d727d52",
+        "caseDigest": "sha256:cb1ffb04aae1a41cf3d9240ae72f4865a0db316f2a631b6e4b453f82a17da08f",
         "evidenceDigest": "sha256:706449dfafa52fcf3e4e083127e433d355cb19ac72df6a02cae721a11cd7e945",
         "missing": [],
         "unresolved": [],
@@ -144,7 +144,7 @@
           {
             "tokenId": "ai_industry_business_event",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -165,7 +165,7 @@
         "categoryId": "policy",
         "status": "unknown",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:444754e5112d0f27215129d05a1d0951e4e2bc96375d77c57f724e779a217dfd",
+        "caseDigest": "sha256:5f579139bf6c1faa5bcc136d37035fd31510d420a8dbf424b09f81cf931049dc",
         "evidenceDigest": "sha256:706449dfafa52fcf3e4e083127e433d355cb19ac72df6a02cae721a11cd7e945",
         "missing": [],
         "unresolved": [
@@ -199,7 +199,7 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:9e76deb40327621e6429ea17eedd8cdf739af57db202235a2bf830fdbafdb7bf",
+        "caseDigest": "sha256:517a9723ff4a37777e43dff93c4a59475cbb91daad6364ce6413dec22160d63b",
         "evidenceDigest": "sha256:706449dfafa52fcf3e4e083127e433d355cb19ac72df6a02cae721a11cd7e945",
         "missing": [],
         "unresolved": [],
@@ -215,7 +215,7 @@
           {
             "tokenId": "official_tool_source_link",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0

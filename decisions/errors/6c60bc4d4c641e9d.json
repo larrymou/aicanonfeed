@@ -1,12 +1,12 @@
 {
-  "runId": "run-1798070544597-gbqxru",
+  "runId": "run-1798110908314-avf557",
   "urlHash": "6c60bc4d4c641e9d",
   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
   "sourceName": "AWS Machine Learning Blog",
   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
   "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of ",
   "pubDate": "2026-12-23T23:54:25.000Z",
-  "decidedAt": "2026-12-24T00:02:35.394Z",
+  "decidedAt": "2026-12-24T11:15:17.082Z",
   "include": false,
   "error": true,
   "gateStatus": "unknown",
@@ -17,7 +17,8 @@
   "evidenceCitations": [
     "title",
     "summary",
-    "linkHost"
+    "linkHost",
+    "link"
   ],
   "observedEvidence": {
     "titlePresent": true,
@@ -46,7 +47,7 @@
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
   "retryAttempts": {
-    "attempt": 1,
+    "attempt": 2,
     "maxAttempts": 3
   },
   "judgment": {
@@ -69,7 +70,7 @@
         "categoryId": "model-releases",
         "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:21dbf696d1c99c67f54514845f935c25701e7e13ca2dbcce65c593497baa021b",
+        "caseDigest": "sha256:12a7f362ac6323852542097ac58da978bad5f716767d9548bcb12d4937cf6158",
         "evidenceDigest": "sha256:c9c64a432ca9445aa28e6c2d9717928034ba3efc3e474fa91ffcd29b26f45170",
         "missing": [],
         "unresolved": [],
@@ -106,7 +107,7 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:a5f1a4e2a897a033da8e57593b039e770eb66da56d5c4e8b9fd4bb69453682b7",
+        "caseDigest": "sha256:a7511b28e43d99d7185d6f80057d0eb1d9b6e927d1832ac1799a1a5b274ff229",
         "evidenceDigest": "sha256:c9c64a432ca9445aa28e6c2d9717928034ba3efc3e474fa91ffcd29b26f45170",
         "missing": [],
         "unresolved": [],
@@ -135,7 +136,7 @@
         "categoryId": "industry",
         "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:a9ed5029c12fd9617329ebe0d05f1f72b181148ee814d96fdc8103dc5aaa0c10",
+        "caseDigest": "sha256:2518df6452f54f300b7c5ac78cf70a06c0eeffd2e72d2347ae3cd54e1509ceab",
         "evidenceDigest": "sha256:c9c64a432ca9445aa28e6c2d9717928034ba3efc3e474fa91ffcd29b26f45170",
         "missing": [],
         "unresolved": [],
@@ -164,7 +165,7 @@
         "categoryId": "policy",
         "status": "unknown",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:bdac2cf24483e07dcfef1406f8143e0638344cebcc891a2b7af57e7d6a8076f3",
+        "caseDigest": "sha256:cbfa2ca400dca53cdfd2edafe67c6e2b95af74238a3a8fd6c0d06895796090bc",
         "evidenceDigest": "sha256:c9c64a432ca9445aa28e6c2d9717928034ba3efc3e474fa91ffcd29b26f45170",
         "missing": [],
         "unresolved": [
@@ -198,7 +199,7 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:fc3140213c565c8d9b2964b8797e4d40dd365795ebab1a997f8535ed9ff6fe21",
+        "caseDigest": "sha256:3bc710ee3272486fffd4c02b64b77eaf638a64b95015299a7d1ccdfd58fed87e",
         "evidenceDigest": "sha256:c9c64a432ca9445aa28e6c2d9717928034ba3efc3e474fa91ffcd29b26f45170",
         "missing": [],
         "unresolved": [],

@@ -1,19 +1,19 @@
 {
-  "runId": "run-1798070544597-gbqxru",
-  "urlHash": "81af4077ca019f91",
-  "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-  "sourceName": "TechCrunch AI",
-  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-  "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-  "pubDate": "2026-12-21T18:05:35.000Z",
-  "decidedAt": "2026-12-24T00:02:35.394Z",
+  "runId": "run-1798110908314-avf557",
+  "urlHash": "3be9851aa425f46b",
+  "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+  "sourceName": "AWS Machine Learning Blog",
+  "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+  "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review acro",
+  "pubDate": "2026-12-22T19:38:45.000Z",
+  "decidedAt": "2026-12-24T11:15:17.082Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
@@ -22,13 +22,13 @@
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-    "summaryChars": 92,
+    "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review acro",
+    "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "linkHost": "techcrunch.com",
-    "pubDate": "2026-12-21T18:05:35.000Z",
-    "sourceName": "TechCrunch AI",
+    "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+    "linkHost": "aws.amazon.com",
+    "pubDate": "2026-12-22T19:38:45.000Z",
+    "sourceName": "AWS Machine Learning Blog",
     "notObserved": [
       "page_content",
       "page_author",
@@ -46,10 +46,6 @@
   "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 2,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -57,8 +53,8 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:b5906fd54452f7a800e08c4e6655ca0bfccbedc7883089954ac446c67e4997f5",
-    "status": "unknown",
+    "evidenceDigest": "sha256:0e77f85a40ae2816b121771a6e2d272067793b234d3f52551c5483f11e785efa",
+    "status": "no_matching_rule",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -68,19 +64,17 @@
         "ruleId": "1-1",
         "ruleVersion": "1",
         "categoryId": "model-releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:a73ff1af276782f4417435711c3fb1ba79fa3629f5c61c3ce5aa5ea9c8ea2b7f",
-        "evidenceDigest": "sha256:b5906fd54452f7a800e08c4e6655ca0bfccbedc7883089954ac446c67e4997f5",
+        "caseDigest": "sha256:379aa4afaf9631e066122ce78fe785857758d5636c18ead1bc649ae8ee09c085",
+        "evidenceDigest": "sha256:0e77f85a40ae2816b121771a6e2d272067793b234d3f52551c5483f11e785efa",
         "missing": [],
-        "unresolved": [
-          "official_owner_release_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -95,14 +89,11 @@
           },
           {
             "tokenId": "official_owner_release_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -112,8 +103,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:c176c87c44555842af6683678e848ef0a07fe97d258d9e9b1075dc388536ddd8",
-        "evidenceDigest": "sha256:b5906fd54452f7a800e08c4e6655ca0bfccbedc7883089954ac446c67e4997f5",
+        "caseDigest": "sha256:97cf20ee72c6745ff6a413e816a204c5d32fa5274b001cab1e9fe921c5f6e84b",
+        "evidenceDigest": "sha256:0e77f85a40ae2816b121771a6e2d272067793b234d3f52551c5483f11e785efa",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -141,8 +132,8 @@
         "categoryId": "industry",
         "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:549295c8530cf0a465063251ba27c9a1aa87c9a83f905a17197d7390ed983060",
-        "evidenceDigest": "sha256:b5906fd54452f7a800e08c4e6655ca0bfccbedc7883089954ac446c67e4997f5",
+        "caseDigest": "sha256:2fd7fada1d94ae09ab7dc091ae540e46a91ba8735e9a2a8356479b68c2c27c22",
+        "evidenceDigest": "sha256:0e77f85a40ae2816b121771a6e2d272067793b234d3f52551c5483f11e785efa",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -157,7 +148,7 @@
           {
             "tokenId": "industry_event_evidence_link",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -170,8 +161,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:9114da470c5479f3acb25b96193e575b732787a5b62d8afcc3c04015e611a21f",
-        "evidenceDigest": "sha256:b5906fd54452f7a800e08c4e6655ca0bfccbedc7883089954ac446c67e4997f5",
+        "caseDigest": "sha256:b9f56f799b2d71e9a7178bc9b0ce3f22cb46acf89d5518b5f48dc1b8dde34556",
+        "evidenceDigest": "sha256:0e77f85a40ae2816b121771a6e2d272067793b234d3f52551c5483f11e785efa",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -186,7 +177,7 @@
           {
             "tokenId": "policy_action_source_link",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -199,12 +190,10 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:e0722bc67aa49a68fa5921c4915ca5f64ac646ccac2a8b5eb82a99415f353d0b",
-        "evidenceDigest": "sha256:b5906fd54452f7a800e08c4e6655ca0bfccbedc7883089954ac446c67e4997f5",
+        "caseDigest": "sha256:9f5edd9c9dab26b84ec38a5d41334cb26f4d6c83f9e0b2082929249d6c4a0d5d",
+        "evidenceDigest": "sha256:0e77f85a40ae2816b121771a6e2d272067793b234d3f52551c5483f11e785efa",
         "missing": [],
-        "unresolved": [
-          "official_tool_source_link"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "open_source_ai_tool_release",
@@ -216,14 +205,11 @@
           },
           {
             "tokenId": "official_tool_source_link",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       }

@@ -1,12 +1,12 @@
 {
-  "runId": "run-1798070544597-gbqxru",
+  "runId": "run-1798110908314-avf557",
   "urlHash": "e9de73f7f78de208",
   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
   "sourceName": "TechCrunch AI",
   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
   "pubDate": "2026-12-23T22:19:38.000Z",
-  "decidedAt": "2026-12-24T00:02:35.394Z",
+  "decidedAt": "2026-12-24T11:15:17.082Z",
   "include": false,
   "error": true,
   "gateStatus": "unknown",
@@ -17,8 +17,7 @@
   "evidenceCitations": [
     "title",
     "summary",
-    "linkHost",
-    "link"
+    "linkHost"
   ],
   "observedEvidence": {
     "titlePresent": true,
@@ -47,7 +46,7 @@
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
   "retryAttempts": {
-    "attempt": 1,
+    "attempt": 2,
     "maxAttempts": 3
   },
   "judgment": {
@@ -70,7 +69,7 @@
         "categoryId": "model-releases",
         "status": "unknown",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:986725b3df0a4f9defd7cd3fc139d7d3e1b2cf312d4bcde9c4cd380643caa24a",
+        "caseDigest": "sha256:b3f8b7859982d1a0c89d96328a388ace13bfa5da9f67fc726a2384cfb09e2921",
         "evidenceDigest": "sha256:60faf20b0d441ec2cf4c695ca537e8fca13a21c1f3e9e80ad27c8f269781db58",
         "missing": [],
         "unresolved": [
@@ -112,7 +111,7 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:8bcebcca5ce16feffab1d58c8bad7463d572c720ef54488d90edba1c3b8d5d6f",
+        "caseDigest": "sha256:96e84091106ff93e44c6fe7a7bc40da1cd186575f6550e95a9f0418f9e704b21",
         "evidenceDigest": "sha256:60faf20b0d441ec2cf4c695ca537e8fca13a21c1f3e9e80ad27c8f269781db58",
         "missing": [],
         "unresolved": [],
@@ -170,7 +169,7 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:64eb1e0ea331b63e4d961813fe5d1d2ee7f8acaba0bd973e5de987414e873eda",
+        "caseDigest": "sha256:0a50a1b4cdca73aa9955b92c94c932ccefe7c2c537bac83d7577378b985358cd",
         "evidenceDigest": "sha256:60faf20b0d441ec2cf4c695ca537e8fca13a21c1f3e9e80ad27c8f269781db58",
         "missing": [],
         "unresolved": [],
@@ -199,7 +198,7 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:2a59fb5e5cdb4684696eb64eca03d0d1b51494a3ba824a14d30e7042c76875cf",
+        "caseDigest": "sha256:6e26d5320d3b0a71e9fbd4af548c25018e04df6046f976946da74f11ecb466d6",
         "evidenceDigest": "sha256:60faf20b0d441ec2cf4c695ca537e8fca13a21c1f3e9e80ad27c8f269781db58",
         "missing": [],
         "unresolved": [],
