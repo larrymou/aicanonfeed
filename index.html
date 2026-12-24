@@ -22,11 +22,11 @@
     --live: #00d4aa;
     --tile: #1a1a1a;
     --max: 72rem;
-    --tag-model: #7aa2ff;
-    --tag-industry: #5ecf9a;
+    --tag-releases: #7aa2ff;
+    --tag-business: #5ecf9a;
     --tag-policy: #e0b35e;
-    --tag-tools: #9b8cff;
     --tag-research: #4fc3f7;
+    --tag-dispatch: #c9a7ff;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 3.5rem; overflow-x: clip; }
@@ -301,11 +301,11 @@
     font-weight: 700;
   }
   .cat::before { content: none; }
-  .cat-model-releases { color: var(--tag-model); }
+  .cat-releases { color: var(--tag-releases); }
   .cat-research { color: var(--tag-research); }
-  .cat-industry { color: var(--tag-industry); }
+  .cat-business { color: var(--tag-business); }
   .cat-policy { color: var(--tag-policy); }
-  .cat-tools-oss { color: var(--tag-tools); }
+  .cat-dispatch { color: var(--tag-dispatch); }
   .src { color: inherit; font-weight: 400; text-transform: none; letter-spacing: 0; }
   .rule-tag { margin-left: auto; }
   .rule-tag a,
@@ -408,6 +408,82 @@
     line-height: 1.55;
   }
   .empty strong { color: #fff; font-weight: 600; }
+
+  /* —— Dispatches: separate evidence class, never a record tab —— */
+  .dispatches {
+    padding-top: 0.25rem;
+  }
+  .dispatches .block-title { color: var(--tag-dispatch); }
+  .evidence-note {
+    margin: 0 0 1.35rem;
+    max-width: 48rem;
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.55;
+  }
+  .evidence-note strong { color: #fff; font-weight: 600; }
+  #dispatches-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+  .dispatch {
+    background: #141414;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--tag-dispatch);
+    padding: 1.25rem 1.35rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    min-width: 0;
+  }
+  .dispatch-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.35rem 0.65rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--dim);
+  }
+  .dispatch-author {
+    color: #fff;
+    font-size: 0.82rem;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  .dispatch-role {
+    flex-basis: 100%;
+    color: var(--muted);
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 0.75rem;
+  }
+  .dispatch-text {
+    margin: 0;
+    color: #fff;
+    font-size: 1.02rem;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .dispatch-links {
+    margin: 0;
+    color: var(--dim);
+    font-size: 0.78rem;
+    overflow-wrap: anywhere;
+  }
+  .dispatch-links span {
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 0.68rem;
+    margin-right: 0.35rem;
+  }
+  .dispatch-links a { color: var(--accent-soft); }
+  .dispatch-permalink { color: var(--accent-soft); }
 
   /* —— Vote —— */
   .vote-list li {
@@ -598,10 +674,12 @@
 
   @media (max-width: 960px) {
     #feed { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+    #dispatches-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 640px) {
     .wrap { width: min(100% - 1.5rem, var(--max)); }
     #feed { grid-template-columns: 1fr; gap: 1rem; }
+    #dispatches-list { grid-template-columns: 1fr; }
     .tile { min-height: 0; padding: 1.25rem 1.15rem 1.1rem; }
     .tile-wide { grid-column: span 1; min-height: 0; }
     .canon { grid-template-columns: 1fr; gap: 0.85rem; }
@@ -621,23 +699,24 @@
   <header class="hero">
     <div class="wrap">
       <h1 class="wordmark">AICanon<span>Feed</span></h1>
-      <p class="lede">One shared AI-news window, selected by <strong>public executable rules</strong> and a pinned-prompt AI gate. No personalization and no engagement ranking. The starter rules are a provisional maintainer charter, open to public amendment.</p>
+      <p class="lede">One shared edition with <strong>two evidence classes</strong>: primary Records selected by public executable rules, and signed Dispatches that show only what a named account published. No personalization and no engagement ranking. The starter rules are a provisional maintainer charter, open to public amendment.</p>
       <p class="status" aria-label="Shared window status">
         <span class="live-dot" aria-hidden="true"></span>
         <span class="live-label">Recent run</span>
         <span>Built 2026-12-24 UTC from public files · last 5 days</span>
         <strong>21</strong>
-        <span>included</span>
+        <span>records · 0 dispatches</span>
         <span class="gov" title="Governance stage · approve votes needed to pass (quorum) · GitHub stars">S0 · quorum 3 · 0★</span>
       </p>
       <div class="contract" role="list" aria-label="Editorial contract">
         <div class="contract-item" role="listitem"><span class="n">01</span><span class="t">Same window</span><p class="d">One shared rolling window — not a personal feed.</p></div>
-        <div class="contract-item" role="listitem"><span class="n">02</span><span class="t">Rules not recs</span><p class="d">Inclusion only under active public rules.</p></div>
+        <div class="contract-item" role="listitem"><span class="n">02</span><span class="t">Two evidence classes</span><p class="d">Records require a primary artifact; Dispatches are signed statements, not verified facts.</p></div>
         <div class="contract-item" role="listitem"><span class="n">03</span><span class="t">Zero engagement</span><p class="d">No popularity rank or “for you”.</p></div>
         <div class="contract-item" role="listitem"><span class="n">04</span><span class="t">Auditable</span><p class="d">Included items link to the rule, model and public record.</p></div>
       </div>
       <nav class="hero-nav" aria-label="Sections">
-        <a href="#latest">latest</a>
+        <a href="#dispatches">dispatches</a>
+        <a href="#latest">records</a>
         <a href="#vote">vote</a>
         <a href="#rules">rules</a>
         <a href="#about">canon &amp; join</a>
@@ -646,289 +725,301 @@
   </header>
 
   <main class="wrap" id="main">
-    <section class="block" id="latest" aria-label="Latest included">
+    <section class="block dispatches" id="dispatches" aria-label="Latest signed dispatches">
       <div class="block-head">
-        <h2 class="block-title">Shared window</h2>
+        <h2 class="block-title">Dispatches · latest signed</h2>
+        <p class="block-meta">Separate evidence class · not in the record tabs</p>
       </div>
-      <p class="block-meta">Display caps · 25 per category · research 10 · strict reverse-chronological order within the window</p>
+      <p class="evidence-note"><strong>What a dispatch claims:</strong> only that this registered account published this text at this time. It is not a verified fact and not an institutional position unless the account is an official institution account. Posts are top-level originals from the public account registry; engagement metrics, replies, and quoted content are not collected.</p>
+      
+      <div id="dispatches-list">
+<p class="empty" id="dispatch-empty"><strong>No visible dispatches.</strong> No signed post passed the dispatch rule in the current window.</p>
+      </div>
+    </section>
+
+    <section class="block" id="latest" aria-label="Latest included primary records">
+      <div class="block-head">
+        <h2 class="block-title">Records · shared window</h2>
+      </div>
+      <p class="block-meta">Primary artifacts · display caps 25 per desk · research 10 · strict reverse-chronological order within the window</p>
       <p class="block-meta" title="Items that never entered the model are logged under decisions/content-runs/. Rejected-after-review records live under decisions/content-reviews/ with include=false.">Last run · <strong>30</strong> model attempts (<strong>21</strong> finalized: 6 included / 15 rejected; 0 deferred by research quota; 9 retryable errors) · research journal: 0 (0 admitted / 0 deferred / 0 pending) · <strong>1750</strong> not entered review (age, caps, duplicates) · audit in <code>decisions/content-runs/</code></p>
       <div class="rail-wrap">
         <div class="rail" role="group" aria-label="Filter by category">
-          <button type="button" class="tab is-active" data-tab="all" aria-pressed="true">all<span class="count">21</span></button><button type="button" class="tab" data-tab="model-releases" aria-pressed="false">model releases<span class="count">0</span></button><button type="button" class="tab" data-tab="industry" aria-pressed="false">industry<span class="count">12</span></button><button type="button" class="tab" data-tab="research" aria-pressed="false">research<span class="count">4</span></button><button type="button" class="tab" data-tab="tools-oss" aria-pressed="false">tools &amp; oss<span class="count">2</span></button><button type="button" class="tab" data-tab="policy" aria-pressed="false">policy<span class="count">3</span></button>
+          <button type="button" class="tab is-active" data-tab="all" aria-pressed="true">all<span class="count">21</span></button><button type="button" class="tab" data-tab="releases" aria-pressed="false">releases<span class="count">2</span></button><button type="button" class="tab" data-tab="research" aria-pressed="false">research<span class="count">4</span></button><button type="button" class="tab" data-tab="business" aria-pressed="false">business<span class="count">12</span></button><button type="button" class="tab" data-tab="policy" aria-pressed="false">policy<span class="count">3</span></button>
         </div>
       </div>
       <div id="feed">
-<article class="tile" data-category="tools-oss">
+<article class="tile" data-evidence-class="record" data-category="releases">
   <div class="tile-meta">
-    <span class="cat cat-tools-oss">Tools</span>
+    <span class="cat cat-releases">Releases</span>
     <span class="src">vLLM releases</span>
-    <span class="rule-tag"><a href="#rule-5-1">5-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 5-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2" rel="noopener noreferrer" target="_blank">v0.36.0rc2</a></h3>
   <p class="tile-summary">[Bugfix][MiniMax-M3] Chunk eager vision tower forward to bound peak a…</p>
   <div class="tile-foot">
     <time datetime="2026-12-24T09:14:36.000Z">2026-12-24</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>5-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 5-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/56b91f1252eb4aa9-1798110939278.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>5-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 5-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/56b91f1252eb4aa9-1798110939278.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="tools-oss">
+<article class="tile" data-evidence-class="record" data-category="releases">
   <div class="tile-meta">
-    <span class="cat cat-tools-oss">Tools</span>
+    <span class="cat cat-releases">Releases</span>
     <span class="src">Ollama releases</span>
-    <span class="rule-tag"><a href="#rule-5-1">5-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 5-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1" rel="noopener noreferrer" target="_blank">v0.40.26</a></h3>
   <p class="tile-summary">What&#39;s Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca i</p>
   <div class="tile-foot">
     <time datetime="2026-12-24T05:32:16.000Z">2026-12-24</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>5-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 5-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/f4aa21de27acdcec-1798110974919.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>5-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 5-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/f4aa21de27acdcec-1798110974919.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">AWS Machine Learning Blog</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/" rel="noopener noreferrer" target="_blank">Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore</a></h3>
   <p class="tile-summary">Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent&#39;s code.</p>
   <div class="tile-foot">
     <time datetime="2026-12-24T01:38:04.000Z">2026-12-24</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/99bfe6a1aca0fd4c-1798110979418.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/99bfe6a1aca0fd4c-1798110979418.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/" rel="noopener noreferrer" target="_blank">Palo Alto Networks to acquire Terra Security to tackle AI security threats</a></h3>
   <p class="tile-summary">Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.</p>
   <div class="tile-foot">
     <time datetime="2026-12-23T18:12:10.000Z">2026-12-23</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/1cc0345fc45a9f5e-1798110995686.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/1cc0345fc45a9f5e-1798110995686.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">AWS Machine Learning Blog</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/" rel="noopener noreferrer" target="_blank">Centralize your dashboards in AWS Quick with agentic BI migration</a></h3>
   <p class="tile-summary">BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was</p>
   <div class="tile-foot">
     <time datetime="2026-12-23T16:21:50.000Z">2026-12-23</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/172b42babdbafe5f-1798051862768.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/172b42babdbafe5f-1798051862768.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">The Verge AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" rel="noopener noreferrer" target="_blank">Grammarly settles lawsuit from authors over its AI ‘expert review’ feature</a></h3>
   <p class="tile-summary">Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its &quot;Expert Review&quot; AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier</p>
   <div class="tile-foot">
     <time datetime="2026-12-22T22:54:35.000Z">2026-12-22</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/b3ec849ea60b66db-1797984923176.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/b3ec849ea60b66db-1797984923176.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/" rel="noopener noreferrer" target="_blank">Friend’s AI pendant now does errands — for a whopping $999 a month</a></h3>
   <p class="tile-summary">The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</p>
   <div class="tile-foot">
     <time datetime="2026-12-22T21:13:30.000Z">2026-12-22</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/d65a5b447cc5d71c-1798024669040.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/d65a5b447cc5d71c-1798024669040.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" rel="noopener noreferrer" target="_blank">Cognition brings its AI coding agent Devin to iPhone and iPad</a></h3>
   <p class="tile-summary">Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.</p>
   <div class="tile-foot">
     <time datetime="2026-12-22T16:41:50.000Z">2026-12-22</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/4f28525cabac4d26-1797965913206.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/4f28525cabac4d26-1797965913206.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" rel="noopener noreferrer" target="_blank">Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</a></h3>
   <p class="tile-summary">Meta’s Muse faces an antitrust challenge in India just days after its debut.</p>
   <div class="tile-foot">
     <time datetime="2026-12-22T13:33:18.000Z">2026-12-22</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/fd11a2c641581e40-1797984980569.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/fd11a2c641581e40-1797984980569.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">The Verge AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" rel="noopener noreferrer" target="_blank">Meta Muses can now talk to each other</a></h3>
   <p class="tile-summary">Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and</p>
   <div class="tile-foot">
     <time datetime="2026-12-22T10:41:22.000Z">2026-12-22</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/cc1108cc3182595c-1798024698817.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/cc1108cc3182595c-1798024698817.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile is-research" data-category="research">
+<article class="tile is-research" data-evidence-class="record" data-category="research">
   <div class="tile-meta">
     <span class="cat cat-research">Research</span>
     <span class="src">arXiv cs.AI</span>
-    <span class="rule-tag"><a href="#rule-2-1">2-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 2-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://arxiv.org/abs/2612.31466" rel="noopener noreferrer" target="_blank">AI Harms: Taxonomy, Dataset and Real-World Map</a></h3>
   <p class="tile-summary">Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resourc</p>
   <div class="tile-foot">
     <time datetime="2026-12-22T05:00:00.000Z">2026-12-22</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>2-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 2-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/2077213345026017-1797985008745.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>2-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 2-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/2077213345026017-1797985008745.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile is-research" data-category="research">
+<article class="tile is-research" data-evidence-class="record" data-category="research">
   <div class="tile-meta">
     <span class="cat cat-research">Research</span>
     <span class="src">arXiv cs.AI</span>
-    <span class="rule-tag"><a href="#rule-2-1">2-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 2-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://arxiv.org/abs/2612.31455" rel="noopener noreferrer" target="_blank">DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation</a></h3>
   <p class="tile-summary">Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Pr</p>
   <div class="tile-foot">
     <time datetime="2026-12-22T05:00:00.000Z">2026-12-22</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>2-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 2-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/69e1e393569539a1-1797965980056.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>2-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 2-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/69e1e393569539a1-1797965980056.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile is-research" data-category="research">
+<article class="tile is-research" data-evidence-class="record" data-category="research">
   <div class="tile-meta">
     <span class="cat cat-research">Research</span>
     <span class="src">arXiv cs.AI</span>
-    <span class="rule-tag"><a href="#rule-2-1">2-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 2-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://arxiv.org/abs/2612.31511" rel="noopener noreferrer" target="_blank">Directed open-endedness: a framework for inhabitable stories</a></h3>
   <p class="tile-summary">What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling mediu</p>
   <div class="tile-foot">
     <time datetime="2026-12-22T05:00:00.000Z">2026-12-22</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>2-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 2-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/a04cc5d17287a7cc-1797985008745.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>2-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 2-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/a04cc5d17287a7cc-1797985008745.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile is-research" data-category="research">
+<article class="tile is-research" data-evidence-class="record" data-category="research">
   <div class="tile-meta">
     <span class="cat cat-research">Research</span>
     <span class="src">arXiv cs.AI</span>
-    <span class="rule-tag"><a href="#rule-2-1">2-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 2-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://arxiv.org/abs/2612.31382" rel="noopener noreferrer" target="_blank">Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review</a></h3>
   <p class="tile-summary">Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to tu</p>
   <div class="tile-foot">
     <time datetime="2026-12-22T05:00:00.000Z">2026-12-22</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>2-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 2-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/c0a7a1ab0e5c13e4-1797965980055.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>2-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 2-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/c0a7a1ab0e5c13e4-1797965980055.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">OpenAI Blog</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://openai.com/index/opening-an-openai-office-in-canada" rel="noopener noreferrer" target="_blank">Opening an OpenAI Office in Canada</a></h3>
   <p class="tile-summary">OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>
   <div class="tile-foot">
     <time datetime="2026-12-22T00:00:00.000Z">2026-12-22</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/f0d10c2831494cc6-1798024707894.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/f0d10c2831494cc6-1798024707894.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="policy">
+<article class="tile" data-evidence-class="record" data-category="policy">
   <div class="tile-meta">
     <span class="cat cat-policy">Policy</span>
     <span class="src">The Verge AI</span>
-    <span class="rule-tag"><a href="#rule-4-1">4-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 4-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" rel="noopener noreferrer" target="_blank">Nvidia scandal propels Congress to crack down on chip exports</a></h3>
   <p class="tile-summary">Congress has sent three chip export control bills to President Donald Trump&#39;s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the M</p>
   <div class="tile-foot">
     <time datetime="2026-12-21T23:05:26.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>4-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 4-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/aa140ca0ac26bc4a-1797965970327.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>4-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 4-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/aa140ca0ac26bc4a-1797965970327.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="policy">
+<article class="tile" data-evidence-class="record" data-category="policy">
   <div class="tile-meta">
     <span class="cat cat-policy">Policy</span>
     <span class="src">Wired AI</span>
-    <span class="rule-tag"><a href="#rule-4-1">4-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 4-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/" rel="noopener noreferrer" target="_blank">Congress Just Took the AI Chip War Against China Into Its Own Hands</a></h3>
   <p class="tile-summary">Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.</p>
   <div class="tile-foot">
     <time datetime="2026-12-21T21:52:38.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>4-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 4-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/d5ed2dfb937b54aa-1798051935669.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>4-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 4-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/d5ed2dfb937b54aa-1798051935669.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/" rel="noopener noreferrer" target="_blank">Proton takes on Google Translate with a privacy-focused translation service</a></h3>
   <p class="tile-summary">The AI-powered service translates text, images, and documents across 75 languages without retaining users&#39; content or using it to train AI models.</p>
   <div class="tile-foot">
     <time datetime="2026-12-21T17:42:29.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/44145d9c26ab8eca-1798051945051.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/44145d9c26ab8eca-1798051945051.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" rel="noopener noreferrer" target="_blank">Earendil releases Pi Roam, an open source agentic operating system</a></h3>
   <p class="tile-summary">Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.</p>
   <div class="tile-foot">
     <time datetime="2026-12-21T17:00:00.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/8523379bf222734e-1798070646545.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/8523379bf222734e-1798070646545.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="industry">
+<article class="tile" data-evidence-class="record" data-category="business">
   <div class="tile-meta">
-    <span class="cat cat-industry">Industry</span>
+    <span class="cat cat-business">Business</span>
     <span class="src">TechCrunch AI</span>
-    <span class="rule-tag"><a href="#rule-3-1">3-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 3-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/" rel="noopener noreferrer" target="_blank">AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out</a></h3>
   <p class="tile-summary">Amazon and Instinct teamed up on agentic commerce -- but Amazon&#39;s deal keeps Alexa in the loop.</p>
   <div class="tile-foot">
     <time datetime="2026-12-21T14:52:36.000Z">2026-12-21</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/2284c5388eab7a5b-1798111026643.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>3-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 3-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/2284c5388eab7a5b-1798111026643.json">public decision record</a></p></details>
   </div>
 </article>
-<article class="tile" data-category="policy">
+<article class="tile" data-evidence-class="record" data-category="policy">
   <div class="tile-meta">
     <span class="cat cat-policy">Policy</span>
     <span class="src">IEEE Spectrum AI</span>
-    <span class="rule-tag"><a href="#rule-4-1">4-1</a></span>
+    <span class="rule-tag"><span class="rule-tag-plain" title="Charter v1 legacy rule; its id may differ from the current Charter v2 rule">v1 · 4-1</span></span>
   </div>
   <h3 class="tile-title"><a href="https://spectrum.ieee.org/california-deepfake-law" rel="noopener noreferrer" target="_blank">California Compels Big Tech to Label Media to Reveal Deepfakes</a></h3>
   <p class="tile-summary">Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred €</p>
   <div class="tile-foot">
     <time datetime="2026-12-19T14:00:01.000Z">2026-12-19</time>
-    <details class="tile-why"><summary>Why</summary><p class="why-reason">Matched <code>4-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 4-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/d0f49b9a079a8ef4-1798111064115.json">public decision record</a></p></details>
+    <details class="tile-why"><summary>Why</summary><p class="why-reason">Charter v1 legacy record — Matched <code>4-1</code> · ruleset <code>42a681c5d32a</code> · <code>@canon/proof@0.4.0</code> — Rule 4-1@1 passed the CanonProof Gate. · <a href="https://github.com/larrymou/aicanonfeed/blob/main/decisions/content-reviews/d0f49b9a079a8ef4-1798111064115.json">public decision record</a></p></details>
   </div>
 </article>
       </div>
@@ -950,35 +1041,28 @@
 <li class="rule-group" id="rule-1-0">
   <div class="rule-group-head">
     <span class="rule-id">1-0</span>
-    <span class="cat cat-model-releases">Model Releases</span>
-    <span class="rule-version">v1</span>
+    <span class="cat cat-releases">Releases</span>
+    <span class="rule-version">v2</span>
   </div>
-  <p class="rule-body"><strong>Model Releases</strong>
+  <p class="rule-body"><strong>Releases</strong>
 
-First-party announcements of new AI models, model versions, and model capability releases.</p>
+Substantive new AI models, capabilities, products, SDKs, frameworks, and tools, recorded from the maker&#39;s own release artifact.</p>
   <div class="rule-item" id="rule-1-1">
     <div class="rule-item-head">
       <span class="rule-id">1-1</span>
-      <span class="rule-version">v1</span>
+      <span class="rule-version">v2</span>
     </div>
-    <p class="rule-body"><strong>Model Releases</strong>
+    <p class="rule-body"><strong>Releases</strong>
 
-Include a news item only when all three conditions hold:
-
-1. <strong>Named model.</strong> The title or summary identifies a specific AI model, model family, or version owned by a named organization. An unnamed “new model” or generic capability does not qualify.
-2. <strong>Release event.</strong> The item announces that a new AI model or model version is released or available, or that an already named model newly gains an input/output modality, tool-use capability, or documented larger context window. Pricing, UI changes, routine updates, benchmark scores, papers, financing, and rumors do not qualify.
-3. <strong>Owner’s own publication.</strong> The link is an official owner-controlled page: the owner’s release post, model card, release notes, or API documentation. Third-party media reports, newsletters, aggregators, social posts, and mirrors do not qualify here.
-
-This beat records first-party release artifacts. Independent research, commercial business events, government policy, and open-source developer tools belong to their own beats and are excluded even when they mention a model.
+Include a record only when it announces a substantive new AI model, capability, product, SDK, framework, or tool and links to the maker&#39;s own release artifact. Rumors, teasers, routine maintenance, pure UI or price changes, pure marketing, and third-party reports are excluded. The readings below supply the operative definitions.
 
 ### Executable gate
 
 ```json
 {
   &quot;all&quot;: [
-    &quot;specific_ai_model_named&quot;,
-    &quot;new_model_release&quot;,
-    &quot;official_owner_release_source&quot;
+    &quot;substantive_ai_release&quot;,
+    &quot;maker_release_source&quot;
   ]
 }
 ```</p>
@@ -989,32 +1073,27 @@ This beat records first-party release artifacts. Independent research, commercia
   <div class="rule-group-head">
     <span class="rule-id">2-0</span>
     <span class="cat cat-research">Research</span>
-    <span class="rule-version">v1</span>
+    <span class="rule-version">v2</span>
   </div>
   <p class="rule-body"><strong>Research</strong>
 
-Original AI research results with a link to the paper, preprint, report, or research artifact.</p>
+New AI research contributions and original benchmarks or datasets, linked at the primary artifact itself.</p>
   <div class="rule-item" id="rule-2-1">
     <div class="rule-item-head">
       <span class="rule-id">2-1</span>
-      <span class="rule-version">v1</span>
+      <span class="rule-version">v2</span>
     </div>
     <p class="rule-body"><strong>Research</strong>
 
-Include a news item only when both conditions hold:
-
-1. <strong>New research result.</strong> The title or summary reports a new AI research contribution: a paper, preprint, technical report, or original benchmark or dataset release presenting results. Surveys, position papers, opinion, news summaries of papers, tutorials, engineering blog posts without a research result, and model or commercial product releases do not qualify.
-2. <strong>Original artifact link.</strong> The linked URL leads directly to the paper, preprint, report, benchmark, or dataset itself — for example an arXiv abstract/PDF page, OpenReview forum, proceedings or publisher page, or official research-artifact page. A news article, newsletter, blog summary, social post, code-only repository, or other page about the work does not qualify.
-
-This beat records research artifacts themselves, not press coverage or product announcements based on research.
+Include a record only when it reports a new AI research contribution or an original benchmark/dataset and links directly to the research artifact. Surveys, reviews, opinions, tutorials, press coverage, and code-only repositories are excluded. The readings below supply the operative definitions.
 
 ### Executable gate
 
 ```json
 {
   &quot;all&quot;: [
-    &quot;new_ai_research_result&quot;,
-    &quot;original_research_artifact_link&quot;
+    &quot;new_ai_research_contribution&quot;,
+    &quot;original_research_artifact&quot;
   ]
 }
 ```</p>
@@ -1024,33 +1103,36 @@ This beat records research artifacts themselves, not press coverage or product a
 <li class="rule-group" id="rule-3-0">
   <div class="rule-group-head">
     <span class="rule-id">3-0</span>
-    <span class="cat cat-industry">Industry</span>
-    <span class="rule-version">v1</span>
+    <span class="cat cat-business">Business</span>
+    <span class="rule-version">v2</span>
   </div>
-  <p class="rule-body"><strong>Industry</strong>
+  <p class="rule-body"><strong>Business</strong>
 
-Corporate, financial, and strategic AI business events, excluding model releases, research, policy, and open-source tool releases.</p>
+Company, capital, and strategic events, sourced from a first party or from an approved news organization&#39;s substantive reporting.</p>
   <div class="rule-item" id="rule-3-1">
     <div class="rule-item-head">
       <span class="rule-id">3-1</span>
-      <span class="rule-version">v1</span>
+      <span class="rule-version">v2</span>
     </div>
-    <p class="rule-body"><strong>Industry</strong>
+    <p class="rule-body"><strong>Business</strong>
 
-Include a news item only when both conditions hold:
-
-1. <strong>Business event.</strong> The title or summary reports a corporate, financial, or strategic AI event: equity or debt financing, an IPO or M&amp;A, a named commercial partnership or contract, revenue or market results, a material layoff or management change, significant company legal action, or launch of a commercial proprietary AI product or feature. Releases of new AI models or model capabilities, original research results, government policy actions, open-source AI developer tool releases, opinion, tutorials, and generic commentary do not qualify.
-2. <strong>Event source.</strong> The link is a first-party company or investor announcement about that event, or a substantive report of the event from an established news organization. Opinion columns, newsletters, aggregators, social posts, generic homepages, and unrelated marketing pages do not qualify.
-
-This beat records commercial and corporate AI news. A media report about a model release is not converted into a model-release record, and a product release must be a business event rather than a new model or open-source tool.
+Include a record only when it reports a company, capital, or strategic AI business event from the involved first party or from a substantive report by an approved news organization. Product releases, research, policy, pure commentary, and unsupported rumors are excluded. The readings and approved-media host check supply the operative definitions.
 
 ### Executable gate
 
 ```json
 {
   &quot;all&quot;: [
-    &quot;ai_industry_business_event&quot;,
-    &quot;industry_event_evidence_link&quot;
+    &quot;ai_business_event&quot;
+  ],
+  &quot;any&quot;: [
+    [
+      &quot;first_party_business_source&quot;
+    ],
+    [
+      &quot;substantive_approved_news_report&quot;,
+      &quot;approved_news_source&quot;
+    ]
   ]
 }
 ```</p>
@@ -1061,32 +1143,35 @@ This beat records commercial and corporate AI news. A media report about a model
   <div class="rule-group-head">
     <span class="rule-id">4-0</span>
     <span class="cat cat-policy">Policy</span>
-    <span class="rule-version">v1</span>
+    <span class="rule-version">v2</span>
   </div>
   <p class="rule-body"><strong>Policy</strong>
 
-Concrete AI policy actions taken by governments, regulators, courts, or intergovernmental bodies.</p>
+AI actions already taken by a public authority, linked to the official action or an approved news organization&#39;s substantive report.</p>
   <div class="rule-item" id="rule-4-1">
     <div class="rule-item-head">
       <span class="rule-id">4-1</span>
-      <span class="rule-version">v1</span>
+      <span class="rule-version">v2</span>
     </div>
     <p class="rule-body"><strong>Policy</strong>
 
-Include a news item only when both conditions hold:
-
-1. <strong>Concrete government action.</strong> The title or summary reports an AI policy action actually taken by a government, legislature, regulator, court, or intergovernmental body: enacted legislation, adopted regulation, an executive order, binding rule, enforcement action or sanction, court ruling, adopted government strategy, or concluded intergovernmental agreement concerning AI. Unadopted proposals, consultations, advocacy, company self-regulation, opinions, and general commentary do not qualify.
-2. <strong>Action source.</strong> The link is an official publication of that action by the public authority, or a substantive report of the action from an established news organization. Company blogs, think-tank commentary, advocacy pages, social posts, and generic homepages do not qualify.
-
-This beat records concrete public-authority action, not policy debate or predictions.
+Include a record only when a government, court, regulator, or intergovernmental body has already taken the stated AI action and the link is either the authority&#39;s official publication or a substantive report by an approved news organization. Unadopted proposals, consultations, advocacy, corporate self-regulation, reports without action, and predictions are excluded. The readings and approved-media host check supply the operative definitions.
 
 ### Executable gate
 
 ```json
 {
   &quot;all&quot;: [
-    &quot;ai_government_policy_action&quot;,
-    &quot;policy_action_source_link&quot;
+    &quot;ai_public_power_action&quot;
+  ],
+  &quot;any&quot;: [
+    [
+      &quot;official_policy_action_source&quot;
+    ],
+    [
+      &quot;substantive_approved_news_report&quot;,
+      &quot;approved_news_source&quot;
+    ]
   ]
 }
 ```</p>
@@ -1096,36 +1181,29 @@ This beat records concrete public-authority action, not policy debate or predict
 <li class="rule-group" id="rule-5-0">
   <div class="rule-group-head">
     <span class="rule-id">5-0</span>
-    <span class="cat cat-tools-oss">Tools &amp; OSS</span>
-    <span class="rule-version">v1</span>
+    <span class="cat cat-">Dispatches</span>
+    <span class="rule-version">v2</span>
   </div>
-  <p class="rule-body"><strong>Tools &amp; OSS</strong>
+  <p class="rule-body"><strong>Dispatches</strong>
 
-Open-source AI developer tools, libraries, frameworks, and runtimes — not models, hosted services, or tutorials.</p>
+Signed public AI posts from individually registered accounts. A dispatch is evidence that the named account said this at this time, never that the claim is true.</p>
   <div class="rule-item" id="rule-5-1">
     <div class="rule-item-head">
       <span class="rule-id">5-1</span>
-      <span class="rule-version">v1</span>
+      <span class="rule-version">v2</span>
     </div>
-    <p class="rule-body"><strong>Tools &amp; OSS</strong>
+    <p class="rule-body"><strong>Dispatches</strong>
 
-Include a news item only when both conditions hold:
-
-1. <strong>Open-source tool release.</strong> The title or summary announces a new release or launch of an open-source AI developer tool: a library, framework, runtime, CLI, SDK, agent framework, or comparable developer resource available under an open-source license. Proprietary or hosted API features, AI models or model weights, research papers and benchmarks, tutorials or courses, and general company news do not qualify.
-2. <strong>Project source.</strong> The link is the tool’s own repository or release page, or its official project or sponsoring lab announcement/documentation for that specific tool. Third-party articles, tutorials, mirrors, unrelated repositories, and generic homepages do not qualify.
-
-This beat records developer tooling artifacts, not model releases, hosted services, or commentary about open source.
+Include a dispatch only when it is a top-level original post from an eligible registered account and its own text gives specific, firsthand AI information or observation. Opinions, predictions, jokes, giveaways, pure promotion, unsupported rumors, and merely relaying another account are excluded. Account eligibility, original-post status, and the operative text reading are defined in the dispatch readings; role labels come from the public account registry.
 
 ### Executable gate
 
 ```json
 {
   &quot;all&quot;: [
-    &quot;open_source_ai_tool_release&quot;
-  ],
-  &quot;any&quot;: [
-    [&quot;repo_link&quot;],
-    [&quot;official_tool_source_link&quot;]
+    &quot;concrete_firsthand_ai_information&quot;,
+    &quot;dispatch_eligible_account&quot;,
+    &quot;dispatch_top_level_original&quot;
   ]
 }
 ```</p>
@@ -1146,7 +1224,7 @@ This beat records developer tooling artifacts, not model releases, hosted servic
         <li><strong>Human curation is opaque and subjective.</strong> Editorial picks often rest on unwritten taste. Readers cannot inspect the rule that included a story — only the outcome.</li>
         <li><strong>This is the experiment.</strong> Rules and proposals are public, decisions land in <a href="https://github.com/larrymou/aicanonfeed/tree/main/decisions">decisions/</a>, and each archived reading can be checked for record integrity. Model readings are measured judgments over public feed text, not truth certificates.</li>
       </ul>
-      <p class="how"><strong>Starting point</strong> — Before outside contributors participate, the five starter rules are a provisional maintainer charter seeded in code, not a claim of community ratification. Proposals can amend, add or revoke executable rules through public review and voting.</p>
+      <p class="how"><strong>Starting point</strong> — Before outside contributors participate, the four record rules and one dispatch rule are a provisional maintainer Charter v2 seeded in code, not a claim of community ratification. Record proposals can amend, add or revoke executable rules through public review and voting. Dispatches use a separate schema and ledger and are not a record tab.</p>
       <p class="how"><strong>CANON</strong> (paradigm: <a href="https://github.com/larrymou/canon">github.com/larrymou/canon</a>) in three steps here — rules are proposed on Issues, AI pre-reviews proposals and measures readings, and GitHub records the result.</p>
       <div class="canon" role="list">
         <div class="canon-step" role="listitem">
@@ -1168,6 +1246,8 @@ This beat records developer tooling artifacts, not model releases, hosted servic
       <p class="how"><strong>How to join</strong> — <a href="https://github.com/larrymou/aicanonfeed/issues/new/choose">Propose a rule</a>, vote 👍 / 👎 on <a href="https://github.com/larrymou/aicanonfeed/labels/voting">issues labeled voting</a>, or audit calls under <a href="https://github.com/larrymou/aicanonfeed/tree/main/decisions">decisions/</a>. Full guide: <a href="https://github.com/larrymou/aicanonfeed/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>. Timing depends on pre-review and the voting calendar.</p>
       <ul>
         <li>Strict reverse-chronological order. Tabs are filters, not rankings.</li>
+        <li>Each record names its desk: Releases, Research, Business, or Policy. When a candidate concretely passes several record gates, the declared public precedence is Research → Releases → Business → Policy; an unresolved gate still waits instead of being priority-resolved.</li>
+        <li>A dispatch is visible only when its own post text passes the dispatch rule. It is hidden only if an expanded external URL has the exact versioned URL key of a displayed record; unparseable, unmatched, or unlisted-site links fail open and stay visible. The dispatch decision remains in the ledger.</li>
         <li>Per-category display caps limit volume; they do not claim to balance the mix of categories.</li>
         <li>Items that satisfy no active rule are not included; an unresolved reading makes the outcome retryable, never an include.</li>
         <li>Meta-rule M7 forbids personalization: no per-user feeds, no engagement ranking.</li>
