@@ -1,7 +1,5 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import fs from "node:fs";
-import os from "node:os";
 import path from "node:path";
 import {
   CONTENT_PROFILE_ID,
@@ -9,30 +7,39 @@ import {
   createContentAdjudicator,
   createDeduplicatingPort,
   buildContentEvidence,
+  buildDispatchEvidence,
   compileContentJudgment,
 } from "../lib/canonproof/content-adjudicator.mjs";
 import {
   CONTENT_RULEBOOK_VERSION,
   compileContentRulebook,
   defineContentSchema,
-  CONTENT_LLM_TOKENS,
 } from "../lib/canonproof/content-rulebook.mjs";
 import {
-  CONTENT_TOKEN_IDS,
-  CONTENT_EXTERNAL_TOKENS,
+  CONTENT_CATALOG_VERSION,
+  RECORD_LLM_TOKENS,
+  DISPATCH_LLM_TOKENS,
+  RECORD_TOKEN_IDS,
+  DISPATCH_TOKEN_IDS,
+  RECORD_EXTERNAL_TOKENS,
+  DISPATCH_EXTERNAL_TOKENS,
 } from "../lib/content-catalog.mjs";
 import { parseExecutableGate, formatExecutableGate } from "../lib/executable-gate.mjs";
-import { buildObservedEvidence, isRepoUrl } from "../lib/observations.mjs";
-import { buildContentReviewRecord } from "../lib/content-record.mjs";
+import { buildObservedEvidence, buildDispatchObservedEvidence } from "../lib/observations.mjs";
+import { buildContentReviewRecord, buildDispatchReviewRecord } from "../lib/content-record.mjs";
 import { loadActiveRules } from "../lib/rules.mjs";
-import { verifyContentDecision } from "../lib/canonproof/verify-decision.mjs";
+import {
+  verifyContentDecision,
+  verifyDispatchDecision,
+  verifyDecisionRecord,
+} from "../lib/canonproof/verify-decision.mjs";
 
 const ROOT = process.cwd();
 const ENV = { LLM_MODEL: "fake-model", LLM_MODEL_VERSION: "fake-v1" };
-const ALL_TOKENS = Object.keys(CONTENT_LLM_TOKENS);
+const RECORD_LLM_IDS = Object.keys(RECORD_LLM_TOKENS);
 const compiledTrusted = (samplesPerJudge = 1) =>
   compileContentJudgment({
-    config: { model: ENV.LLM_MODEL, modelVersion: ENV.LLM_MODEL_VERSION },
+    config: { model: ENV.LLM_MODEL, modelVersion: ENV.LLM_MODEL_VERSION, samplesPerJudge },
     samplesPerJudge,
   });
 
@@ -43,13 +50,31 @@ function sampleItem(overrides = {}) {
     summary: "Acme released Acme Model 2 with image input and tool use.",
     summarySource: "summary",
     link: "https://acme.example/blog/model-2",
-    pubDate: "2026-12-22T00:00:00.000Z",
+    pubDate: "2026-12-24T00:00:00.000Z",
     sourceName: "Acme",
     ...overrides,
   };
 }
 
-/** Deterministic scripted transport. `answers[id]` is boolean, null (abstain), or an override object. */
+function sampleDispatch(overrides = {}) {
+  return {
+    evidenceClass: "dispatch",
+    tweetId: "1234567890123456789",
+    authorId: "424242",
+    handle: "researcher",
+    role: "individual",
+    publishedAt: "2026-12-24T00:00:00.000Z",
+    url: "https://x.com/i/web/status/1234567890123456789",
+    text: "We measured a new tool-use failure mode in our lab's 70B checkpoint today.",
+    textMode: "full",
+    links: ["https://arxiv.org/abs/2612.00001"],
+    accountEligible: true,
+    referencedTweets: [],
+    ...overrides,
+  };
+}
+
+/** Deterministic scripted transport. `answers[id]` is boolean, null, or {output,version}. */
 function scriptedPort(answers = {}, { version = "fake-v1" } = {}) {
   const calls = [];
   return {
@@ -66,7 +91,9 @@ function scriptedPort(answers = {}, { version = "fake-v1" } = {}) {
         return { actualModelVersion: version, output: { value: null, evidence: [] } };
       }
       const kinds = request.token.evidence ?? [];
-      const part = request.evidence.parts.find((p) => kinds.includes(p.kind) && typeof p.content === "string" && p.content);
+      const part = request.evidence.parts.find(
+        (p) => kinds.includes(p.kind) && typeof p.content === "string" && p.content,
+      );
       if (!part) throw new Error(`no citable part for ${id}`);
       return {
         actualModelVersion: version,
@@ -79,16 +106,30 @@ function scriptedPort(answers = {}, { version = "fake-v1" } = {}) {
   };
 }
 
-function makeAdjudicator({ answers = {}, samplesPerJudge = 1, items, env = ENV, version, port } = {}) {
+function makeAdjudicator({ answers = {}, samplesPerJudge = 1, items, env = ENV, version, port, approvedNewsHosts = [] } = {}) {
   const injected = port ?? scriptedPort(answers, { version: version ?? env.LLM_MODEL_VERSION ?? "fake-v1" });
   return {
     port: injected,
     adj: createContentAdjudicator({
       env,
       port: injected,
+      approvedNewsHosts,
       ...(items ? { items } : {}),
       ...(samplesPerJudge ? { samplesPerJudge } : {}),
     }),
+  };
+}
+
+function trustFor(adj) {
+  return {
+    ...compiledTrusted(adj.samplesPerJudge),
+    model: adj.model,
+    modelVersion: adj.modelVersion,
+    engine: adj.engine,
+    version: adj.version,
+    rulebookVersion: adj.rulebookVersion,
+    ruleFingerprint: adj.ruleFingerprint,
+    dispatchRuleFingerprint: adj.dispatchRuleFingerprint,
   };
 }
 
@@ -100,208 +141,357 @@ function asDecision(adj, result, item = sampleItem()) {
     result,
     observed,
     runId: "run-test",
-    decidedAt: "2026-12-22T00:00:00.000Z",
+    decidedAt: "2026-12-24T00:00:00.000Z",
   });
 }
 
-test("catalog compiles the five redesigned active rules without a hand-maintained rule-id table", () => {
-  assert.equal(CONTENT_RULEBOOK_VERSION, 2);
-  assert.equal(CONTENT_EXTERNAL_TOKENS.length, 1);
-  assert.equal(CONTENT_TOKEN_IDS.size, 12);
-  assert.equal(ALL_TOKENS.length, 11);
+function asDispatchDecision(adj, result, item = sampleDispatch()) {
+  return buildDispatchReviewRecord({
+    adjudicator: adj,
+    item,
+    result,
+    observed: buildDispatchObservedEvidence(item),
+    runId: "run-test",
+    decidedAt: "2026-12-24T00:00:00.000Z",
+  });
+}
+
+test("Charter v2 splits record and dispatch catalogs and compiles all five active rules", () => {
+  assert.equal(CONTENT_CATALOG_VERSION, 2);
+  assert.equal(CONTENT_RULEBOOK_VERSION, 3);
+  assert.equal(RECORD_LLM_IDS.length, 9);
+  assert.deepEqual(RECORD_EXTERNAL_TOKENS.map((token) => token.id), ["approved_news_source"]);
+  assert.equal(RECORD_TOKEN_IDS.size, 10);
+  assert.deepEqual(Object.keys(DISPATCH_LLM_TOKENS), ["concrete_firsthand_ai_information"]);
+  assert.deepEqual(
+    DISPATCH_EXTERNAL_TOKENS.map((token) => token.id),
+    ["dispatch_eligible_account", "dispatch_top_level_original"],
+  );
+  assert.equal(DISPATCH_TOKEN_IDS.size, 3);
+  for (const id of Object.keys(RECORD_LLM_TOKENS)) assert.equal(DISPATCH_TOKEN_IDS.has(id), false);
+  for (const id of DISPATCH_TOKEN_IDS) assert.equal(RECORD_TOKEN_IDS.has(id), false);
+
   const { items, groups, skipped } = loadActiveRules(path.join(ROOT, "rules"));
   assert.equal(skipped.length, 0);
   assert.equal(groups.length, 5);
   assert.equal(items.length, 5);
-  const compiled = compileContentRulebook({ items, samplesPerJudge: 1 });
-  assert.equal(compiled.rulebook.gates.length, 5);
-  const byId = new Map(compiled.rulebook.gates.map((rule) => [rule.id, rule]));
-  assert.deepEqual(byId.get("1-1").all.map((c) => c.fact), [
-    "specific_ai_model_named",
-    "new_model_release",
-    "official_owner_release_source",
+  assert.deepEqual(groups.filter((g) => g.evidenceClass === "record").map((g) => g.category), [
+    "releases",
+    "research",
+    "business",
+    "policy",
   ]);
-  assert.equal(byId.get("1-1").any.length, 0);
-  assert.deepEqual(byId.get("2-1").all.map((c) => c.fact), [
-    "new_ai_research_result",
-    "original_research_artifact_link",
-  ]);
-  assert.deepEqual(byId.get("3-1").all.map((c) => c.fact), [
-    "ai_industry_business_event",
-    "industry_event_evidence_link",
-  ]);
-  assert.deepEqual(byId.get("4-1").all.map((c) => c.fact), [
-    "ai_government_policy_action",
-    "policy_action_source_link",
-  ]);
-  const tools = byId.get("5-1");
-  assert.deepEqual(tools.all.map((c) => c.fact), ["open_source_ai_tool_release"]);
-  assert.deepEqual(tools.optional, ["repo_link", "official_tool_source_link"]);
-  assert.deepEqual(tools.any.map((branch) => branch.map((c) => c.fact)), [
-    ["repo_link"],
-    ["official_tool_source_link"],
-  ]);
-  assert.equal(compiled.categoryByRuleId.get("1-1"), "model-releases");
-  assert.equal(compiled.categoryByRuleId.get("5-1"), "tools-oss");
-  assert.equal(compiled.schema.tokens.specific_ai_model_named.source, "llm");
-  assert.equal(compiled.schema.tokens.repo_link.source, "external");
-  // The schema covers the declared catalog, and seed prose excludes page-fetch facts.
-  assert.equal(Object.keys(compiled.schema.tokens).length, 12);
+  assert.equal(groups.find((g) => g.evidenceClass === "dispatch").category, null);
   for (const item of items) {
-    assert.equal(item.version, 1);
+    assert.equal(item.version, 2);
     assert.match(item.body, /### Executable gate/);
-    assert.doesNotMatch(item.body, /page_author|linked_page|has_publication_date/);
+    assert.doesNotMatch(item.body, /page_author|linked_page|has_publication_date|repo_link/);
   }
+
+  const recordItems = items.filter((item) => item.evidenceClass === "record");
+  const dispatchItems = items.filter((item) => item.evidenceClass === "dispatch");
+  const recordCompiled = compileContentRulebook({ items: recordItems, evidenceClass: "record" });
+  const dispatchCompiled = compileContentRulebook({ items: dispatchItems, evidenceClass: "dispatch" });
+  assert.equal(recordCompiled.rulebook.gates.length, 4);
+  assert.equal(dispatchCompiled.rulebook.gates.length, 1);
+  const byId = new Map(recordCompiled.rulebook.gates.map((rule) => [rule.id, rule]));
+  assert.deepEqual(byId.get("1-1").all.map((entry) => entry.fact), [
+    "substantive_ai_release",
+    "maker_release_source",
+  ]);
+  assert.deepEqual(byId.get("2-1").all.map((entry) => entry.fact), [
+    "new_ai_research_contribution",
+    "original_research_artifact",
+  ]);
+  assert.deepEqual(byId.get("3-1").all.map((entry) => entry.fact), ["ai_business_event"]);
+  assert.deepEqual(byId.get("3-1").any.map((branch) => branch.map((entry) => entry.fact)), [
+    ["first_party_business_source"],
+    ["substantive_approved_news_report", "approved_news_source"],
+  ]);
+  assert.deepEqual(byId.get("4-1").all.map((entry) => entry.fact), ["ai_public_power_action"]);
+  assert.deepEqual(byId.get("4-1").any.map((branch) => branch.map((entry) => entry.fact)), [
+    ["official_policy_action_source"],
+    ["substantive_approved_news_report", "approved_news_source"],
+  ]);
+  assert.deepEqual(dispatchCompiled.rulebook.gates[0].all.map((entry) => entry.fact), [
+    "concrete_firsthand_ai_information",
+    "dispatch_eligible_account",
+    "dispatch_top_level_original",
+  ]);
+  assert.deepEqual([...recordCompiled.categoryByRuleId.entries()], [
+    ["1-1", "releases"],
+    ["2-1", "research"],
+    ["3-1", "business"],
+    ["4-1", "policy"],
+  ]);
+  assert.equal(dispatchCompiled.categoryByRuleId.get("5-1"), null);
+  assert.equal(recordCompiled.schema.tokens.approved_news_source.source, "external");
+  assert.equal(recordCompiled.schema.tokens.approved_news_source.source === "llm", false);
+  assert.deepEqual(Object.keys(recordCompiled.schema.tokens).sort(), [...RECORD_TOKEN_IDS].sort());
+  assert.deepEqual(Object.keys(dispatchCompiled.schema.tokens).sort(), [...DISPATCH_TOKEN_IDS].sort());
+  assert.equal("approved_news_source" in dispatchCompiled.schema.tokens, false);
+  assert.equal("concrete_firsthand_ai_information" in recordCompiled.schema.tokens, false);
+  assert.throws(
+    () => compileContentRulebook({ items: [dispatchItems[0]], evidenceClass: "record" }),
+    /evidence_class=dispatch/,
+  );
 });
 
-test("rule compilation is dynamic yet rejects missing, malformed, empty, duplicate or unknown gates before calls", () => {
+test("rule compilation rejects malformed, duplicate, empty, unknown, and cross-class gates before calls", () => {
   const { items } = loadActiveRules(path.join(ROOT, "rules"));
-  const base = items.find((it) => it.id === "1-1");
-  const custom = (id, body) => ({ ...base, id, body });
-  const prose = "Include a named model released by its owner on an official blog post.";
-  assert.throws(() => compileContentRulebook({ items: [custom("9-9", prose)] }), /9-9.*missing_executable_gate/);
-  assert.throws(() => compileContentRulebook({ items: [custom("9-9", `${prose}\n\n${formatExecutableGate({ all: ["not_in_catalog"] })}`)] }), /9-9.*unknown_token/);
-  assert.throws(() => compileContentRulebook({ items: [custom("9-9", `${prose}\n\n### Executable gate\n\n\`\`\`json\n{"all": [}\n\`\`\``)] }), /9-9.*invalid_gate/);
-  assert.throws(() => compileContentRulebook({ items: [custom("9-9", `${prose}\n\n### Executable gate\n\n\`\`\`json\n{"all":["repo_link","repo_link"]}\n\`\`\``)] }), /9-9.*invalid_gate/);
-  assert.throws(() => compileContentRulebook({ items: [custom("9-9", `${prose}\n\n### Executable gate\n\n\`\`\`json\n{"all":[],"any":[]}\n\`\`\``)] }), /9-9.*invalid_gate/);
-  assert.throws(() => compileContentRulebook({ items: [custom("9-9", `${prose}\n\n### Executable gate\n\n\`\`\`json\n{"all":["repo_link"],"none":["repo_link"]}\n\`\`\``)] }), /9-9.*invalid_gate/);
+  const base = items.find((item) => item.id === "1-1");
+  const custom = (id, body, overrides = {}) => ({ ...base, id, body, ...overrides });
+  const prose = "Include a substantive AI release from the maker's own release artifact.";
+  const compile = (body) => compileContentRulebook({ items: [custom("9-9", body)] });
+  assert.throws(() => compile(prose), /9-9.*missing_executable_gate/);
+  assert.throws(
+    () => compile(`${prose}\n\n${formatExecutableGate({ all: ["not_in_catalog"] })}`),
+    /9-9.*unknown_token/,
+  );
+  assert.throws(
+    () => compile(`${prose}\n\n### Executable gate\n\n\`\`\`json\n{"all": [}\n\`\`\``),
+    /9-9.*invalid_gate/,
+  );
+  assert.throws(
+    () => compile(`${prose}\n\n### Executable gate\n\n\`\`\`json\n{"all":["substantive_ai_release","substantive_ai_release"]}\n\`\`\``),
+    /9-9.*invalid_gate/,
+  );
+  assert.throws(
+    () => compile(`${prose}\n\n### Executable gate\n\n\`\`\`json\n{"all":[],"any":[]}\n\`\`\``),
+    /9-9.*invalid_gate/,
+  );
+  assert.throws(
+    () => compile(`${prose}\n\n### Executable gate\n\n\`\`\`json\n{"all":["substantive_ai_release"],"none":["maker_release_source"]}\n\`\`\``),
+    /9-9.*invalid_gate/,
+  );
+  assert.throws(
+    () => compile(`${prose}\n\n${formatExecutableGate({ all: ["concrete_firsthand_ai_information"] })}`),
+    /9-9.*unknown_token/,
+  );
   const valid = compileContentRulebook({
-    items: [custom("9-9", `${prose}\n\n${formatExecutableGate({ all: ["new_model_release"], any: [["repo_link"], ["official_tool_source_link"]] })}`)],
+    items: [
+      custom(
+        "9-9",
+        `${prose}\n\n${formatExecutableGate({ all: ["substantive_ai_release"], any: [["maker_release_source"]] })}`,
+      ),
+    ],
   });
   assert.equal(valid.rulebook.gates.length, 1);
   assert.equal(valid.rulebook.gates[0].id, "9-9");
-  assert.deepEqual(valid.categoryByRuleId.get("9-9"), base.category);
+  assert.equal(valid.categoryByRuleId.get("9-9"), "releases");
 });
 
 test("executable gate grammar keeps prose intact, accepts all/any, and rejects ambiguous shapes", () => {
-  const text = "Include an item only under the declared policy conditions.";
-  const parsed = parseExecutableGate(`${text}\n\n${formatExecutableGate({ all: ["new_model_release"], any: [["repo_link", "official_tool_source_link"]] })}`, { knownTokens: CONTENT_TOKEN_IDS });
+  const text = "Include an item only under the declared record conditions.";
+  const parsed = parseExecutableGate(
+    `${text}\n\n${formatExecutableGate({
+      all: ["substantive_ai_release"],
+      any: [["maker_release_source", "approved_news_source"]],
+    })}`,
+    { knownTokens: RECORD_TOKEN_IDS },
+  );
   assert.equal(parsed.ok, undefined, "a valid parse returns the normalized gate directly");
-  assert.deepEqual(parsed.all, ["new_model_release"]);
-  assert.deepEqual(parsed.any, [["repo_link", "official_tool_source_link"]]);
-  assert.equal(parseExecutableGate(`${text}\n\n${formatExecutableGate({ all: ["repo_link"] })}\n\n### Extra\nmore`, { knownTokens: CONTENT_TOKEN_IDS }).ok, false);
-  assert.equal(parseExecutableGate(`${text}\n\n### Executable gate\n\n\`\`\`json\n{"all":["repo_link","repo_link"]}\n\`\`\``).code, "invalid_gate");
-  assert.equal(parseExecutableGate(`${text}\n\n\`\`\`json\n{"all":["repo_link"]}\n\`\`\``).code, "missing_executable_gate");
+  assert.deepEqual(parsed.all, ["substantive_ai_release"]);
+  assert.deepEqual(parsed.any, [["maker_release_source", "approved_news_source"]]);
+  assert.equal(
+    parseExecutableGate(`${text}\n\n${formatExecutableGate({ all: ["substantive_ai_release"] })}\n\n### Extra\nmore`, {
+      knownTokens: RECORD_TOKEN_IDS,
+    }).ok,
+    false,
+  );
+  assert.equal(
+    parseExecutableGate(`${text}\n\n### Executable gate\n\n\`\`\`json\n{"all":["approved_news_source","approved_news_source"]}\n\`\`\``).code,
+    "invalid_gate",
+  );
+  assert.equal(parseExecutableGate(`${text}\n\n\`\`\`json\n{"all":["approved_news_source"]}\n\`\`\``).code, "missing_executable_gate");
 });
 
-test("each category has a positive end-to-end path, archive and bound verifier acceptance", async () => {
+test("each record desk has a positive archived path; media branches require the host allowlist", async () => {
   const cases = [
     {
-      id: "1-1", category: "model-releases", item: sampleItem(),
-      answers: { specific_ai_model_named: true, new_model_release: true, official_owner_release_source: true },
+      id: "1-1",
+      category: "releases",
+      item: sampleItem(),
+      answers: { substantive_ai_release: true, maker_release_source: true },
     },
     {
-      id: "2-1", category: "research",
-      item: sampleItem({ title: "A new reasoning method", link: "https://arxiv.org/abs/2612.00001", summary: "Paper reports original benchmark results." }),
-      answers: { new_ai_research_result: true, original_research_artifact_link: true },
+      id: "2-1",
+      category: "research",
+      item: sampleItem({
+        title: "A new reasoning method",
+        link: "https://arxiv.org/abs/2612.00001",
+        summary: "Paper reports an original benchmark and dataset.",
+      }),
+      answers: { new_ai_research_contribution: true, original_research_artifact: true },
     },
     {
-      id: "3-1", category: "industry",
+      id: "3-1",
+      category: "business",
       item: sampleItem({ title: "Acme raises a Series B", link: "https://acme.example/news/series-b" }),
-      answers: { ai_industry_business_event: true, industry_event_evidence_link: true },
+      answers: { ai_business_event: true, first_party_business_source: true },
     },
     {
-      id: "4-1", category: "policy",
+      id: "3-1",
+      category: "business",
+      item: sampleItem({ title: "Acme raises a Series B", link: "https://www.reuters.com/technology/acme-series-b-2026-12-24/" }),
+      answers: { ai_business_event: true, substantive_approved_news_report: true },
+      approvedNewsHosts: ["reuters.com"],
+    },
+    {
+      id: "4-1",
+      category: "policy",
       item: sampleItem({ title: "Regulator adopts binding AI rule", link: "https://regulator.example/order-1" }),
-      answers: { ai_government_policy_action: true, policy_action_source_link: true },
+      answers: { ai_public_power_action: true, official_policy_action_source: true },
     },
     {
-      id: "5-1", category: "tools-oss",
-      item: sampleItem({ title: "Acme Agent v1.0 released", link: "https://github.com/acme/agent" }),
-      answers: { open_source_ai_tool_release: true, official_tool_source_link: false },
+      id: "4-1",
+      category: "policy",
+      item: sampleItem({ title: "Parliament enacts AI safety law", link: "https://apnews.com/article/ai-law-example" }),
+      answers: { ai_public_power_action: true, substantive_approved_news_report: true },
+      approvedNewsHosts: ["apnews.com"],
     },
   ];
   for (const c of cases) {
-    const { adj, port } = makeAdjudicator({ answers: c.answers });
-    assert.equal(adj.samplesPerJudge, 1);
-    assert.equal(adj.rulebookVersion, 2);
-    assert.ok(adj.promptDigest.startsWith("sha256:"));
+    const { adj, port } = makeAdjudicator({ answers: c.answers, approvedNewsHosts: c.approvedNewsHosts || [] });
+    assert.equal(adj.rulebookVersion, 3);
     const result = await adj.adjudicate(c.item);
-    assert.equal(result.include, true, c.id + " " + result.reason);
+    assert.equal(result.include, true, `${c.id} ${result.reason}`);
+    assert.equal(result.evidenceClass, "record");
     assert.equal(result.gateStatus, "matched");
     assert.equal(result.error, false);
     assert.equal(result.matchedRuleId, c.id);
     assert.equal(result.categoryId, c.category);
-    assert.equal(port.calls.length, ALL_TOKENS.length, "each distinct reading is measured once for a one-sample item");
-    assert.equal(result.judgment.activeRuleCount, 5);
+    assert.equal(result.judgment.activeRuleCount, 4);
+    assert.equal(port.calls.length, RECORD_LLM_IDS.length, "each distinct record reading is measured once");
+    assert.equal(port.calls.some((call) => call.token.source !== "llm"), false);
+    assert.equal(result.gateRecord.result.case.evidence.parts.find((part) => part.id === "summary").content, c.item.summary);
     const decision = asDecision(adj, result, c.item);
-    const trusted = {
-      ...compiledTrusted(),
-      model: adj.model,
-      modelVersion: adj.modelVersion,
-      engine: adj.engine,
-      version: adj.version,
-      rulebookVersion: adj.rulebookVersion,
-      ruleFingerprint: adj.ruleFingerprint,
-    };
-    assert.deepEqual(verifyContentDecision(decision, { trusted }), { kind: "archived", issues: [] });
-    assert.equal(result.evidenceCitations.length > 0, true);
-    assert.equal(result.gateRecord.result.case.evidence.parts[1].content, c.item.summary);
+    assert.deepEqual(verifyContentDecision(decision, { trusted: trustFor(adj) }), { kind: "archived", issues: [] });
   }
 });
 
-test("5-1 also accepts an official non-code-host link and rejects unrelated links", async () => {
-  const item = sampleItem({ title: "Acme Agent v1.0 released", link: "https://acme.example/agent" });
-  const { adj, port } = makeAdjudicator({
-    answers: { open_source_ai_tool_release: true, official_tool_source_link: true },
-  });
-  const passed = await adj.adjudicate(item);
-  assert.equal(passed.include, true);
-  assert.equal(passed.matchedRuleId, "5-1");
-  assert.equal(isRepoUrl(item.link), false);
-  assert.equal(port.calls.length, 11);
-
-  const { adj: second } = makeAdjudicator({ answers: { open_source_ai_tool_release: true } });
-  const rejected = await second.adjudicate(item);
-  assert.equal(rejected.include, false);
-  assert.equal(rejected.error, false);
-  assert.equal(rejected.gateStatus, "no_matching_rule");
-  assert.match(rejected.reason, /5-1 fail/);
+test("a self-described news blog or vendor-hosted report cannot satisfy the approved-media branch", async () => {
+  for (const [id, link] of [
+    ["3-1", "https://ai-insider-blog.example/acme-raises"],
+    ["4-1", "https://vendor.example/blog/ai-policy-recommendations"],
+  ]) {
+    const title = id === "3-1" ? "Acme raises a Series B" : "AI regulator adopts binding rule";
+    const item = sampleItem({ title, link });
+    const answers = id === "3-1"
+      ? { ai_business_event: true, substantive_approved_news_report: true }
+      : { ai_public_power_action: true, substantive_approved_news_report: true };
+    const { adj } = makeAdjudicator({ answers, approvedNewsHosts: ["reuters.com"] });
+    const result = await adj.adjudicate(item);
+    assert.equal(result.include, false);
+    assert.equal(result.gateStatus, "no_matching_rule");
+    assert.equal(result.error, false);
+    const verdict = result.judgment.verdicts.find((entry) => entry.ruleId === id);
+    assert.equal(verdict.status, "fail");
+  }
 });
 
-test("evidence bundle records observed RSS metadata and treats title-only fallback summary as absent", () => {
+test("dispatch adjudication uses only dispatch readings and writes a record-free archive", async () => {
+  const { adj, port } = makeAdjudicator({ answers: { concrete_firsthand_ai_information: true } });
+  const item = sampleDispatch();
+  const result = await adj.adjudicateDispatch(item);
+  assert.equal(result.include, true, result.reason);
+  assert.equal(result.evidenceClass, "dispatch");
+  assert.equal(result.matchedRuleId, "5-1");
+  assert.equal(result.categoryId, null);
+  assert.equal(result.judgment.activeRuleCount, 1);
+  assert.deepEqual(port.calls.map((call) => call.token.id), ["concrete_firsthand_ai_information"]);
+  assert.deepEqual(port.calls[0].token.evidence, ["text"]);
+  assert.equal(result.gateRecord.result.case.evidence.parts.find((part) => part.id === "text").content, item.text);
+  assert.deepEqual(
+    result.gateRecord.result.verdict.checks.map((check) => check.via).sort(),
+    [
+      "concrete_firsthand_ai_information",
+      "dispatch_eligible_account",
+      "dispatch_top_level_original",
+    ],
+  );
+  const decision = asDispatchDecision(adj, result, item);
+  assert.equal("categoryId" in decision, false);
+  assert.equal(decision.evidenceClass, "dispatch");
+  assert.equal(decision.ruleFingerprint, adj.dispatchRuleFingerprint);
+  assert.deepEqual(verifyDispatchDecision(decision, { trusted: trustFor(adj) }), { kind: "archived", issues: [] });
+  assert.deepEqual(verifyDecisionRecord(decision, { trusted: trustFor(adj) }), { kind: "archived", issues: [] });
+});
+
+test("dispatch external eligibility facts and the semantic text reading are independent requirements", async () => {
+  const { adj } = makeAdjudicator({ answers: { concrete_firsthand_ai_information: true } });
+  for (const item of [
+    sampleDispatch({ accountEligible: false }),
+    sampleDispatch({ referencedTweets: [{ type: "quoted", id: "999" }] }),
+    sampleDispatch({ referencedTweets: [{ type: "replied_to", id: "999" }] }),
+    sampleDispatch({ referencedTweets: [{ type: "retweeted", id: "999" }] }),
+  ]) {
+    const result = await adj.adjudicateDispatch(item);
+    assert.equal(result.include, false);
+    assert.equal(result.error, false);
+    assert.equal(result.gateStatus, "no_matching_rule");
+    assert.equal(result.gateRecord, null);
+  }
+  const { adj: opinion } = makeAdjudicator({ answers: { concrete_firsthand_ai_information: false } });
+  const rejected = await opinion.adjudicateDispatch(sampleDispatch({ text: "AI will change everything; trust me." }));
+  assert.equal(rejected.include, false);
+  assert.equal(rejected.gateStatus, "no_matching_rule");
+});
+
+test("evidence bundles keep RSS observation and dispatch observation schemas separate", () => {
   const item = sampleItem({ summary: "Title copy", summarySource: "title" });
   const evidence = buildContentEvidence(item, buildObservedEvidence(item));
-  assert.equal(evidence.parts.find((p) => p.id === "summary").content, null);
-  assert.equal(evidence.parts.find((p) => p.id === "title").content, item.title);
-  assert.equal(evidence.parts.find((p) => p.id === "linkHost").content, "acme.example");
+  assert.equal(evidence.parts.find((part) => part.id === "summary").content, null);
+  assert.equal(evidence.parts.find((part) => part.id === "title").content, item.title);
+  assert.equal(evidence.parts.find((part) => part.id === "linkHost").content, "acme.example");
   assert.deepEqual(
-    buildContentEvidence(sampleItem()).parts.map((p) => p.id),
+    evidence.parts.map((part) => part.id),
     ["title", "summary", "link", "linkHost", "pubDate", "sourceName"],
   );
+  const dispatchEvidence = buildDispatchEvidence(sampleDispatch());
+  assert.deepEqual(dispatchEvidence.parts.map((part) => part.id), [
+    "text",
+    "authorId",
+    "handle",
+    "role",
+    "publishedAt",
+    "url",
+  ]);
+  assert.equal("linkHost" in dispatchEvidence.parts, false);
+  assert.equal("title" in dispatchEvidence.parts, false);
 });
 
-test("abstention is retryable compact output, never an include or a verified archive", async () => {
-  const { adj } = makeAdjudicator({
-    answers: { specific_ai_model_named: true, new_model_release: true, official_owner_release_source: null },
-  });
-  const result = await adj.adjudicate(sampleItem());
-  assert.equal(result.include, false);
-  assert.equal(result.error, true);
-  assert.equal(result.gateStatus, "unknown");
-  assert.equal(result.gateRecord, null);
-  assert.equal(result.matchedRuleId, null);
-  assert.equal(result.judgment.matchedRuleId, null);
-  const decision = asDecision(adj, result);
-  const verified = verifyContentDecision(decision, {
-    trusted: {
-      ...compiledTrusted(),
-      ...Object.fromEntries(["model", "modelVersion", "engine", "version", "rulebookVersion", "ruleFingerprint"].map((k) => [k, adj[k]])),
-    },
-  });
-  assert.equal(verified.kind, "compact");
-  assert.deepEqual(verified.issues, []);
-  assert.ok(decision.error);
-  assert.equal(decision.evidenceCitations.length > 0, true);
+test("abstention is a retryable compact decision for records and dispatches, never an include", async () => {
+  const record = makeAdjudicator({
+    answers: { substantive_ai_release: true, maker_release_source: null },
+  }).adj;
+  const recordResult = await record.adjudicate(sampleItem());
+  assert.equal(recordResult.include, false);
+  assert.equal(recordResult.error, true);
+  assert.equal(recordResult.gateStatus, "unknown");
+  assert.equal(recordResult.gateRecord, null);
+  const recordDecision = asDecision(record, recordResult);
+  const verifiedRecord = verifyContentDecision(recordDecision, { trusted: trustFor(record) });
+  assert.equal(verifiedRecord.kind, "compact");
+  assert.deepEqual(verifiedRecord.issues, []);
+
+  const dispatch = makeAdjudicator({ answers: { concrete_firsthand_ai_information: null } }).adj;
+  const dispatchResult = await dispatch.adjudicateDispatch(sampleDispatch());
+  assert.equal(dispatchResult.include, false);
+  assert.equal(dispatchResult.error, true);
+  assert.equal(dispatchResult.gateStatus, "unknown");
+  const dispatchDecision = asDispatchDecision(dispatch, dispatchResult);
+  const verifiedDispatch = verifyDispatchDecision(dispatchDecision, { trusted: trustFor(dispatch) });
+  assert.equal(verifiedDispatch.kind, "compact");
+  assert.deepEqual(verifiedDispatch.issues, []);
 });
 
-test("one passing rule plus another rule's unknown is not final: no include and no archive", async () => {
+test("one passing rule plus another rule's unknown still waits; unknown is never priority-resolved", async () => {
   const { adj } = makeAdjudicator({
     answers: {
-      specific_ai_model_named: true,
-      new_model_release: true,
-      official_owner_release_source: true,
-      new_ai_research_result: null,
+      substantive_ai_release: true,
+      maker_release_source: true,
+      new_ai_research_contribution: null,
     },
   });
   const result = await adj.adjudicate(sampleItem());
@@ -309,7 +499,7 @@ test("one passing rule plus another rule's unknown is not final: no include and 
   assert.equal(result.error, true);
   assert.equal(result.gateStatus, "unknown");
   assert.equal(result.gateRecord, null);
-  const statuses = Object.fromEntries(result.judgment.verdicts.map((v) => [v.ruleId, v.status]));
+  const statuses = Object.fromEntries(result.judgment.verdicts.map((verdict) => [verdict.ruleId, verdict.status]));
   assert.equal(statuses["1-1"], "pass");
   assert.equal(statuses["2-1"], "unknown");
   assert.match(result.reason, /tentative pass/);
@@ -318,28 +508,60 @@ test("one passing rule plus another rule's unknown is not final: no include and 
   assert.deepEqual(verifyContentDecision(decision).issues, []);
 });
 
-test("two rules passing is a retryable rule_conflict with no indexable include", async () => {
-  const { adj } = makeAdjudicator({
-    answers: {
-      specific_ai_model_named: true,
-      new_model_release: true,
-      official_owner_release_source: true,
-      ai_industry_business_event: true,
-      industry_event_evidence_link: true,
+test("multiple concrete passes resolve by public Research > Releases > Business > Policy precedence", async () => {
+  const cases = [
+    {
+      expectedRule: "2-1",
+      expectedCategory: "research",
+      answers: {
+        new_ai_research_contribution: true,
+        original_research_artifact: true,
+        substantive_ai_release: true,
+        maker_release_source: true,
+      },
     },
-  });
-  const result = await adj.adjudicate(sampleItem());
-  assert.equal(result.include, false);
-  assert.equal(result.error, true);
-  assert.equal(result.gateStatus, "rule_conflict");
-  assert.equal(result.gateRecord, null);
-  assert.equal(result.judgment.verdicts.filter((v) => v.status === "pass").length, 2);
-  const decision = asDecision(adj, result);
-  assert.deepEqual(verifyContentDecision(decision), { kind: "compact", issues: [] });
-  assert.match(result.reason, /1-1 and 3-1/);
+    {
+      expectedRule: "1-1",
+      expectedCategory: "releases",
+      answers: {
+        substantive_ai_release: true,
+        maker_release_source: true,
+        ai_business_event: true,
+        first_party_business_source: true,
+      },
+    },
+    {
+      expectedRule: "3-1",
+      expectedCategory: "business",
+      answers: {
+        ai_business_event: true,
+        substantive_approved_news_report: true,
+        ai_public_power_action: true,
+        official_policy_action_source: true,
+      },
+      approvedNewsHosts: ["reuters.com"],
+      item: sampleItem({ title: "Acme raises a Series B", link: "https://www.reuters.com/business/acme-series-b" }),
+    },
+  ];
+  for (const c of cases) {
+    const { adj } = makeAdjudicator({ answers: c.answers, approvedNewsHosts: c.approvedNewsHosts || [] });
+    const item = c.item || sampleItem();
+    const result = await adj.adjudicate(item);
+    assert.equal(result.include, true, result.reason);
+    assert.equal(result.error, false);
+    assert.equal(result.gateStatus, "matched");
+    assert.equal(result.matchedRuleId, c.expectedRule);
+    assert.equal(result.categoryId, c.expectedCategory);
+    assert.equal(result.judgment.verdicts.filter((verdict) => verdict.status === "pass").length, 2);
+    assert.deepEqual(result.passingRuleIds, result.judgment.verdicts.filter((v) => v.status === "pass").map((v) => v.ruleId).sort());
+    assert.equal(result.precedence.policy, "record-precedence-v1");
+    assert.deepEqual(result.precedence.order, ["research", "releases", "business", "policy"]);
+    const decision = asDecision(adj, result, item);
+    assert.deepEqual(verifyContentDecision(decision, { trusted: trustFor(adj) }), { kind: "archived", issues: [] });
+  }
 });
 
-test("all-fail records a final non-include and needs no archive", async () => {
+test("all-fail records are final compact non-includes with no archive", async () => {
   const { adj } = makeAdjudicator({ answers: {} });
   const result = await adj.adjudicate(sampleItem());
   assert.equal(result.include, false);
@@ -352,64 +574,80 @@ test("all-fail records a final non-include and needs no archive", async () => {
   assert.equal(decision.error, false);
 });
 
-test("an ungrounded quote invalidates that reading and leaves the item unresolved without archive", async () => {
+test("ungrounded citation invalidates that reading and leaves the candidate unresolved", async () => {
   const fake = { value: true, evidence: [{ partId: "title", quote: "this text is not in the title" }] };
   const { adj } = makeAdjudicator({
-    answers: { new_model_release: { output: fake }, specific_ai_model_named: true },
+    answers: {
+      substantive_ai_release: { output: fake },
+      maker_release_source: true,
+      ai_business_event: true,
+      first_party_business_source: true,
+    },
   });
   const result = await adj.adjudicate(sampleItem());
   assert.equal(result.gateStatus, "unknown");
   assert.equal(result.include, false);
   assert.equal(result.gateRecord, null);
-  const v = result.judgment.verdicts.find((x) => x.ruleId === "1-1");
-  const failed = v.resolutions.find((r) => r.tokenId === "new_model_release");
+  const verdict = result.judgment.verdicts.find((entry) => entry.ruleId === "1-1");
+  const failed = verdict.resolutions.find((resolution) => resolution.tokenId === "substantive_ai_release");
   assert.equal(failed.invalidAttempts, 1);
   assert.deepEqual(failed.failures, { ungrounded_citation: 1 });
 });
 
-test("a wrong provider-reported model version is instrument drift, never an accepted reading", async () => {
-  const port = scriptedPort({ new_model_release: true }, { version: "different-model-snapshot" });
+test("provider-reported model version drift is instrument drift, never an accepted reading", async () => {
+  const port = scriptedPort({ substantive_ai_release: true, maker_release_source: true }, { version: "different-model-snapshot" });
   const { adj } = makeAdjudicator({ port });
   const result = await adj.adjudicate(sampleItem());
   assert.equal(result.include, false);
   assert.equal(result.gateStatus, "unknown");
   assert.match(result.reason, /instrument_drift|version_drift/);
-  assert.equal(result.judgment.verdicts.find((v) => v.ruleId === "1-1").status, "unknown");
+  assert.equal(result.judgment.verdicts.find((verdict) => verdict.ruleId === "1-1").status, "unknown");
 });
 
-test("zero active rules is a supported final state with no model, transport or network requirement", async () => {
+test("zero active rules is supported in both classes with no model, transport, or network requirement", async () => {
   for (const opts of [{ env: {}, items: [] }, { env: {}, items: [], port: { read() { throw new Error("must not call port"); } } }]) {
     const adj = createContentAdjudicator(opts);
     assert.deepEqual(adj.activeRuleIds, []);
-    const result = await adj.adjudicate(sampleItem());
-    assert.equal(result.include, false);
-    assert.equal(result.error, false);
-    assert.equal(result.gateStatus, "no_matching_rule");
-    assert.equal(result.judgment.activeRuleCount, 0);
-    assert.equal(result.judgment.planDigest, null);
-    assert.equal(result.judgment.rulebookDigest, adj.rulebookDigest);
-    assert.deepEqual(result.judgment.verdicts, []);
-    assert.equal(result.gateRecord, null);
-    assert.equal(result.evidenceCitations.length, 0);
-    const decision = asDecision(adj, result);
-    assert.deepEqual(verifyContentDecision(decision), { kind: "compact", issues: [] });
+    assert.deepEqual(adj.dispatchActiveRuleIds, []);
+    const recordResult = await adj.adjudicate(sampleItem());
+    assert.equal(recordResult.include, false);
+    assert.equal(recordResult.error, false);
+    assert.equal(recordResult.gateStatus, "no_matching_rule");
+    assert.equal(recordResult.judgment.activeRuleCount, 0);
+    assert.equal(recordResult.judgment.planDigest, null);
+    assert.equal(recordResult.judgment.rulebookDigest, adj.rulebookDigest);
+    assert.deepEqual(recordResult.judgment.verdicts, []);
+    assert.equal(recordResult.gateRecord, null);
+    assert.deepEqual(verifyContentDecision(asDecision(adj, recordResult)), { kind: "compact", issues: [] });
+
+    const dispatchResult = await adj.adjudicateDispatch(sampleDispatch());
+    assert.equal(dispatchResult.include, false);
+    assert.equal(dispatchResult.error, false);
+    assert.equal(dispatchResult.evidenceClass, "dispatch");
+    assert.equal(dispatchResult.judgment.activeRuleCount, 0);
+    assert.equal(dispatchResult.judgment.planDigest, null);
+    const dispatchDecision = asDispatchDecision(adj, dispatchResult);
+    assert.deepEqual(verifyDispatchDecision(dispatchDecision), { kind: "compact", issues: [] });
   }
 });
 
 test("a subset rulebook compiles after revocation and an invalid active rule fails before any port call", async () => {
   const { items } = loadActiveRules(path.join(ROOT, "rules"));
-  const subset = items.filter((it) => it.id === "5-1");
+  const subset = items.filter((item) => item.id === "1-1");
   const { adj, port } = makeAdjudicator({ items: subset, answers: {} });
-  assert.deepEqual(adj.activeRuleIds, ["5-1"]);
-  const result = await adj.adjudicate(sampleItem({ link: "https://github.com/acme/agent" }));
+  assert.deepEqual(adj.activeRuleIds, ["1-1"]);
+  assert.deepEqual(adj.dispatchActiveRuleIds, []);
+  const result = await adj.adjudicate(sampleItem());
   assert.equal(result.gateStatus, "no_matching_rule");
   assert.equal(result.judgment.activeRuleCount, 1);
   assert.ok(result.judgment.planDigest);
-  assert.equal(result.gateRecord, null);
   assert.deepEqual(
-    [...new Set(port.calls.map((c) => c.token.id))].sort(),
-    ["official_tool_source_link", "open_source_ai_tool_release"],
+    [...new Set(port.calls.map((call) => call.token.id))].sort(),
+    ["maker_release_source", "substantive_ai_release"],
   );
+  const dispatchResult = await adj.adjudicateDispatch(sampleDispatch());
+  assert.equal(dispatchResult.gateStatus, "no_matching_rule");
+  assert.equal(dispatchResult.judgment.activeRuleCount, 0);
 
   const spy = { calls: 0, async read() { this.calls++; throw new Error("must not run"); } };
   assert.throws(
@@ -422,32 +660,31 @@ test("a subset rulebook compiles after revocation and an invalid active rule fai
 test("multi-sample policy derives distinct seeds and requires unanimity; a split leaves unknown", async () => {
   const { adj, port } = makeAdjudicator({
     samplesPerJudge: 3,
-    answers: {
-      specific_ai_model_named: true,
-      new_model_release: true,
-      official_owner_release_source: true,
-    },
+    answers: { substantive_ai_release: true, maker_release_source: true },
   });
   const result = await adj.adjudicate(sampleItem());
   assert.equal(result.include, true);
-  assert.equal(port.calls.length, ALL_TOKENS.length * 3);
-  assert.deepEqual([...new Set(port.calls.map((c) => c.sampleIndex))].sort(), [0, 1, 2]);
-  assert.equal(new Set(port.calls.map((c) => c.profile.params.seed)).size, 3);
-  assert.equal(port.calls.some((c) => c.profile.params.seed === 17), false, "base seed is not directly reused");
-  assert.equal(port.calls.every((c) => c.profile.id === CONTENT_PROFILE_ID && c.profile.version === CONTENT_PROFILE_VERSION), true);
-  assert.equal(result.gateRecord.result.resolutions.find((r) => r.tokenId === "specific_ai_model_named").summary.concreteReadings, 3);
+  assert.equal(port.calls.length, RECORD_LLM_IDS.length * 3);
+  assert.deepEqual([...new Set(port.calls.map((call) => call.sampleIndex))].sort(), [0, 1, 2]);
+  assert.equal(new Set(port.calls.map((call) => call.profile.params.seed)).size, 3);
+  assert.equal(port.calls.some((call) => call.profile.params.seed === 17), false, "base seed is not directly reused");
+  assert.equal(
+    port.calls.every((call) => call.profile.id === CONTENT_PROFILE_ID && call.profile.version === CONTENT_PROFILE_VERSION),
+    true,
+  );
+  assert.equal(
+    result.gateRecord.result.resolutions.find((resolution) => resolution.tokenId === "substantive_ai_release").summary.concreteReadings,
+    3,
+  );
 
   const splitPort = {
     async read(request) {
       const id = request.token.id;
-      const trueFor = ["specific_ai_model_named", "new_model_release", "official_owner_release_source"].includes(id);
+      const trueFor = ["substantive_ai_release", "maker_release_source"].includes(id);
       const value = trueFor ? request.sampleIndex !== 2 : false;
       return {
         actualModelVersion: "fake-v1",
-        output: {
-          value,
-          evidence: value ? [{ partId: "title", quote: "Acme Model 2" }] : [{ partId: "title", quote: "Acme Model 2" }],
-        },
+        output: { value, evidence: [{ partId: "title", quote: "Acme Model 2" }] },
       };
     },
   };
@@ -482,8 +719,8 @@ test("the real OpenAI-compatible adapter pins prompt, profile, schema and report
   const fakeFetch = async (url, init) => {
     const body = JSON.parse(init.body);
     requests.push({ url, body, headers: init.headers });
-    const system = body.messages.map((m) => m.content).join("\n");
-    const trueIds = ["specific_ai_model_named", "new_model_release", "official_owner_release_source"];
+    const system = body.messages.map((message) => message.content).join("\n");
+    const trueIds = ["substantive_ai_release", "maker_release_source"];
     const id = trueIds.find((candidate) => system.includes(`Token id: ${candidate}`));
     const content = JSON.stringify({
       value: Boolean(id),
@@ -506,72 +743,91 @@ test("the real OpenAI-compatible adapter pins prompt, profile, schema and report
   const result = await adj.adjudicate(sampleItem());
   assert.equal(result.include, true);
   assert.equal(result.matchedRuleId, "1-1");
-  assert.equal(requests.length, 11);
-  assert.equal(requests.every((r) => r.url === "https://llm.example/v1/chat/completions"), true);
-  assert.equal(requests.every((r) => r.body.model === "fake-model" && r.body.temperature === 0), true);
-  assert.equal(requests.every((r) => Number.isInteger(r.body.seed) && r.body.seed !== 17), true);
-  assert.equal(new Set(requests.map((r) => r.body.seed)).size, 1);
-  assert.equal(requests.every((r) => r.headers.authorization === "Bearer test-secret"), true);
-  assert.equal(requests.some((r) => r.body.response_format?.type === "json_object"), true);
-  assert.ok(result.include);
+  assert.equal(requests.length, RECORD_LLM_IDS.length);
+  assert.equal(requests.every((request) => request.url === "https://llm.example/v1/chat/completions"), true);
+  assert.equal(requests.every((request) => request.body.model === "fake-model" && request.body.temperature === 0), true);
+  assert.equal(requests.every((request) => Number.isInteger(request.body.seed) && request.body.seed !== 17), true);
+  assert.equal(new Set(requests.map((request) => request.body.seed)).size, 1);
+  assert.equal(requests.every((request) => request.headers.authorization === "Bearer test-secret"), true);
+  assert.equal(requests.some((request) => request.body.response_format?.type === "json_object"), true);
 });
 
-test("offline verifier binds display fields, category, archive and rulebook; legacy stays unverified", async () => {
-  const { adj } = makeAdjudicator({
-    answers: { specific_ai_model_named: true, new_model_release: true, official_owner_release_source: true },
-  });
-  const result = await adj.adjudicate(sampleItem());
-  const decision = asDecision(adj, result);
-  const trusted = {
-    ...compiledTrusted(),
-    model: adj.model,
-    modelVersion: adj.modelVersion,
-    engine: adj.engine,
-    version: adj.version,
-    rulebookVersion: adj.rulebookVersion,
-    ruleFingerprint: adj.ruleFingerprint,
-  };
+test("verifier binds record category/archive/rulebook and separate dispatch snapshot/rulebook; tampering fails", async () => {
+  const record = makeAdjudicator({
+    answers: { substantive_ai_release: true, maker_release_source: true },
+  }).adj;
+  const recordResult = await record.adjudicate(sampleItem());
+  const decision = asDecision(record, recordResult);
+  const trusted = trustFor(record);
   const clone = () => JSON.parse(JSON.stringify(decision));
-
-  const ok = verifyContentDecision(clone(), { trusted });
-  assert.equal(ok.kind, "archived");
-  assert.deepEqual(ok.issues, []);
+  assert.deepEqual(verifyContentDecision(clone(), { trusted }), { kind: "archived", issues: [] });
 
   const titleTamper = clone();
   titleTamper.title = "A completely different headline";
   assert.match(verifyContentDecision(titleTamper, { trusted }).issues.join("\n"), /archived evidence part: title/);
-
   const categoryTamper = clone();
   categoryTamper.categoryId = "research";
   assert.match(verifyContentDecision(categoryTamper, { trusted }).issues.join("\n"), /categoryId/);
-
   const digestTamper = clone();
   digestTamper.gateRecord.result.case.evidence.parts[1].content = "forged";
   assert.ok(verifyContentDecision(digestTamper, { trusted }).issues.length > 0);
-
   const missingArchive = clone();
   delete missingArchive.gateRecord;
   assert.match(verifyContentDecision(missingArchive, { trusted }).issues.join("\n"), /missing its self-contained gateRecord/);
-
-  const unknownArchive = clone();
-  unknownArchive.judgment.status = "unknown";
-  unknownArchive.gateStatus = "unknown";
-  unknownArchive.error = true;
-  unknownArchive.include = false;
-  assert.ok(verifyContentDecision(unknownArchive, { trusted }).issues.length > 0);
-
+  const priorityTamper = JSON.parse(JSON.stringify(
+    asDecision(record, await makeAdjudicator({
+      answers: {
+        substantive_ai_release: true,
+        maker_release_source: true,
+        ai_business_event: true,
+        first_party_business_source: true,
+      },
+    }).adj.adjudicate(sampleItem())),
+  ));
+  assert.equal(priorityTamper.matchedRuleId, "1-1");
+  priorityTamper.matchedRuleId = "3-1";
+  priorityTamper.judgment.matchedRuleId = "3-1";
+  priorityTamper.categoryId = "business";
+  assert.match(verifyContentDecision(priorityTamper, { trusted }).issues.join("\n"), /declared record precedence/);
+  const wrongRecordTrust = { ...trusted, rulebook: { ...trusted.rulebook, digest: "sha256:unapproved" } };
+  assert.ok(verifyContentDecision(clone(), { trusted: wrongRecordTrust }).issues.some((issue) => issue.includes("trusted compiled rulebook")));
   assert.deepEqual(verifyContentDecision({ include: false, promptVersion: 5 }), { kind: "legacy", issues: [] });
-  assert.match(verifyContentDecision({ judgmentEngine: "@canon/proof", judgment: null }).issues.join("\n"), /missing its compact judgment/);
 
-  const wrongTrust = { ...trusted, rulebook: { ...trusted.rulebook, digest: "sha256:unapproved" } };
-  const rejected = verifyContentDecision(clone(), { trusted: wrongTrust });
-  assert.ok(rejected.issues.some((i) => i.includes("trusted compiled rulebook")));
+  const dispatch = makeAdjudicator({ answers: { concrete_firsthand_ai_information: true } }).adj;
+  const dispatchResult = await dispatch.adjudicateDispatch(sampleDispatch());
+  const dispatchDecision = asDispatchDecision(dispatch, dispatchResult);
+  const dispatchTrusted = trustFor(dispatch);
+  const dispatchClone = () => JSON.parse(JSON.stringify(dispatchDecision));
+  assert.deepEqual(verifyDispatchDecision(dispatchClone(), { trusted: dispatchTrusted }), { kind: "archived", issues: [] });
+  assert.match(verifyContentDecision(dispatchClone()).issues.join("\n"), /evidenceClass must be record/);
+
+  const textTamper = dispatchClone();
+  textTamper.text = "A different statement";
+  assert.match(verifyDispatchDecision(textTamper, { trusted: dispatchTrusted }).issues.join("\n"), /archived evidence part: text/);
+  const linksTamper = dispatchClone();
+  linksTamper.links = ["https://forged.example/"];
+  assert.match(verifyDispatchDecision(linksTamper, { trusted: dispatchTrusted }).issues.join("\n"), /observedEvidence/);
+  const roleTamper = dispatchClone();
+  roleTamper.role = "institution";
+  assert.match(verifyDispatchDecision(roleTamper, { trusted: dispatchTrusted }).issues.join("\n"), /archived evidence part: role/);
+  const categoryInjected = dispatchClone();
+  categoryInjected.categoryId = "policy";
+  assert.match(verifyDispatchDecision(categoryInjected, { trusted: dispatchTrusted }).issues.join("\n"), /must not carry a record categoryId/);
+  const wrongDispatchTrust = { ...dispatchTrusted, dispatchRulebook: { ...dispatchTrusted.dispatchRulebook, digest: "sha256:unapproved" } };
+  assert.ok(verifyDispatchDecision(dispatchClone(), { trusted: wrongDispatchTrust }).issues.some((issue) => issue.includes("trusted compiled dispatch rulebook")));
 });
 
 test("config normalization validates URL/samples/timeout without touching the network", () => {
-  assert.equal(createContentAdjudicator({ env: { ...ENV, LLM_BASE_URL: "https://x.example/" }, port: scriptedPort() }).modelVersion, "fake-v1");
+  assert.equal(
+    createContentAdjudicator({ env: { ...ENV, LLM_BASE_URL: "https://x.example/" }, port: scriptedPort() }).modelVersion,
+    "fake-v1",
+  );
   assert.throws(() => createContentAdjudicator({ env: {}, port: scriptedPort() }), /requires LLM_MODEL/);
   assert.throws(() => createContentAdjudicator({ env: { ...ENV, CANONPROOF_SAMPLES: "10" }, port: scriptedPort() }), /1 through 9/);
-  assert.throws(() => createContentAdjudicator({ env: { ...ENV, CANONPROOF_TIMEOUT_MS: "99" }, port: scriptedPort() }), /1000 through 300000/);
+  assert.throws(
+    () => createContentAdjudicator({ env: { ...ENV, CANONPROOF_TIMEOUT_MS: "99" }, port: scriptedPort() }),
+    /1000 through 300000/,
+  );
   assert.throws(() => defineContentSchema(0), /1 through 9/);
+  assert.throws(() => defineContentSchema(1, "invalid"), /unknown evidence class/);
 });

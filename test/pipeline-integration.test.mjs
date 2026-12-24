@@ -71,7 +71,7 @@ async function fixture(t, { withRules = true, answer = null } = {}) {
         let output;
         if (answer) output = answer(tokenId, payload, title);
         else {
-          const yes = new Set(["specific_ai_model_named", "new_model_release", "official_owner_release_source"]);
+          const yes = new Set(["substantive_ai_release", "maker_release_source"]);
           output = { value: yes.has(tokenId), evidence: [{ partId: "title", quote: title }] };
         }
         res.writeHead(200, { "content-type": "application/json" });
@@ -90,7 +90,7 @@ async function fixture(t, { withRules = true, answer = null } = {}) {
     fs.rmSync(dir, { recursive: true, force: true });
   });
   fs.writeFileSync(path.join(dir, "feeds.json"), JSON.stringify({
-    rss: [{ name: "Fixture", url: `http://127.0.0.1:${port}/feed.xml`, category: "model-releases", maxPerRun: 4 }],
+    rss: [{ name: "Fixture", url: `http://127.0.0.1:${port}/feed.xml`, category: "releases", maxPerRun: 4 }],
   }));
   let runNumber = 0;
   const run = async () => {
@@ -121,14 +121,14 @@ test("content pipeline runs end-to-end, writes an included archive and verifies 
   const f = await fixture(t);
   const run = await f.run();
   assert.equal(run.code, 0, run.stderr + run.stdout);
-  assert.equal(f.calls(), 11);
+  assert.equal(f.calls(), 9);
   const decisions = jsonFiles(path.join(f.dir, "decisions", "content-reviews"));
   assert.equal(decisions.length, 1);
   const decision = decisions[0];
   assert.equal(decision.include, true);
   assert.equal(decision.matchedRuleId, "1-1");
-  assert.equal(decision.categoryId, "model-releases");
-  assert.equal(decision.judgmentRulebookVersion, 2);
+  assert.equal(decision.categoryId, "releases");
+  assert.equal(decision.judgmentRulebookVersion, 3);
   assert.ok(decision.observedEvidence.notObserved.includes("page_author"));
   const trusted = {
     ...compileContentJudgment({
@@ -153,10 +153,13 @@ test("content pipeline runs end-to-end, writes an included archive and verifies 
   assert.equal(report.failed, 0);
   const second = await f.run();
   assert.equal(second.code, 0, second.stderr);
-  assert.equal(f.calls(), 11, "indexed decision is skipped on the next run");
+  assert.equal(f.calls(), 9, "indexed decision is skipped on the next run");
   const runs = jsonFiles(path.join(f.dir, "decisions", "content-runs"));
   assert.equal(runs.length, 2);
   assert.equal(runs[0].modelReviewed, 1);
+  // This fixture intentionally has no X config. Dispatch isolation reports it
+  // in the run summary without affecting the RSS record produced above.
+  assert.equal(runs[0].dispatches.status, "x_config_error");
 });
 
 test("revoking every active rule reaches the real pipeline as zero model calls and uses no transport credentials", async (t) => {
@@ -179,7 +182,7 @@ test("revoking every active rule reaches the real pipeline as zero model calls a
 
 test("repeated semantic unknown is retried at most three times, finalized compactly and then stops billing", async (t) => {
   const f = await fixture(t, {
-    answer: (tokenId, _payload, title) => tokenId === "new_model_release"
+    answer: (tokenId, _payload, title) => tokenId === "substantive_ai_release"
       ? { value: null, evidence: [] }
       : { value: false, evidence: [{ partId: "title", quote: title }] },
   });
@@ -207,8 +210,8 @@ test("repeated semantic unknown is retried at most three times, finalized compac
       assert.deepEqual(verifyContentDecision(final), { kind: "compact", issues: [] });
     }
   }
-  assert.equal(f.calls(), 33);
+  assert.equal(f.calls(), 27);
   const fourth = await f.run();
   assert.equal(fourth.code, 0, fourth.stderr);
-  assert.equal(f.calls(), 33, "exhausted item is indexed and never calls the model again automatically");
+  assert.equal(f.calls(), 27, "exhausted item is indexed and never calls the model again automatically");
 });

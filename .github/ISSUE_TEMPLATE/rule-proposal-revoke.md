@@ -12,8 +12,8 @@ revoke
 
 ## Category
 
-<!-- model-releases / research / industry / policy / tools-oss -->
-<!-- Optional; defaults to the target rule's category. -->
+<!-- releases / research / business / policy -->
+<!-- Optional for revoke; defaults to the target rule's category. Leave blank when revoking a dispatch rule. -->
 
 ## Target Rule
 

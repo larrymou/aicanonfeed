@@ -8,7 +8,9 @@ import {
   AUTO_MERGE_MIN_STARS,
   FOUNDER_STAR_CEILING,
   MIN_ACCOUNT_AGE_DAYS,
-  CATEGORIES,
+  RECORD_DESKS,
+  EVIDENCE_CLASSES,
+  RECORD_PRIORITY,
   LABELS,
   MIN_QUORUM,
   CONTENT_MAX_AGE_DAYS,
@@ -30,8 +32,14 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 test("isCategory only accepts known slugs", () => {
-  for (const id of Object.keys(CATEGORIES)) {
+  for (const id of Object.keys(RECORD_DESKS)) {
     assert.equal(isCategory(id), true);
+  }
+  assert.deepEqual(Object.keys(RECORD_DESKS), ["releases", "research", "business", "policy"]);
+  assert.deepEqual([...EVIDENCE_CLASSES], ["record", "dispatch"]);
+  assert.deepEqual([...RECORD_PRIORITY], ["research", "releases", "business", "policy"]);
+  for (const old of ["model-releases", "tools-oss", "industry", "dispatch", "dispatches"]) {
+    assert.equal(isCategory(old), false);
   }
   assert.equal(isCategory("evil"), false);
   assert.equal(isCategory(""), false);

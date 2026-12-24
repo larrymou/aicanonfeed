@@ -22,19 +22,19 @@ function tmpRules() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "aicanon-rules-"));
   fs.writeFileSync(
     path.join(dir, "1-0.md"),
-    ["---", "id: 1-0", "type: group", "status: active", "source: seed", "category: model-releases", "name: Model Releases", "effective_at: 2026-09-14", "amended_at: null", "version: 1", "---", "", "Model releases group."].join("\n"),
+    ["---", "id: 1-0", "type: group", "status: active", "source: seed", "evidence_class: record", "category: releases", "name: Releases", "effective_at: 2026-09-14", "amended_at: null", "version: 1", "---", "", "Model releases group."].join("\n"),
   );
   fs.writeFileSync(
     path.join(dir, "1-1.md"),
-    ["---", "id: 1-1", "type: item", "group: 1", "status: active", "source: seed", "category: model-releases", "effective_at: 2026-09-14", "amended_at: null", "version: 1", "---", "", "Include official model launches."].join("\n"),
+    ["---", "id: 1-1", "type: item", "group: 1", "status: active", "source: seed", "evidence_class: record", "category: releases", "effective_at: 2026-09-14", "amended_at: null", "version: 1", "---", "", "Include official model launches."].join("\n"),
   );
   fs.writeFileSync(
     path.join(dir, "3-0.md"),
-    ["---", "id: 3-0", "type: group", "status: active", "source: seed", "category: industry", "name: Industry", "effective_at: 2026-09-14", "amended_at: null", "version: 1", "---", "", "Industry group."].join("\n"),
+    ["---", "id: 3-0", "type: group", "status: active", "source: seed", "evidence_class: record", "category: business", "name: Business", "effective_at: 2026-09-14", "amended_at: null", "version: 1", "---", "", "Business group."].join("\n"),
   );
   fs.writeFileSync(
     path.join(dir, "3-1.md"),
-    ["---", "id: 3-1", "type: item", "group: 3", "status: active", "source: seed", "category: industry", "effective_at: 2026-09-14", "amended_at: null", "version: 1", "---", "", "Industry business events."].join("\n"),
+    ["---", "id: 3-1", "type: item", "group: 3", "status: active", "source: seed", "evidence_class: record", "category: business", "effective_at: 2026-09-14", "amended_at: null", "version: 1", "---", "", "Business events."].join("\n"),
   );
   return dir;
 }
@@ -64,7 +64,7 @@ test("evaluateProposalBody rejects a revision targeting a revoked rule", () => {
     "amend",
     "",
     "## Category",
-    "model-releases",
+    "releases",
     "",
     "## Target Rule",
     "1-1",
@@ -89,7 +89,7 @@ test("evaluateProposalBody rejects amending an item in a revoked parent group", 
     "amend",
     "",
     "## Category",
-    "industry",
+    "business",
     "",
     "## Target Rule",
     "3-1",
@@ -115,7 +115,7 @@ test("evaluateProposalBody rejects a new rule when target group status is missin
     "new",
     "",
     "## Category",
-    "industry",
+    "business",
     "",
     "## Target Group",
     "3",
@@ -139,18 +139,18 @@ test("parseCategory accepts template comments before the slug", () => {
     "",
     "## Category",
     "",
-    "<!-- model-releases / research / industry / policy / tools-oss -->",
+    "<!-- releases / research / business / policy -->",
     "<!-- Informational; the target rule keeps its category. -->",
     "",
-    "model-releases",
+    "releases",
     "",
     "## Target Rule",
     "",
     "<!-- Existing rule id to replace. Format: group-item (e.g., 3-1). -->",
     "1-1",
   ].join("\n");
-  assert.equal(parseCategory(body), "model-releases");
-  assert.equal(parseCategory("## Category\n\nindustry\n"), "industry");
+  assert.equal(parseCategory(body), "releases");
+  assert.equal(parseCategory("## Category\n\nbusiness\n"), "business");
   assert.equal(parseCategory("## Category\n\n<!-- only a comment -->\n"), null);
   assert.equal(parseCategory("## Category\n\nnot-a-slug\n"), null);
   assert.equal(parseCategory("no section"), null);
@@ -186,7 +186,7 @@ test("loadActiveRules returns groups and items", () => {
   assert.equal(items.length, 2);
   assert.equal(skipped.length, 0);
   assert.equal(groups[0].id, "1-0");
-  assert.equal(groups[0].name, "Model Releases");
+  assert.equal(groups[0].name, "Releases");
   assert.equal(items[0].id, "1-1");
   assert.equal(items[0].group, "1");
   fs.rmSync(dir, { recursive: true, force: true });
@@ -197,8 +197,8 @@ test("loadActiveItems maps items with group category", () => {
   const items = loadActiveItems(dir);
   assert.equal(items.length, 2);
   assert.equal(items[0].id, "1-1");
-  assert.equal(items[0].category, "model-releases");
-  assert.equal(items[0].groupName, "Model Releases");
+  assert.equal(items[0].category, "releases");
+  assert.equal(items[0].groupName, "Releases");
   fs.rmSync(dir, { recursive: true, force: true });
 });
 
@@ -207,7 +207,7 @@ test("loadActiveRules drops items whose parent group is not active", () => {
   // Revoke group 3; its child 3-1 must not enter items even though still active.
   fs.writeFileSync(
     path.join(dir, "3-0.md"),
-    ["---", "id: 3-0", "type: group", "status: revoked", "source: seed", "category: industry", "name: Industry", "effective_at: 2026-09-14", "amended_at: null", "version: 2", "revoked_at: 2026-09-25", "revoked_reason: group retired", "---", "", "Industry group."].join("\n"),
+    ["---", "id: 3-0", "type: group", "status: revoked", "source: seed", "evidence_class: record", "category: business", "name: Business", "effective_at: 2026-09-14", "amended_at: null", "version: 2", "revoked_at: 2026-09-25", "revoked_reason: group retired", "---", "", "Business group."].join("\n"),
   );
   const { groups, items, skipped } = loadActiveRules(dir);
   assert.equal(groups.length, 1);
@@ -225,7 +225,7 @@ test("loadActiveRules drops items with a missing parent group", () => {
   const dir = tmpRules();
   fs.writeFileSync(
     path.join(dir, "4-1.md"),
-    ["---", "id: 4-1", "type: item", "group: 4", "status: active", "source: community", "category: industry", "effective_at: 2026-09-14", "amended_at: null", "version: 1", "---", "", "Orphan item without group."].join("\n"),
+    ["---", "id: 4-1", "type: item", "group: 4", "status: active", "source: community", "evidence_class: record", "category: business", "effective_at: 2026-09-14", "amended_at: null", "version: 1", "---", "", "Orphan item without group."].join("\n"),
   );
   const { items, skipped } = loadActiveRules(dir);
   assert.ok(!items.some((i) => i.id === "4-1"));
@@ -238,7 +238,7 @@ test("findRuleFile loads rule by x-y id", () => {
   const hit = findRuleFile(dir, "3-1");
   assert.ok(hit);
   assert.equal(hit.path, "rules/3-1.md");
-  assert.equal(hit.category, "industry");
+  assert.equal(hit.category, "business");
   assert.equal(hit.type, "item");
   fs.rmSync(dir, { recursive: true, force: true });
 });
@@ -248,7 +248,7 @@ test("buildRuleFile item has type/version/group", () => {
     id: "1-2",
     type: "item",
     group: "1",
-    category: "model-releases",
+    category: "releases",
     text: "Include new model launches.",
     version: 1,
   });
@@ -296,7 +296,7 @@ test("buildRuleFile preserves effectiveAt and writes revokedReason", () => {
     id: "1-1",
     type: "item",
     group: "1",
-    category: "model-releases",
+    category: "releases",
     text: "Include official model launches.",
     status: "active",
     source: "seed",
@@ -315,8 +315,8 @@ test("buildRuleFile preserves effectiveAt and writes revokedReason", () => {
     id: "3-1",
     type: "item",
     group: "3",
-    category: "industry",
-    text: "Industry business events.",
+    category: "business",
+    text: "Business events.",
     status: "revoked",
     source: "seed",
     version: 2,
@@ -329,17 +329,17 @@ test("buildRuleFile preserves effectiveAt and writes revokedReason", () => {
   assert.equal(r.data.revoked_at, "2026-09-23");
   assert.equal(r.data.revoked_reason, "Superseded by 3-2 second line");
   // original rule text kept; justification lives in frontmatter
-  assert.match(r.body, /Industry business events/);
+  assert.match(r.body, /Business events/);
   assert.doesNotMatch(r.body, /Superseded by/);
 });
 
 test("buildRuleFile preserves an executable gate in Rule Text and never invents legacy evidence metadata", () => {
-  const text = "Include official model launches.\n\n### Executable gate\n\n```json\n{\"all\":[\"new_model_release\"]}\n```";
+  const text = "Include official model launches.\n\n### Executable gate\n\n```json\n{\"all\":[\"substantive_ai_release\"]}\n```";
   const md = buildRuleFile({
     id: "1-1",
     type: "item",
     group: "1",
-    category: "model-releases",
+    category: "releases",
     text,
     status: "active",
     source: "seed",
@@ -357,7 +357,7 @@ test("buildRuleFile defaults effective_at to today when omitted", () => {
     id: "1-2",
     type: "item",
     group: "1",
-    category: "model-releases",
+    category: "releases",
     text: "Include new model launches.",
   });
   const { data } = parseFrontmatter(md);
@@ -372,7 +372,7 @@ test("buildRuleFile quotes frontmatter values that contain YAML specials", () =>
     id: "1-1",
     type: "item",
     group: "1",
-    category: "model-releases",
+    category: "releases",
     text: "Include official model launches.",
     status: "revoked",
     source: "seed",

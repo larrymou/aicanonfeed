@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "enabled": false,
+  "compliance": {
+    "status": "pending_review",
+    "displayMode": "disabled",
+    "reviewedAt": null,
+    "reviewedBy": null,
+    "terms": [
+      "X Developer Agreement",
+      "X Developer Guidelines and Display Requirements"
+    ],
+    "notes": "Live X ingestion stays disabled until a maintainer records a review of the current X terms and selects a permitted display mode. Keep displayMode=excerpt (short permitted excerpt plus permanent link) or full only when the reviewed terms allow it."
+  },
+  "api": {
+    "baseUrl": "https://api.x.com/2",
+    "timeoutMs": 15000,
+    "maxCandidatesPerRun": 10
+  },
+  "budget": {
+    "maxAccounts": 30,
+    "maxReturnedPostsPerMonth": 3000,
+    "maxReturnedPostsPerDay": 120,
+    "pricePerPostUsd": 0.005,
+    "consoleHardLimitUsd": 25
+  },
+  "display": {
+    "excerptMaxChars": 280
+  }
+}

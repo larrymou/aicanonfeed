@@ -12,32 +12,30 @@ new
 
 ## Category
 
-<!-- One of: model-releases / research / industry / policy / tools-oss -->
+<!-- One of: releases / research / business / policy -->
 
-model-releases
+releases
 
 ## Target Group
 
-<!-- Existing group number, e.g. 3. The category must match that group. -->
+<!-- Existing record group number, e.g. 1. The category must match that group. Dispatch rules are not proposed through Issues. -->
 
 ## Rule Text
 
 <!-- Full English rule. State when to include, what is excluded, and do not claim
 conditions that the declared readings cannot observe. At least 20 characters. -->
 <!--
-Declared reading ids for content catalog v1:
-  specific_ai_model_named
-  new_model_release
-  official_owner_release_source
-  new_ai_research_result
-  original_research_artifact_link
-  ai_industry_business_event
-  industry_event_evidence_link
-  ai_government_policy_action
-  policy_action_source_link
-  open_source_ai_tool_release
-  official_tool_source_link
-  repo_link (host-computed true when URL has a code-repository shape)
+Declared record reading ids for content catalog v2 (dispatch readings are not accepted in record proposals):
+  substantive_ai_release
+  maker_release_source
+  new_ai_research_contribution
+  original_research_artifact
+  ai_business_event
+  first_party_business_source
+  substantive_approved_news_report
+  approved_news_source (host-computed from the public approvedMedia allowlist)
+  ai_public_power_action
+  official_policy_action_source
 Questions and supported RSS fields: lib/content-catalog.mjs.
 Replace the placeholder below. Keep the gate as the final subsection.
 All listed `all` readings must be true; at least one `any` branch must have

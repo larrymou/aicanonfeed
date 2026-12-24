@@ -1,21 +1,30 @@
 # Contributing
 
-This is an experimental reference deployment. Maintainers wrote the five
-initial content rules and the meta-rules as a starting constitution; no outside
-community has ratified them yet. Proposals are public, and all product surfaces
-(rule prose, gates, Issues, bot comments and Pages) are English.
+This is an experimental reference deployment. Maintainers wrote the Charter v2
+rules (four record rules and one separate dispatch rule) and the meta-rules as
+a starting constitution; no outside community has ratified them yet. Proposals
+are public, and all product surfaces (rule prose, gates, Issues, bot comments
+and Pages) are English.
 
 ## Propose a rule
 
 Use **New**, **Amend**, or **Revoke** in `.github/ISSUE_TEMPLATE/`.
 
-- **New:** `## Target Group` is an existing group number (`1`–`5`). It adds an
-  item rule to that group. Creating new categories/groups is not supported yet.
-- **Amend:** `## Target Rule` is an existing id such as `1-1`; provide the
-  complete replacement Rule Text, including a final executable gate.
+- **New:** `## Target Group` is an existing record group number (`1`–`4`) and
+  `## Category` is that group's desk (`releases`, `research`, `business` or
+  `policy`). It adds an item rule to that record desk. Creating new groups or
+  categories is not supported yet. Group `5` is the separate dispatch class,
+  not a fifth desk; new dispatch rules are maintainer-only and proposals
+  targeting group `5` are rejected.
+- **Amend:** `## Target Rule` is an existing record rule id such as `1-1`;
+  provide the matching desk and the complete replacement Rule Text, including
+  a final executable gate. Amendments targeting a dispatch rule are rejected
+  as maintainer-only.
 - **Revoke:** `## Target Rule` is an existing id; provide a public justification
   of at least 20 meaningful characters. The original prose stays in history as
-  `revoked_reason`.
+  `revoked_reason`. Revocation is allowed for record rules and for dispatch
+  rule `5-1`. Leave Category blank when revoking a dispatch rule; it has no
+  desk.
 
 Rule IDs are `<group>-<item>`; `1-0` is the group definition and `1-1` its first
 item. New item numbers are not reused. Groups may be amended or revoked; `new`
@@ -25,14 +34,25 @@ pre-review, vote and settlement path.
 ### Executable gate required for new and amended rules
 
 End Rule Text with `### Executable gate` containing one JSON block using only
-declared readings from `lib/content-catalog.mjs`:
+declared record readings from `lib/content-catalog.mjs`:
 
 ```json
 {
-  "all": ["specific_ai_model_named", "new_model_release", "official_owner_release_source"],
-  "any": [["repo_link"], ["official_tool_source_link"]]
+  "all": ["ai_business_event"],
+  "any": [
+    ["first_party_business_source"],
+    ["substantive_approved_news_report", "approved_news_source"]
+  ]
 }
 ```
+
+This example is the shape of the Business gate `3-1`: the event reading is
+required, then either the first-party source reading or the approved-news
+report reading with the host allowlist fact. Other examples are in `rules/`.
+The dispatch vocabulary (`concrete_firsthand_ai_information`,
+`dispatch_eligible_account`, `dispatch_top_level_original`) is not available to
+community record proposals. A reading from the wrong evidence class, an
+undeclared id or a cross-class combination fails compilation.
 
 Use `all` (AND), `any` (OR of branches), or both. Empty conditions, duplicate
 readings/keys, unknown keys, undeclared ids, malformed JSON and trailing
@@ -40,7 +60,23 @@ sections are rejected before a model call. Revoke needs no gate. Keep the prose
 meaning consistent with the machine gate: CanonProof enforces the boolean
 combination but cannot verify that your prose means what its chosen readings
 measure. Adding a genuinely new semantic reading requires maintainer code
-review; proposals can recombine the existing vocabulary.
+review; proposals can recombine the existing record vocabulary only.
+
+The nine record semantic readings are `substantive_ai_release`,
+`maker_release_source`, `new_ai_research_contribution`,
+`original_research_artifact`, `ai_business_event`,
+`first_party_business_source`, `substantive_approved_news_report`,
+`ai_public_power_action` and `official_policy_action_source`; the host-checked
+record fact is `approved_news_source`. Definitions and exclusions are operative
+only in `lib/content-catalog.mjs`, not in proposals. The approved-media list
+itself is maintainer-reviewed configuration, not something a rule proposal can
+edit.
+
+When several record gates concretely pass and no gate is unresolved, the
+public precedence is **Research → Releases → Business → Policy**. Contributors
+should still write a gate for the intended desk; precedence resolves overlap
+rather than ranking items. An `unknown` reading keeps the item retryable even
+when another gate tentatively passes.
 
 Item Rule Text is limited to `RULE_MAX_CHARS` (1500 characters including
 whitespace and gate); group definitions have a lower limit. Rule prose excluding
@@ -91,9 +127,11 @@ matter.
 - Auto-merge requires at least 200 stars; below that a maintainer must merge a
   ratified bot PR. `do-not-merge` blocks it.
 
-Vote thresholds, founder bootstrap, quotas and category mechanics remain code
-constants changed only by maintainers; there is no mature community control
-over these parameters yet. Public `decisions/` files include per-account vote
+Vote thresholds, founder bootstrap, quotas, reserved dispatch governance and
+desk mechanics remain code constants changed only by maintainers; there is no
+mature community control over these parameters yet. The approved-media list,
+X account registry, X compliance/display/budget settings and semantic reading
+catalog are likewise maintained in reviewed code/configuration. Public `decisions/` files include per-account vote
 detail and are not secret ballots. GitHub ToS, sockpuppetry and reputation
 sybil resistance are unresolved.
 

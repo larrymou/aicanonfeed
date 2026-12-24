@@ -5,9 +5,11 @@
  * Usage:
  *   node scripts/verify-decisions.mjs [--json] [file-or-directory ...]
  *
- * With no paths, scans decisions/content-reviews/ and pre-review-* files in
- * decisions/rule-reviews/. Legacy records without a CanonProof judgment are
- * reported as legacy-skipped, never counted as verified.
+ * With no paths, scans decisions/content-reviews/ (records),
+ * decisions/dispatch-reviews/ (signed dispatches), and pre-review-* files in
+ * decisions/rule-reviews/. Records without a CanonProof judgment, and records
+ * archived under the superseded Charter v1 rulebook, are reported as
+ * legacy-skipped, never counted as verified.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -73,8 +75,10 @@ function main() {
   const files = [];
   if (defaultScan) {
     const contentDir = path.join(process.cwd(), "decisions", "content-reviews");
+    const dispatchDir = path.join(process.cwd(), "decisions", "dispatch-reviews");
     const ruleReviewsDir = path.join(process.cwd(), "decisions", "rule-reviews");
     if (fs.existsSync(contentDir)) files.push(...listJsonFiles(contentDir));
+    if (fs.existsSync(dispatchDir)) files.push(...listJsonFiles(dispatchDir));
     if (fs.existsSync(ruleReviewsDir)) {
       files.push(
         ...listJsonFiles(ruleReviewsDir).filter((file) => path.basename(file).startsWith("pre-review-")),
@@ -126,7 +130,7 @@ function main() {
     integrityNote:
       "Canonical digests establish record integrity and internal consistency, not that a remote model actually produced the recorded output or that its reading is true. With the checked-out approved rules, verification also binds each new record to their compiled rulebook/schema/plan/profile and displayed fields. This is not a signature or trusted timestamp: rewrite access can forge a self-consistent ledger.",
     archivedNote:
-      "archived = self-contained GateRecord verified and bound to current compiled rules (included content decisions and final governance pre-review pass/reject); compact = internally checked summary only (negative content outcomes and retryable/unknown outcomes); legacy = pre-CanonProof record, not verified here",
+      "archived = self-contained GateRecord verified and bound to current compiled rules (included record decisions, included signed dispatches, and final governance pre-review pass/reject); compact = internally checked summary only (negative or unknown content/dispatch outcomes and retryable outcomes); legacy = pre-CanonProof or superseded Charter v1 record, not verified here",
     failures,
   };
   if (json) {

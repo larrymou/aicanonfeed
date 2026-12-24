@@ -15,6 +15,7 @@ import { researchAdmission, researchCandidateCap, countsAsResearch } from "../li
 import { commitPaths } from "../lib/git-commit.mjs";
 import { createContentAdjudicator } from "../lib/canonproof/content-adjudicator.mjs";
 import { buildContentReviewRecord } from "../lib/content-record.mjs";
+import { ingestXDispatches } from "../lib/x-ingest.mjs";
 
 const ROOT = process.cwd();
 const contentDir = path.join(ROOT, "decisions", "content-reviews");
@@ -673,6 +674,29 @@ async function main() {
   }
   persistRunAudit();
 
+  // Dispatch ingestion is independent of the RSS/record outcome. It keeps its
+  // own ledger, budget, cursor, and failure status; any X failure is recorded
+  // here without changing record decisions or preventing the RSS edition.
+  let xAudit;
+  if (timeLeftMs() < 60_000) {
+    xAudit = { status: "x_deferred_deadline" };
+  } else {
+    try {
+      xAudit = await ingestXDispatches({
+        root: ROOT,
+        adjudicator,
+        env: process.env,
+        runId,
+      });
+    } catch (err) {
+      xAudit = {
+        status: "x_error",
+        error: String(err?.message || err).slice(0, 300),
+      };
+    }
+  }
+  log(`dispatches status=${xAudit.status} candidates=${xAudit.candidates ?? 0} included=${xAudit.included ?? 0}`);
+
   const runSummary = {
     runId,
     ranAt: decidedAt,
@@ -709,6 +733,7 @@ async function main() {
     modelReviewedCount: runAudit.modelReviewedCount,
     deferredByDeadline,
     deferredByResearchShare,
+    dispatches: xAudit,
     modelReviewed: runAudit.modelReviewedCount,
     notReviewed: dropped,
     // notReviewed vs decided: items in notReviewed never entered a Gate;

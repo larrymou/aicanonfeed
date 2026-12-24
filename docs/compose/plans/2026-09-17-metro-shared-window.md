@@ -1,3 +1,5 @@
+> **Historical design record — not the current runtime contract.** This document describes the earlier pre-Charter-v2 desk taxonomy/UI. The current implementation (effective 2026-12-24) uses two evidence classes (`record` and `dispatch`) and only four record desks: Releases, Research, Business, Policy. See the repository README and `rules/` for current behavior.
+
 # Metro Shared-Window UI Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use compose:subagent (recommended) or compose:execute to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.

@@ -3,13 +3,13 @@
     {
       "name": "OpenAI Blog",
       "url": "https://www.openai.com/blog/rss.xml",
-      "category": "model-releases",
+      "category": "releases",
       "maxPerRun": 8
     },
     {
       "name": "Google DeepMind Blog",
       "url": "https://deepmind.google/blog/rss.xml",
-      "category": "model-releases",
+      "category": "releases",
       "maxPerRun": 8
     },
     {
@@ -27,25 +27,25 @@
     {
       "name": "TechCrunch AI",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "category": "industry",
+      "category": "business",
       "maxPerRun": 8
     },
     {
       "name": "The Verge AI",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "category": "industry",
+      "category": "business",
       "maxPerRun": 6
     },
     {
       "name": "Ars Technica AI",
       "url": "https://arstechnica.com/ai/feed/",
-      "category": "industry",
+      "category": "business",
       "maxPerRun": 6
     },
     {
       "name": "Wired AI",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "category": "industry",
+      "category": "business",
       "maxPerRun": 4
     },
     {
@@ -57,25 +57,25 @@
     {
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/",
-      "category": "industry",
+      "category": "business",
       "maxPerRun": 5
     },
     {
       "name": "AWS Machine Learning Blog",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "category": "tools-oss",
+      "category": "releases",
       "maxPerRun": 4
     },
     {
       "name": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
-      "category": "industry",
+      "category": "business",
       "maxPerRun": 4
     },
     {
       "name": "Techmeme",
       "url": "https://www.techmeme.com/feed.xml",
-      "category": "industry",
+      "category": "business",
       "maxPerRun": 5
     },
     {
@@ -87,19 +87,19 @@
     {
       "name": "r/LocalLLaMA new",
       "url": "https://www.reddit.com/r/LocalLLaMA/new.rss",
-      "category": "tools-oss",
+      "category": "releases",
       "maxPerRun": 3
     },
     {
       "name": "Ollama releases",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "category": "tools-oss",
+      "category": "releases",
       "maxPerRun": 2
     },
     {
       "name": "vLLM releases",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
-      "category": "tools-oss",
+      "category": "releases",
       "maxPerRun": 2
     }
   ]

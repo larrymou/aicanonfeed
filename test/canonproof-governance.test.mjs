@@ -357,19 +357,19 @@ test("the governance adapter uses the real pinned transport and remains offline 
 });
 
 test("new and amended executable rules are accepted by deterministic pre-review and compile from disk", () => {
-  const prose = "Include an item only when a named model is newly released by its owner on an official page.";
+  const prose = "Include a substantive AI release only when the maker publishes the release artifact.";
   const gate = formatExecutableGate({
-    all: ["specific_ai_model_named", "new_model_release", "official_owner_release_source"],
+    all: ["substantive_ai_release", "maker_release_source"],
   });
   const newBody = [
-    "## Proposal Type", "new", "## Category", "model-releases", "## Target Group", "1",
+    "## Proposal Type", "new", "## Category", "releases", "## Target Group", "1",
     "## Rule Text", prose, gate,
   ].join("\n");
   const checked = evaluateProposalBody(newBody, { rulesDir: path.join(ROOT, "rules") });
   assert.equal(checked.ok, true, checked.reason);
   assert.equal(checked.fields.proposalType, "new");
   assert.deepEqual(checked.fields.executableGate.all, [
-    "specific_ai_model_named", "new_model_release", "official_owner_release_source",
+    "substantive_ai_release", "maker_release_source",
   ]);
   // Comments are stripped; a filled template containing only the placeholder fails.
   const template = fs.readFileSync(path.join(ROOT, ".github", "ISSUE_TEMPLATE", "rule-proposal-new.md"), "utf8");
@@ -377,27 +377,27 @@ test("new and amended executable rules are accepted by deterministic pre-review 
   assert.equal(unfilled.ok, false);
 
   const amendBody = [
-    "## Proposal Type", "amend", "## Category", "tools-oss", "## Target Rule", "5-1",
+    "## Proposal Type", "amend", "## Category", "releases", "## Target Rule", "1-1",
     "## Rule Text", prose, gate,
   ].join("\n");
   const amend = evaluateProposalBody(amendBody, { rulesDir: path.join(ROOT, "rules") });
   assert.equal(amend.ok, true, amend.reason);
-  assert.equal(amend.fields.targetRuleId, "5-1");
+  assert.equal(amend.fields.targetRuleId, "1-1");
 
   const missingGate = evaluateProposalBody(
-    "## Proposal Type\namend\n## Category\nmodel-releases\n## Target Rule\n1-1\n## Rule Text\n" + prose,
+    "## Proposal Type\namend\n## Category\nreleases\n## Target Rule\n1-1\n## Rule Text\n" + prose,
     { rulesDir: path.join(ROOT, "rules") },
   );
   assert.equal(missingGate.code, "missing_executable_gate");
   const unknownReading = evaluateProposalBody(
-    `## Proposal Type\namend\n## Category\nmodel-releases\n## Target Rule\n1-1\n## Rule Text\n${prose}\n\n${formatExecutableGate({ all: ["made_up_reading"] })}`,
+    `## Proposal Type\namend\n## Category\nreleases\n## Target Rule\n1-1\n## Rule Text\n${prose}\n\n${formatExecutableGate({ all: ["made_up_reading"] })}`,
     { rulesDir: path.join(ROOT, "rules") },
   );
   assert.equal(unknownReading.code, "unknown_token");
   assert.deepEqual(unknownReading.matchedMetaRules, ["M1"]);
 
   const provisional = buildRuleFile({
-    id: "1-2", group: "1", category: "model-releases", status: "active",
+    id: "1-2", group: "1", category: "releases", status: "active",
     source: "community", text: `${prose}\n\n${gate}`,
   });
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "aicanonfeed-rules-"));
@@ -410,12 +410,15 @@ test("new and amended executable rules are accepted by deterministic pre-review 
     assert.equal(frontmatterId(provisional), "1-2");
     assert.ok(loaded.items.find((item) => item.id === "1-2").body.includes("### Executable gate"));
     const { items } = loadActiveRules(path.join(ROOT, "rules"));
-    // A compiled rulebook with the extra item proves authoring is not id-gated.
+    // A compiled record rulebook with the extra item proves authoring is not id-gated.
     const compiled = compileContentRulebook({
-      items: [...items, loaded.items.find((item) => item.id === "1-2")],
+      items: [
+        ...items.filter((item) => item.evidenceClass === "record"),
+        loaded.items.find((item) => item.id === "1-2"),
+      ],
       samplesPerJudge: 1,
     });
-    assert.equal(compiled.rulebook.gates.length, 6);
+    assert.equal(compiled.rulebook.gates.length, 5);
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }

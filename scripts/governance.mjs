@@ -1176,6 +1176,9 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
               } else if (groupDef.type !== "group" || groupDef.status !== "active") {
                 guardError = `Target group ${targetGroup} is not active (status ${groupDef.status || "missing"})`;
               outcome = "rejected_by_guard";
+            } else if (groupDef.evidenceClass !== "record" || !isCategory(groupDef.category)) {
+              guardError = `Target group ${targetGroup} is not a record desk; dispatch rules require a maintainer code change`;
+              outcome = "rejected_by_guard";
             } else if (
               category &&
               groupDef.category &&
@@ -1379,6 +1382,9 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
               } else if (existing.status !== "active") {
                 guardError = `Target rule ${targetRuleId} is not active (status ${existing.status || "missing"})`;
                 outcome = "rejected_by_guard";
+              } else if (pType !== "revoke" && existing.evidenceClass !== "record") {
+                guardError = `Target rule ${targetRuleId} is a dispatch rule; amending it requires a maintainer code change`;
+                outcome = "rejected_by_guard";
               } else if (
                 existing.type !== "group" &&
                 (!parentGroup || parentGroup.type !== "group" || parentGroup.status !== "active")
@@ -1428,6 +1434,7 @@ async function settlePhase({ stars, stageInfo, reservedIds, rulesFresh = true })
                   type: existing.type,
                   group: existing.group || targetRuleId.split("-")[0],
                   category: ruleCategory,
+                  evidenceClass: existing.evidenceClass || existing.data?.evidence_class || "record",
                   name: existing.data?.name || null,
                   source: existing.data?.source || "community",
                   version: (Number(existing.data?.version) || 1) + 1,

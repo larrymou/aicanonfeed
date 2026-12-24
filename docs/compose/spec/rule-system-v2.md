@@ -6,6 +6,8 @@ branch: main
 commits: 588bd22..HEAD
 ---
 
+> **Historical design record — not the current runtime contract.** This document describes the earlier pre-Charter-v2 desk taxonomy/UI. The current implementation (effective 2026-12-24) uses two evidence classes (`record` and `dispatch`) and only four record desks: Releases, Research, Business, Policy. See the repository README and `rules/` for current behavior.
+
 # Rule System V2 — Group + Item
 
 ## Report
