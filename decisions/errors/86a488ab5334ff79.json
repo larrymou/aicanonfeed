@@ -1,0 +1,227 @@
+{
+  "runId": "run-1798070544597-gbqxru",
+  "urlHash": "86a488ab5334ff79",
+  "url": "https://www.techmeme.com/261223/p33#a261223p33",
+  "sourceName": "Techmeme",
+  "title": "The Ukrainian Embassy says it wasn't told of Starlink misuse before SpaceX imposed limits, and understands the US contract covers \"low-speed aerial platforms\" (Caleigh Keating/CNBC)",
+  "summary": "Caleigh Keating / CNBC: The Ukrainian Embassy says it wasn't told of Starlink misuse before SpaceX imposed limits, and understands the US contract covers “low-speed aerial platforms” — SpaceX said Wednesday that it throttled Starlink service in Ukraine after it learned in mid-Oct",
+  "pubDate": "2026-12-23T23:00:45.000Z",
+  "decidedAt": "2026-12-24T00:02:35.394Z",
+  "include": false,
+  "error": true,
+  "gateStatus": "unknown",
+  "categoryId": null,
+  "matchedRuleId": null,
+  "reason": "Gate unknown: 3-1 unknown (reasons: insufficient_valid_readings).",
+  "evidenceStatus": "needs_verification",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "link"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Caleigh Keating / CNBC: The Ukrainian Embassy says it wasn't told of Starlink misuse before SpaceX imposed limits, and understands the US contract covers “low-speed aerial platforms” — SpaceX said Wednesday that it throttled Starlink service in Ukraine after it learned in mid-Oct",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261223/p33#a261223p33",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-23T23:00:45.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "42a681c5d32a",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 2,
+  "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+  "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+  "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+  "samplesPerJudge": 1,
+  "retryAttempts": {
+    "attempt": 1,
+    "maxAttempts": 3
+  },
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 2,
+    "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
+    "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
+    "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+    "evidenceDigest": "sha256:a3ebcb9130977d7c92d2f344128b8c62aecbc2268aad2d2df63f1365cd2642a6",
+    "status": "unknown",
+    "activeRuleCount": 5,
+    "matchedRuleId": null,
+    "matchedRuleDigest": null,
+    "matchedRecordDigest": null,
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "1",
+        "categoryId": "model-releases",
+        "status": "fail",
+        "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
+        "caseDigest": "sha256:aa53f9e684af4169d07d8b8003704e473701986e160f2491ec1bdc2351d87dcb",
+        "evidenceDigest": "sha256:a3ebcb9130977d7c92d2f344128b8c62aecbc2268aad2d2df63f1365cd2642a6",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "specific_ai_model_named",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "new_model_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_owner_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "1",
+        "categoryId": "research",
+        "status": "fail",
+        "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
+        "caseDigest": "sha256:befc6c6215181a92018b963e8e6fe58b5aeb4da4cd97c4260f5e3c6137706fc3",
+        "evidenceDigest": "sha256:a3ebcb9130977d7c92d2f344128b8c62aecbc2268aad2d2df63f1365cd2642a6",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_result",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "1",
+        "categoryId": "industry",
+        "status": "unknown",
+        "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
+        "caseDigest": "sha256:5b6425cfc5eeb0bfe05cc3116a1df26aa94a6ad237c7e4b9d46f8752139492b3",
+        "evidenceDigest": "sha256:a3ebcb9130977d7c92d2f344128b8c62aecbc2268aad2d2df63f1365cd2642a6",
+        "missing": [],
+        "unresolved": [
+          "industry_event_evidence_link"
+        ],
+        "resolutions": [
+          {
+            "tokenId": "ai_industry_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "industry_event_evidence_link",
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
+            "abstentions": 0,
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "1",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
+        "caseDigest": "sha256:1cad548b628a36ad70d195374cd7c727a0f3405d25a32ff20fed4b92d46f670f",
+        "evidenceDigest": "sha256:a3ebcb9130977d7c92d2f344128b8c62aecbc2268aad2d2df63f1365cd2642a6",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_government_policy_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "policy_action_source_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "5-1",
+        "ruleVersion": "1",
+        "categoryId": "tools-oss",
+        "status": "fail",
+        "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
+        "caseDigest": "sha256:f8c32f51fda05de7035c8e9e9d41f5b3933372b0cae843b0ed9a9f2034532111",
+        "evidenceDigest": "sha256:a3ebcb9130977d7c92d2f344128b8c62aecbc2268aad2d2df63f1365cd2642a6",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "open_source_ai_tool_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_tool_source_link",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  }
+}

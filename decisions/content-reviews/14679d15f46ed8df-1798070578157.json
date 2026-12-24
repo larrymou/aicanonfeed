@@ -1,33 +1,34 @@
 {
-  "runId": "run-1798051809276-1q65tx",
-  "urlHash": "d750636f42c297e1",
-  "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-  "sourceName": "TechCrunch AI",
-  "title": "Another AI employee leaves Google over frontier pacing concerns",
-  "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-  "pubDate": "2026-12-21T18:13:37.000Z",
-  "decidedAt": "2026-12-23T18:50:15.837Z",
+  "runId": "run-1798070544597-gbqxru",
+  "urlHash": "14679d15f46ed8df",
+  "url": "https://runbeyondreality.com/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Ono-Sendai Model 7",
+  "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 10 # Comments: 2",
+  "pubDate": "2026-12-23T23:06:06.000Z",
+  "decidedAt": "2026-12-24T00:02:35.394Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail, 5-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
-    "summary",
-    "linkHost"
+    "link",
+    "linkHost",
+    "summary"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-    "summaryChars": 229,
+    "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 10 # Comments: 2",
+    "summaryChars": 127,
     "summarySource": "summary",
-    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "linkHost": "techcrunch.com",
-    "pubDate": "2026-12-21T18:13:37.000Z",
-    "sourceName": "TechCrunch AI",
+    "link": "https://runbeyondreality.com/",
+    "linkHost": "runbeyondreality.com",
+    "pubDate": "2026-12-23T23:06:06.000Z",
+    "sourceName": "Hacker News Front Page",
     "notObserved": [
       "page_content",
       "page_author",
@@ -45,10 +46,6 @@
   "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -56,8 +53,8 @@
     "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
     "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
     "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
-    "evidenceDigest": "sha256:c060b2fcfbdd14e49892de62e0613619c72519a5f2f11be174ffa0d7ff854e0e",
-    "status": "unknown",
+    "evidenceDigest": "sha256:ab9e51891680ffce17e84dd07139567375d970b8861933dce2ccfb5c8256a98b",
+    "status": "no_matching_rule",
     "activeRuleCount": 5,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -67,19 +64,17 @@
         "ruleId": "1-1",
         "ruleVersion": "1",
         "categoryId": "model-releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:0957fa9a4185d66de3cbe89f63f34ac6542931fce2794c0844af526cee306f9c",
-        "evidenceDigest": "sha256:c060b2fcfbdd14e49892de62e0613619c72519a5f2f11be174ffa0d7ff854e0e",
+        "caseDigest": "sha256:be4f146916298f2023c6327de1ba0eb204e8cf1e2b902ec8d75729ea30b41ec0",
+        "evidenceDigest": "sha256:ab9e51891680ffce17e84dd07139567375d970b8861933dce2ccfb5c8256a98b",
         "missing": [],
-        "unresolved": [
-          "official_owner_release_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "specific_ai_model_named",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -94,14 +89,11 @@
           },
           {
             "tokenId": "official_owner_release_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -111,8 +103,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:dbb76cfb9e9ed6b9f73b2519b6863b4fb36c8a02e17f0385a6d862dfc6d2d86c",
-        "evidenceDigest": "sha256:c060b2fcfbdd14e49892de62e0613619c72519a5f2f11be174ffa0d7ff854e0e",
+        "caseDigest": "sha256:22e19f1f90ad7cb22d7eb3b0881cfefbbca364a0e83729e0d460cdd8be3ce713",
+        "evidenceDigest": "sha256:ab9e51891680ffce17e84dd07139567375d970b8861933dce2ccfb5c8256a98b",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -140,8 +132,8 @@
         "categoryId": "industry",
         "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:90ccc3394634740506bc91ebb42f06d8892aca14ac8cb23d2d351d214b73b97e",
-        "evidenceDigest": "sha256:c060b2fcfbdd14e49892de62e0613619c72519a5f2f11be174ffa0d7ff854e0e",
+        "caseDigest": "sha256:5b0d53c2bd0e188a7c0621e83968d944386d4ff0ab2885d137f16496bb334841",
+        "evidenceDigest": "sha256:ab9e51891680ffce17e84dd07139567375d970b8861933dce2ccfb5c8256a98b",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -156,7 +148,7 @@
           {
             "tokenId": "industry_event_evidence_link",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -169,8 +161,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:49ef5d8b362a89ee10def56f00367a233655d646fa512e9b3480e450cfaf114c",
-        "evidenceDigest": "sha256:c060b2fcfbdd14e49892de62e0613619c72519a5f2f11be174ffa0d7ff854e0e",
+        "caseDigest": "sha256:42cc465126b7e42c93301a8175c912ad60d0b4d0cfe39313bcbd1c41b317edcb",
+        "evidenceDigest": "sha256:ab9e51891680ffce17e84dd07139567375d970b8861933dce2ccfb5c8256a98b",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -185,7 +177,7 @@
           {
             "tokenId": "policy_action_source_link",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -198,8 +190,8 @@
         "categoryId": "tools-oss",
         "status": "fail",
         "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:3e921cdf9fb5e4e6d2202918bdedb446d64c9ed08803c3d3650051a5da914291",
-        "evidenceDigest": "sha256:c060b2fcfbdd14e49892de62e0613619c72519a5f2f11be174ffa0d7ff854e0e",
+        "caseDigest": "sha256:a955faa781157c959350e49d4c1adc5819edf86bb64db6922173ea26e04e84dd",
+        "evidenceDigest": "sha256:ab9e51891680ffce17e84dd07139567375d970b8861933dce2ccfb5c8256a98b",
         "missing": [],
         "unresolved": [],
         "resolutions": [

@@ -1,18 +1,18 @@
 {
-  "runId": "run-1798051809276-1q65tx",
+  "runId": "run-1798070544597-gbqxru",
   "urlHash": "97f29dd5695c59fe",
   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
   "sourceName": "TechCrunch AI",
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
   "pubDate": "2026-12-23T16:43:29.000Z",
-  "decidedAt": "2026-12-23T18:50:15.837Z",
+  "decidedAt": "2026-12-24T00:02:35.394Z",
   "include": false,
   "error": true,
   "gateStatus": "unknown",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings); tentative pass under 3-1 is not final until all active rules resolve.",
+  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings).",
   "evidenceStatus": "needs_verification",
   "evidenceCitations": [
     "title",
@@ -47,7 +47,7 @@
   "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
   "samplesPerJudge": 1,
   "retryAttempts": {
-    "attempt": 1,
+    "attempt": 2,
     "maxAttempts": 3
   },
   "judgment": {
@@ -70,7 +70,7 @@
         "categoryId": "model-releases",
         "status": "unknown",
         "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:87a0aa26f571b391dc035b3e30167cec337b1c2078c979b41c7dca45587da1d9",
+        "caseDigest": "sha256:8065720a90834a278f815a4e87428493b073e94432df3b7eb1bb30956e12eea7",
         "evidenceDigest": "sha256:203eee1ad796807820e2125fad0e4f9dd214427c2fc6372d894b7eab996115e9",
         "missing": [],
         "unresolved": [
@@ -112,7 +112,7 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:d69ec99b3a0ada3a5a9121481cc9877a65d89a92fada8698266bd1874cf9466d",
+        "caseDigest": "sha256:8999f7dd23f66d94fc158a8a9685789f870b52559a4c221ade972d6443897b22",
         "evidenceDigest": "sha256:203eee1ad796807820e2125fad0e4f9dd214427c2fc6372d894b7eab996115e9",
         "missing": [],
         "unresolved": [],
@@ -139,9 +139,9 @@
         "ruleId": "3-1",
         "ruleVersion": "1",
         "categoryId": "industry",
-        "status": "pass",
+        "status": "fail",
         "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:99777d321150d1c7f667b7174ff03c28df1f11f432e8566185e62e2b1b90b38c",
+        "caseDigest": "sha256:d22f77cf09039bfb38810e1999796046b45891cb570758ab696c7a6ae8b714a5",
         "evidenceDigest": "sha256:203eee1ad796807820e2125fad0e4f9dd214427c2fc6372d894b7eab996115e9",
         "missing": [],
         "unresolved": [],
@@ -149,7 +149,7 @@
           {
             "tokenId": "ai_industry_business_event",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
