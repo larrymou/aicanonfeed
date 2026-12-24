@@ -545,7 +545,8 @@ async function main() {
         .join("\n")
     : `<p class="empty" data-category="all"><strong>Empty window.</strong> Nothing included in the last ${CONTENT_MAX_AGE_DAYS} days. The pipeline runs every 4 hours — check Active rules for what the editor is allowed to pick.</p>`;
 
-  const dispatchesHtml = visibleDispatches.length
+  const showDispatches = visibleDispatches.length > 0;
+  const dispatchesHtml = showDispatches
     ? visibleDispatches
         .map((d) => {
           const href = safeHref(d.url);
@@ -583,11 +584,7 @@ async function main() {
 </article>`;
         })
         .join("\n")
-    : `<p class="empty" id="dispatch-empty"><strong>No visible dispatches.</strong> ${
-        dispatchEdition.hiddenCount > 0
-          ? `${dispatchEdition.hiddenCount} admitted dispatch${dispatchEdition.hiddenCount === 1 ? " already has a canonical record" : "es already have a canonical record"} in this edition.`
-          : "No signed post passed the dispatch rule in the current window."
-      }</p>`;
+    : "";
 
   const rulesHtml = groups
     .sort((a, b) => Number(String(a.id).split("-")[0]) - Number(String(b.id).split("-")[0]))
@@ -1320,7 +1317,7 @@ async function main() {
         <span class="live-label">${esc(dataStatusLabel)}</span>
         <span>Built ${esc(fmtDate(builtAt.toISOString()))} UTC from public files · last ${CONTENT_MAX_AGE_DAYS} days</span>
         <strong>${esc(included.length)}</strong>
-        <span>records · ${esc(visibleDispatches.length)} dispatches</span>
+        <span>records${showDispatches ? ` · ${esc(visibleDispatches.length)} dispatches` : ""}</span>
         <span class="gov" title="Governance stage · approve votes needed to pass (quorum) · GitHub stars">${esc(stageInfo.stage)} · quorum ${esc(stageInfo.quorum)} · ${esc(stars)}★</span>
       </p>
       <div class="contract" role="list" aria-label="Editorial contract">
@@ -1330,7 +1327,7 @@ async function main() {
         <div class="contract-item" role="listitem"><span class="n">04</span><span class="t">Auditable</span><p class="d">Included items link to the rule, model and public record.</p></div>
       </div>
       <nav class="hero-nav" aria-label="Sections">
-        <a href="#dispatches">dispatches</a>
+        ${showDispatches ? '<a href="#dispatches">dispatches</a>' : ""}
         <a href="#latest">records</a>
         <a href="#vote">vote</a>
         <a href="#rules">rules</a>
@@ -1340,7 +1337,7 @@ async function main() {
   </header>
 
   <main class="wrap" id="main">
-    <section class="block dispatches" id="dispatches" aria-label="Latest signed dispatches">
+    ${showDispatches ? `<section class="block dispatches" id="dispatches" aria-label="Latest signed dispatches">
       <div class="block-head">
         <h2 class="block-title">Dispatches · latest signed</h2>
         <p class="block-meta">Separate evidence class · not in the record tabs</p>
@@ -1354,7 +1351,7 @@ async function main() {
       <div id="dispatches-list">
 ${dispatchesHtml}
       </div>
-    </section>
+    </section>` : ""}
 
     <section class="block" id="latest" aria-label="Latest included primary records">
       <div class="block-head">

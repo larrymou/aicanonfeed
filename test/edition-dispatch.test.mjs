@@ -171,3 +171,36 @@ test("edition renders signed Dispatches above Records, record-only desk tabs, an
   assert.match(bad.stderr + bad.stdout, /unknown category tools-oss/);
   assert.equal(fs.readFileSync(path.join(root, "docs", "index.html"), "utf8"), previousHtml, "failed build does not replace the published edition");
 });
+
+test("edition hides the Dispatches section, nav entry and count when no dispatch is visible", (t) => {
+  const { root } = fixture(t);
+  const dir = path.join(root, "decisions", "dispatch-reviews");
+  const hiddenOnly = path.join(dir, "9001-hidden.json");
+  const hiddenBody = fs.readFileSync(hiddenOnly, "utf8");
+
+  // All admitted dispatches are superseded by a displayed record: still no empty block.
+  for (const name of fs.readdirSync(dir)) {
+    if (path.join(dir, name) !== hiddenOnly) fs.unlinkSync(path.join(dir, name));
+  }
+  let run = build(root);
+  assert.equal(run.status, 0, run.stderr + run.stdout);
+  let html = fs.readFileSync(path.join(root, "docs", "index.html"), "utf8");
+  assert.equal(html.includes('id="dispatches"'), false);
+  assert.equal(html.includes('href="#dispatches"'), false);
+  assert.equal(html.includes("No visible dispatches"), false);
+  assert.equal(html.includes("0 dispatches"), false);
+  assert.ok(html.includes("RECORD_SENTINEL"), "Records remain visible");
+  assert.equal(fs.readFileSync(hiddenOnly, "utf8"), hiddenBody, "display suppression never rewrites the ledger");
+
+  // No dispatch ledger at all: no placeholder block or dispatch counter.
+  fs.rmSync(dir, { recursive: true, force: true });
+  run = build(root);
+  assert.equal(run.status, 0, run.stderr + run.stdout);
+  html = fs.readFileSync(path.join(root, "docs", "index.html"), "utf8");
+  assert.equal(html.includes('id="dispatches"'), false);
+  assert.equal(html.includes('href="#dispatches"'), false);
+  assert.equal(html.includes('data-evidence-class="dispatch"'), false);
+  assert.equal(html.includes("No visible dispatches"), false);
+  assert.equal(html.includes("0 dispatches"), false);
+  assert.ok(html.includes("RECORD_SENTINEL"));
+});
