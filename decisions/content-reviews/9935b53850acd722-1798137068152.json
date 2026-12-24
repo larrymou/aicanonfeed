@@ -1,19 +1,21 @@
 {
-  "runId": "run-1798110908314-avf557",
+  "runId": "run-1798136979611-14gxq9",
+  "evidenceClass": "record",
   "urlHash": "9935b53850acd722",
   "url": "https://openai.com/index/voyager",
   "sourceName": "OpenAI Blog",
   "title": "Introducing OpenAI Voyager",
   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
   "pubDate": "2026-12-21T14:00:00.000Z",
-  "decidedAt": "2026-12-24T11:15:17.082Z",
+  "decidedAt": "2026-12-24T18:29:44.828Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 4-1 unknown (reasons: insufficient_valid_readings); tentative pass under 3-1 is not final until all active rules resolve.",
-  "evidenceStatus": "needs_verification",
+  "passingRuleIds": [],
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
@@ -36,47 +38,45 @@
       "official_domain"
     ]
   },
-  "ruleFingerprint": "42a681c5d32a",
+  "ruleFingerprint": "06db1a193872",
   "model": "deepseek-flash",
   "modelVersion": "deepseek-flash",
   "judgmentEngine": "@canon/proof",
   "judgmentEngineVersion": "0.4.0",
-  "judgmentRulebookVersion": 2,
-  "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
-  "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
-  "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+  "judgmentRulebookVersion": 3,
+  "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+  "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+  "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 2,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
-    "rulebookVersion": 2,
-    "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
-    "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
-    "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+    "rulebookVersion": 3,
+    "evidenceClass": "record",
+    "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+    "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+    "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
     "evidenceDigest": "sha256:706449dfafa52fcf3e4e083127e433d355cb19ac72df6a02cae721a11cd7e945",
-    "status": "unknown",
-    "activeRuleCount": 5,
+    "status": "no_matching_rule",
+    "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
     "matchedRecordDigest": null,
+    "passingRuleIds": [],
     "verdicts": [
       {
         "ruleId": "1-1",
-        "ruleVersion": "1",
-        "categoryId": "model-releases",
+        "ruleVersion": "2",
+        "categoryId": "releases",
         "status": "fail",
-        "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:5614c9be2941c7368eaa209c3933b336a17ea9f8a520d35c2c25421c6e464ca7",
+        "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+        "caseDigest": "sha256:952328da2b335cc37cde9baed38c6fba36a3ab964651bb8c5b14b21c74b572fa",
         "evidenceDigest": "sha256:706449dfafa52fcf3e4e083127e433d355cb19ac72df6a02cae721a11cd7e945",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
-            "tokenId": "specific_ai_model_named",
+            "tokenId": "substantive_ai_release",
             "status": "resolved",
             "value": false,
             "concreteReadings": 1,
@@ -84,15 +84,7 @@
             "invalidAttempts": 0
           },
           {
-            "tokenId": "new_model_release",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
-            "abstentions": 0,
-            "invalidAttempts": 0
-          },
-          {
-            "tokenId": "official_owner_release_source",
+            "tokenId": "maker_release_source",
             "status": "resolved",
             "value": true,
             "concreteReadings": 1,
@@ -103,17 +95,17 @@
       },
       {
         "ruleId": "2-1",
-        "ruleVersion": "1",
+        "ruleVersion": "2",
         "categoryId": "research",
         "status": "fail",
-        "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:ee665615748053a3e9a174c4df62a3314ac1d705ba510d11b1e209ac16afac0f",
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "caseDigest": "sha256:a46cf7e6ecd172fd5dbbb605995695b0d1769ad4ec4c7406b52cc8c3b6ba5ecc",
         "evidenceDigest": "sha256:706449dfafa52fcf3e4e083127e433d355cb19ac72df6a02cae721a11cd7e945",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
-            "tokenId": "new_ai_research_result",
+            "tokenId": "new_ai_research_contribution",
             "status": "resolved",
             "value": false,
             "concreteReadings": 1,
@@ -121,7 +113,7 @@
             "invalidAttempts": 0
           },
           {
-            "tokenId": "original_research_artifact_link",
+            "tokenId": "original_research_artifact",
             "status": "resolved",
             "value": false,
             "concreteReadings": 1,
@@ -132,17 +124,25 @@
       },
       {
         "ruleId": "3-1",
-        "ruleVersion": "1",
-        "categoryId": "industry",
-        "status": "pass",
-        "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:cb1ffb04aae1a41cf3d9240ae72f4865a0db316f2a631b6e4b453f82a17da08f",
+        "ruleVersion": "2",
+        "categoryId": "business",
+        "status": "fail",
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "caseDigest": "sha256:8b631b6e34c5957b2195492f38394632b6aa8c2df690ff9b3705c77f6036f121",
         "evidenceDigest": "sha256:706449dfafa52fcf3e4e083127e433d355cb19ac72df6a02cae721a11cd7e945",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
-            "tokenId": "ai_industry_business_event",
+            "tokenId": "ai_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "first_party_business_source",
             "status": "resolved",
             "value": true,
             "concreteReadings": 1,
@@ -150,9 +150,9 @@
             "invalidAttempts": 0
           },
           {
-            "tokenId": "industry_event_evidence_link",
+            "tokenId": "substantive_approved_news_report",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -161,19 +161,19 @@
       },
       {
         "ruleId": "4-1",
-        "ruleVersion": "1",
+        "ruleVersion": "2",
         "categoryId": "policy",
-        "status": "unknown",
-        "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:5f579139bf6c1faa5bcc136d37035fd31510d420a8dbf424b09f81cf931049dc",
+        "status": "fail",
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "caseDigest": "sha256:3c9905d2ed0cd05bd762b9aa85e0e506c0380e9ef5ad2119bf085287f5fbb146",
         "evidenceDigest": "sha256:706449dfafa52fcf3e4e083127e433d355cb19ac72df6a02cae721a11cd7e945",
         "missing": [],
         "unresolved": [
-          "policy_action_source_link"
+          "official_policy_action_source"
         ],
         "resolutions": [
           {
-            "tokenId": "ai_government_policy_action",
+            "tokenId": "ai_public_power_action",
             "status": "resolved",
             "value": false,
             "concreteReadings": 1,
@@ -181,7 +181,7 @@
             "invalidAttempts": 0
           },
           {
-            "tokenId": "policy_action_source_link",
+            "tokenId": "official_policy_action_source",
             "status": "unresolved",
             "reason": "insufficient_valid_readings",
             "concreteReadings": 0,
@@ -190,30 +190,9 @@
             "failures": {
               "ungrounded_citation": 1
             }
-          }
-        ]
-      },
-      {
-        "ruleId": "5-1",
-        "ruleVersion": "1",
-        "categoryId": "tools-oss",
-        "status": "fail",
-        "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:517a9723ff4a37777e43dff93c4a59475cbb91daad6364ce6413dec22160d63b",
-        "evidenceDigest": "sha256:706449dfafa52fcf3e4e083127e433d355cb19ac72df6a02cae721a11cd7e945",
-        "missing": [],
-        "unresolved": [],
-        "resolutions": [
-          {
-            "tokenId": "open_source_ai_tool_release",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
-            "abstentions": 0,
-            "invalidAttempts": 0
           },
           {
-            "tokenId": "official_tool_source_link",
+            "tokenId": "substantive_approved_news_report",
             "status": "resolved",
             "value": false,
             "concreteReadings": 1,

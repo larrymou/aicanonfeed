@@ -1,24 +1,26 @@
 {
-  "runId": "run-1798110908314-avf557",
+  "runId": "run-1798136979611-14gxq9",
+  "evidenceClass": "record",
   "urlHash": "7686e777aa8296aa",
   "url": "https://openai.com/index/next-generation-game-development",
   "sourceName": "OpenAI Blog",
   "title": "The next generation of game development",
   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
   "pubDate": "2026-12-21T05:44:00.000Z",
-  "decidedAt": "2026-12-24T11:15:17.082Z",
+  "decidedAt": "2026-12-24T18:29:44.828Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "passingRuleIds": [],
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
+    "title",
     "summary",
-    "linkHost",
     "link",
-    "title"
+    "linkHost"
   ],
   "observedEvidence": {
     "titlePresent": true,
@@ -36,55 +38,45 @@
       "official_domain"
     ]
   },
-  "ruleFingerprint": "42a681c5d32a",
+  "ruleFingerprint": "06db1a193872",
   "model": "deepseek-flash",
   "modelVersion": "deepseek-flash",
   "judgmentEngine": "@canon/proof",
   "judgmentEngineVersion": "0.4.0",
-  "judgmentRulebookVersion": 2,
-  "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
-  "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
-  "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+  "judgmentRulebookVersion": 3,
+  "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+  "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+  "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
-    "rulebookVersion": 2,
-    "schemaDigest": "sha256:e2f34a3d83606abcb28d752fea1495b9552f0eb637521b74165ce90fe13f0681",
-    "planDigest": "sha256:589f368899427c2a9de9a37e2cfb1b5a6f8211c76964f767bbe4894c4d19e96f",
-    "rulebookDigest": "sha256:9dfef5719b24f70e023604a33cd86be15bf6af0da6cd491265376f1965ac1a5e",
+    "rulebookVersion": 3,
+    "evidenceClass": "record",
+    "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+    "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+    "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
     "evidenceDigest": "sha256:14068fbdb627499261544a483f073fee120583dd194e940f5b73dd1e84a7e273",
-    "status": "unknown",
-    "activeRuleCount": 5,
+    "status": "no_matching_rule",
+    "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
     "matchedRecordDigest": null,
+    "passingRuleIds": [],
     "verdicts": [
       {
         "ruleId": "1-1",
-        "ruleVersion": "1",
-        "categoryId": "model-releases",
+        "ruleVersion": "2",
+        "categoryId": "releases",
         "status": "fail",
-        "ruleDigest": "sha256:74d76f0a52da7c6e866e2eadc3879e77a15d154750528b54dcf37f122ce41ba1",
-        "caseDigest": "sha256:de5ce1af64a22b878f8014e8fee706eb53e63f6bfb18ad3eceeeb07f12a56924",
+        "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+        "caseDigest": "sha256:e5b70006f78dd5da3a40512fe30f4789620820a5ec23185ce73a714a78477e68",
         "evidenceDigest": "sha256:14068fbdb627499261544a483f073fee120583dd194e940f5b73dd1e84a7e273",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
-            "tokenId": "specific_ai_model_named",
-            "status": "resolved",
-            "value": true,
-            "concreteReadings": 1,
-            "abstentions": 0,
-            "invalidAttempts": 0
-          },
-          {
-            "tokenId": "new_model_release",
+            "tokenId": "substantive_ai_release",
             "status": "resolved",
             "value": false,
             "concreteReadings": 1,
@@ -92,7 +84,7 @@
             "invalidAttempts": 0
           },
           {
-            "tokenId": "official_owner_release_source",
+            "tokenId": "maker_release_source",
             "status": "resolved",
             "value": true,
             "concreteReadings": 1,
@@ -103,51 +95,17 @@
       },
       {
         "ruleId": "2-1",
-        "ruleVersion": "1",
+        "ruleVersion": "2",
         "categoryId": "research",
-        "status": "unknown",
-        "ruleDigest": "sha256:6764d8fc604f7d4c5935f640b98d3e6e29e664050866d857d02af35f95966b48",
-        "caseDigest": "sha256:1bc5873ef55c167345a11eddedd673af5c596c4ce86d21f8faed6f98af33b8c1",
-        "evidenceDigest": "sha256:14068fbdb627499261544a483f073fee120583dd194e940f5b73dd1e84a7e273",
-        "missing": [],
-        "unresolved": [
-          "original_research_artifact_link"
-        ],
-        "resolutions": [
-          {
-            "tokenId": "new_ai_research_result",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
-            "abstentions": 0,
-            "invalidAttempts": 0
-          },
-          {
-            "tokenId": "original_research_artifact_link",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
-            "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
-          }
-        ]
-      },
-      {
-        "ruleId": "3-1",
-        "ruleVersion": "1",
-        "categoryId": "industry",
         "status": "fail",
-        "ruleDigest": "sha256:f2495053c49c445ad6c3fdd5e40dcb975f3ee18e984295afb0b54c20b7a2fde5",
-        "caseDigest": "sha256:163a175eceea28b5b68710ae938d69a9d49bf37af7d1d4d438549e46809475a4",
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "caseDigest": "sha256:153e043c530792e221491173c139de48ecc61555fd7e9678e3f3e4ab5ab96237",
         "evidenceDigest": "sha256:14068fbdb627499261544a483f073fee120583dd194e940f5b73dd1e84a7e273",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
-            "tokenId": "ai_industry_business_event",
+            "tokenId": "new_ai_research_contribution",
             "status": "resolved",
             "value": false,
             "concreteReadings": 1,
@@ -155,9 +113,46 @@
             "invalidAttempts": 0
           },
           {
-            "tokenId": "industry_event_evidence_link",
+            "tokenId": "original_research_artifact",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "2",
+        "categoryId": "business",
+        "status": "fail",
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "caseDigest": "sha256:0d4cd57c2febf52c27ba914941b2fbc0f3eb99dd8220c9aa1b4a967e3f3940e5",
+        "evidenceDigest": "sha256:14068fbdb627499261544a483f073fee120583dd194e940f5b73dd1e84a7e273",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "first_party_business_source",
             "status": "resolved",
             "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -166,17 +161,19 @@
       },
       {
         "ruleId": "4-1",
-        "ruleVersion": "1",
+        "ruleVersion": "2",
         "categoryId": "policy",
         "status": "fail",
-        "ruleDigest": "sha256:cd7127863a9022ef8de3d8a68d61a2bbca35e4538f302b18fbd5908f4e74b47b",
-        "caseDigest": "sha256:99702340275e861a5d9631419bda27d48e7f359e74928e04c821ae726990d317",
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "caseDigest": "sha256:f50b0c6db56bf9de1bf21405ba61d5506a6fc2353db882a60b3dc27825a7454d",
         "evidenceDigest": "sha256:14068fbdb627499261544a483f073fee120583dd194e940f5b73dd1e84a7e273",
         "missing": [],
-        "unresolved": [],
+        "unresolved": [
+          "official_policy_action_source"
+        ],
         "resolutions": [
           {
-            "tokenId": "ai_government_policy_action",
+            "tokenId": "ai_public_power_action",
             "status": "resolved",
             "value": false,
             "concreteReadings": 1,
@@ -184,38 +181,20 @@
             "invalidAttempts": 0
           },
           {
-            "tokenId": "policy_action_source_link",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
+            "tokenId": "official_policy_action_source",
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
             "abstentions": 0,
-            "invalidAttempts": 0
-          }
-        ]
-      },
-      {
-        "ruleId": "5-1",
-        "ruleVersion": "1",
-        "categoryId": "tools-oss",
-        "status": "fail",
-        "ruleDigest": "sha256:676aed5a669fc8d20a3b7f26eb3098f5365538576751981362bd7a1e1249baa8",
-        "caseDigest": "sha256:5d169339602c9a3a7693ca28da33d2bc019b926a2c5576114c68a38f09c512bd",
-        "evidenceDigest": "sha256:14068fbdb627499261544a483f073fee120583dd194e940f5b73dd1e84a7e273",
-        "missing": [],
-        "unresolved": [],
-        "resolutions": [
-          {
-            "tokenId": "open_source_ai_tool_release",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
-            "abstentions": 0,
-            "invalidAttempts": 0
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
           },
           {
-            "tokenId": "official_tool_source_link",
+            "tokenId": "substantive_approved_news_report",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
