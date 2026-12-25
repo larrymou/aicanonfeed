@@ -1,36 +1,36 @@
 {
-  "runId": "run-1798212820293-7xuli3",
+  "runId": "run-1798233072940-lu1ngo",
   "evidenceClass": "record",
-  "urlHash": "65669d7da96a9f5a",
-  "url": "https://www.techmeme.com/261225/p5#a261225p5",
-  "sourceName": "Techmeme",
-  "title": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
-  "summary": "Reuters: Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people — South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration s",
-  "pubDate": "2026-12-25T11:20:03.000Z",
-  "decidedAt": "2026-12-25T15:33:46.678Z",
+  "urlHash": "1259f653ad5863e4",
+  "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+  "sourceName": "Hacker News Front Page",
+  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+  "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 68 # Comments: 46",
+  "pubDate": "2026-12-25T19:58:31.000Z",
+  "decidedAt": "2026-12-25T21:11:19.105Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "linkHost",
-    "summary",
-    "link"
+    "link",
+    "summary"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Reuters: Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people — South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration s",
-    "summaryChars": 280,
+    "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 68 # Comments: 46",
+    "summaryChars": 160,
     "summarySource": "summary",
-    "link": "https://www.techmeme.com/261225/p5#a261225p5",
-    "linkHost": "www.techmeme.com",
-    "pubDate": "2026-12-25T11:20:03.000Z",
-    "sourceName": "Techmeme",
+    "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "linkHost": "twitter.com",
+    "pubDate": "2026-12-25T19:58:31.000Z",
+    "sourceName": "Hacker News Front Page",
     "notObserved": [
       "page_content",
       "page_author",
@@ -48,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -60,8 +56,8 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:6e31cf55f146a8f055e03bdd3bb5eb9fad1aa5cec800baeeafa689ca3ca4527a",
-    "status": "unknown",
+    "evidenceDigest": "sha256:4a5cd6b31d2706d3b497040f3508ea9ccdbaa407c21bf7ed653e885a2fa15e1e",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -72,14 +68,12 @@
         "ruleId": "1-1",
         "ruleVersion": "2",
         "categoryId": "releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:71e0c385e0a12e41e2a34e0d466f6bd4e6be28679df83249346b9733772610bd",
-        "evidenceDigest": "sha256:6e31cf55f146a8f055e03bdd3bb5eb9fad1aa5cec800baeeafa689ca3ca4527a",
+        "caseDigest": "sha256:566252ef90182020a388f046bbade6a7862a9a476b34409864acd97c0f56d9aa",
+        "evidenceDigest": "sha256:4a5cd6b31d2706d3b497040f3508ea9ccdbaa407c21bf7ed653e885a2fa15e1e",
         "missing": [],
-        "unresolved": [
-          "maker_release_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "substantive_ai_release",
@@ -91,14 +85,11 @@
           },
           {
             "tokenId": "maker_release_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -108,8 +99,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:7b194eebab3903439a2939a5061dc9d2372451d8f05785e559ab256715eafd46",
-        "evidenceDigest": "sha256:6e31cf55f146a8f055e03bdd3bb5eb9fad1aa5cec800baeeafa689ca3ca4527a",
+        "caseDigest": "sha256:3e0f8a06a1f4e8eaec9c4c40fe6c8a6d75f4c1eaa7bcc7910693f901d83482c8",
+        "evidenceDigest": "sha256:4a5cd6b31d2706d3b497040f3508ea9ccdbaa407c21bf7ed653e885a2fa15e1e",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -137,8 +128,8 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:848fbef38f9af5f1020d1ce985748c1ca1ebd7b99433a8d4cfd3326f8cf8513c",
-        "evidenceDigest": "sha256:6e31cf55f146a8f055e03bdd3bb5eb9fad1aa5cec800baeeafa689ca3ca4527a",
+        "caseDigest": "sha256:8fdb9cad208cf7cdd94f40dc0f1069d32362e5d0033af849bdb979145931bcc7",
+        "evidenceDigest": "sha256:4a5cd6b31d2706d3b497040f3508ea9ccdbaa407c21bf7ed653e885a2fa15e1e",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -174,8 +165,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:f0ed62f8c84905f367cf69193c2c662035b8fb97efa8d92c5d18282941591ebe",
-        "evidenceDigest": "sha256:6e31cf55f146a8f055e03bdd3bb5eb9fad1aa5cec800baeeafa689ca3ca4527a",
+        "caseDigest": "sha256:4f72c95a6e8d10b20a7bc26a9db1c47d87a0f48f097b5809f825bdd622fe4ab9",
+        "evidenceDigest": "sha256:4a5cd6b31d2706d3b497040f3508ea9ccdbaa407c21bf7ed653e885a2fa15e1e",
         "missing": [],
         "unresolved": [],
         "resolutions": [
