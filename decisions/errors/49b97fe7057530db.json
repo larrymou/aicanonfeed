@@ -1,36 +1,36 @@
 {
-  "runId": "run-1798156738695-zltxlb",
+  "runId": "run-1798177449826-czz112",
   "evidenceClass": "record",
-  "urlHash": "a64b981f74fa1d8f",
-  "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-  "sourceName": "AWS Machine Learning Blog",
-  "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-  "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Reds",
-  "pubDate": "2026-12-21T19:00:09.000Z",
-  "decidedAt": "2026-12-24T23:59:03.985Z",
+  "urlHash": "49b97fe7057530db",
+  "url": "https://www.techmeme.com/261224/p27#a261224p27",
+  "sourceName": "Techmeme",
+  "title": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule (Bloomberg)",
+  "summary": "Bloomberg: Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule — Stalled SB Energy listing complicates bankrolling of Ohio data center project. — SoftBank Group Corp. foun",
+  "pubDate": "2026-12-25T03:50:00.000Z",
+  "decidedAt": "2026-12-25T05:44:16.473Z",
   "include": false,
   "error": true,
   "gateStatus": "unknown",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings).",
+  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings).",
   "evidenceStatus": "needs_verification",
   "evidenceCitations": [
     "title",
-    "summary",
+    "link",
     "linkHost",
-    "link"
+    "summary"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Reds",
+    "summary": "Bloomberg: Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule — Stalled SB Energy listing complicates bankrolling of Ohio data center project. — SoftBank Group Corp. foun",
     "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-    "linkHost": "aws.amazon.com",
-    "pubDate": "2026-12-21T19:00:09.000Z",
-    "sourceName": "AWS Machine Learning Blog",
+    "link": "https://www.techmeme.com/261224/p27#a261224p27",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-25T03:50:00.000Z",
+    "sourceName": "Techmeme",
     "notObserved": [
       "page_content",
       "page_author",
@@ -60,7 +60,7 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:dd4c1c55c0286a96b18114522ef1930cc39d24424f0651d6210b8edd1d91f712",
+    "evidenceDigest": "sha256:d70044f18825d4eb764f29d13d15f86f08a59d21adabc2917fdd0a887fe03c44",
     "status": "unknown",
     "activeRuleCount": 4,
     "matchedRuleId": null,
@@ -72,12 +72,14 @@
         "ruleId": "1-1",
         "ruleVersion": "2",
         "categoryId": "releases",
-        "status": "fail",
+        "status": "unknown",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:b4acc5215437230f730be9314a12f592e524b5a912580bdf105785c115ea226e",
-        "evidenceDigest": "sha256:dd4c1c55c0286a96b18114522ef1930cc39d24424f0651d6210b8edd1d91f712",
+        "caseDigest": "sha256:dec23c3d3c28ccfde14fb91bf5f78e5ef79dc1ead711550add1deb6ca7f92141",
+        "evidenceDigest": "sha256:d70044f18825d4eb764f29d13d15f86f08a59d21adabc2917fdd0a887fe03c44",
         "missing": [],
-        "unresolved": [],
+        "unresolved": [
+          "maker_release_source"
+        ],
         "resolutions": [
           {
             "tokenId": "substantive_ai_release",
@@ -89,37 +91,6 @@
           },
           {
             "tokenId": "maker_release_source",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
-            "abstentions": 0,
-            "invalidAttempts": 0
-          }
-        ]
-      },
-      {
-        "ruleId": "2-1",
-        "ruleVersion": "2",
-        "categoryId": "research",
-        "status": "unknown",
-        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:c3a3f2fb353b9e52e8aecace37f6c7eb06fa90a880ef9e5c84feac0ba29d9894",
-        "evidenceDigest": "sha256:dd4c1c55c0286a96b18114522ef1930cc39d24424f0651d6210b8edd1d91f712",
-        "missing": [],
-        "unresolved": [
-          "original_research_artifact"
-        ],
-        "resolutions": [
-          {
-            "tokenId": "new_ai_research_contribution",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
-            "abstentions": 0,
-            "invalidAttempts": 0
-          },
-          {
-            "tokenId": "original_research_artifact",
             "status": "unresolved",
             "reason": "insufficient_valid_readings",
             "concreteReadings": 0,
@@ -132,18 +103,18 @@
         ]
       },
       {
-        "ruleId": "3-1",
+        "ruleId": "2-1",
         "ruleVersion": "2",
-        "categoryId": "business",
+        "categoryId": "research",
         "status": "fail",
-        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:5ffcaa354d21c1b35a6cca1381d96167bab7799a2fd093af5d5af26533b2de1b",
-        "evidenceDigest": "sha256:dd4c1c55c0286a96b18114522ef1930cc39d24424f0651d6210b8edd1d91f712",
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "caseDigest": "sha256:5e27b35bfadeec2a587f09970de70ab56b675d63686074a190ba375d1ce875bc",
+        "evidenceDigest": "sha256:d70044f18825d4eb764f29d13d15f86f08a59d21adabc2917fdd0a887fe03c44",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
-            "tokenId": "ai_business_event",
+            "tokenId": "new_ai_research_contribution",
             "status": "resolved",
             "value": false,
             "concreteReadings": 1,
@@ -151,9 +122,38 @@
             "invalidAttempts": 0
           },
           {
-            "tokenId": "first_party_business_source",
+            "tokenId": "original_research_artifact",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "2",
+        "categoryId": "business",
+        "status": "fail",
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "caseDigest": "sha256:cdfe4139c8f9a2d9d6476dd75dc1ee26ddf0c0e1ebf33e58f68b0dc30c2edcb7",
+        "evidenceDigest": "sha256:d70044f18825d4eb764f29d13d15f86f08a59d21adabc2917fdd0a887fe03c44",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_business_event",
             "status": "resolved",
             "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "first_party_business_source",
+            "status": "resolved",
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -174,12 +174,10 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:7debb8d15cb23ba0a202737fc3377366ae7e7b3e36a7417de67294170e2a3e70",
-        "evidenceDigest": "sha256:dd4c1c55c0286a96b18114522ef1930cc39d24424f0651d6210b8edd1d91f712",
+        "caseDigest": "sha256:89ff7a17ea706e8f076eba6de320dd63fafe42f06eedd5ffff3603bcc222919a",
+        "evidenceDigest": "sha256:d70044f18825d4eb764f29d13d15f86f08a59d21adabc2917fdd0a887fe03c44",
         "missing": [],
-        "unresolved": [
-          "official_policy_action_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_public_power_action",
@@ -191,14 +189,11 @@
           },
           {
             "tokenId": "official_policy_action_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           },
           {
             "tokenId": "substantive_approved_news_report",

@@ -1,35 +1,36 @@
 {
-  "runId": "run-1798156738695-zltxlb",
+  "runId": "run-1798177449826-czz112",
   "evidenceClass": "record",
-  "urlHash": "9e543fcbff617f40",
-  "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-  "sourceName": "AWS Machine Learning Blog",
-  "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-  "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from co",
-  "pubDate": "2026-12-21T19:48:44.000Z",
-  "decidedAt": "2026-12-24T23:59:03.985Z",
+  "urlHash": "7d021e0de0500dd7",
+  "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+  "sourceName": "Hacker News Front Page",
+  "title": "Windows 3.1 source code from OS/2 leaked",
+  "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 10 # Comments: 1",
+  "pubDate": "2026-12-25T04:43:34.000Z",
+  "decidedAt": "2026-12-25T05:44:16.473Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
+    "link",
     "linkHost"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from co",
-    "summaryChars": 280,
+    "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 10 # Comments: 1",
+    "summaryChars": 162,
     "summarySource": "summary",
-    "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-    "linkHost": "aws.amazon.com",
-    "pubDate": "2026-12-21T19:48:44.000Z",
-    "sourceName": "AWS Machine Learning Blog",
+    "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+    "linkHost": "archive.org",
+    "pubDate": "2026-12-25T04:43:34.000Z",
+    "sourceName": "Hacker News Front Page",
     "notObserved": [
       "page_content",
       "page_author",
@@ -47,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 2,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -59,8 +56,8 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:2131bd31fd98bd426123ce6d15bb212de5b3c68212b587da2769c52d00302a5b",
-    "status": "unknown",
+    "evidenceDigest": "sha256:4181efa0d90cdd7c0247c8fc69eba9941a46581aaa7beb06746ce6fe22b12a20",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -73,8 +70,8 @@
         "categoryId": "releases",
         "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:768a4703cdbc28b9cb2b57ee1ade1e62120bc830506e202bd0446238951d5bd5",
-        "evidenceDigest": "sha256:2131bd31fd98bd426123ce6d15bb212de5b3c68212b587da2769c52d00302a5b",
+        "caseDigest": "sha256:361934edc9e59e25ddc5fd7d2e926280a65508344a20762d1d4754d72c0e24e4",
+        "evidenceDigest": "sha256:4181efa0d90cdd7c0247c8fc69eba9941a46581aaa7beb06746ce6fe22b12a20",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -100,14 +97,12 @@
         "ruleId": "2-1",
         "ruleVersion": "2",
         "categoryId": "research",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:ca88c280cad8a896d1d795376eb946f55612cbf2008a59dde28783ce31e73678",
-        "evidenceDigest": "sha256:2131bd31fd98bd426123ce6d15bb212de5b3c68212b587da2769c52d00302a5b",
+        "caseDigest": "sha256:d88aa53722c5ac72a8994c99fee7ba4cf5a82d5ec80539c2144f624519d04ff3",
+        "evidenceDigest": "sha256:4181efa0d90cdd7c0247c8fc69eba9941a46581aaa7beb06746ce6fe22b12a20",
         "missing": [],
-        "unresolved": [
-          "original_research_artifact"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "new_ai_research_contribution",
@@ -119,14 +114,11 @@
           },
           {
             "tokenId": "original_research_artifact",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -136,8 +128,8 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:7b274b51837442f322a48edfd9230aab61a9bfc3e761ca5a2541c86b7a966a8a",
-        "evidenceDigest": "sha256:2131bd31fd98bd426123ce6d15bb212de5b3c68212b587da2769c52d00302a5b",
+        "caseDigest": "sha256:fb00ea2c1e63134439131214cde546f9b19b61a72e9c5fbc3a6c009f0fb10e2f",
+        "evidenceDigest": "sha256:4181efa0d90cdd7c0247c8fc69eba9941a46581aaa7beb06746ce6fe22b12a20",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -152,7 +144,7 @@
           {
             "tokenId": "first_party_business_source",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -173,8 +165,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:70c137ac20267f1773644321c25145157b9513d2ff53a43892410778837002a8",
-        "evidenceDigest": "sha256:2131bd31fd98bd426123ce6d15bb212de5b3c68212b587da2769c52d00302a5b",
+        "caseDigest": "sha256:08dda4fb6bc3884a1555b32d65aab2c1671b7d077bb8ec704438173b6225f236",
+        "evidenceDigest": "sha256:4181efa0d90cdd7c0247c8fc69eba9941a46581aaa7beb06746ce6fe22b12a20",
         "missing": [],
         "unresolved": [],
         "resolutions": [
