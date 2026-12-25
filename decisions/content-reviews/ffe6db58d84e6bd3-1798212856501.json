@@ -1,23 +1,21 @@
 {
-  "runId": "run-1798177449826-czz112",
+  "runId": "run-1798212820293-7xuli3",
   "evidenceClass": "record",
-  "urlHash": "13ace2eca80111a3",
-  "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-  "sourceName": "AWS Machine Learning Blog",
-  "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-  "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory s",
-  "pubDate": "2026-12-21T18:55:13.000Z",
-  "decidedAt": "2026-12-25T05:44:16.473Z",
+  "urlHash": "ffe6db58d84e6bd3",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "sourceName": "The Verge AI",
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning",
+  "pubDate": "2026-12-25T12:00:00.000Z",
+  "decidedAt": "2026-12-25T15:33:46.678Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
-  "passingRuleIds": [
-    "1-1"
-  ],
-  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings); tentative pass under 1-1 is not final until all active rules resolve.",
-  "evidenceStatus": "needs_verification",
+  "passingRuleIds": [],
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
@@ -26,13 +24,13 @@
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory s",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning",
     "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-    "linkHost": "aws.amazon.com",
-    "pubDate": "2026-12-21T18:55:13.000Z",
-    "sourceName": "AWS Machine Learning Blog",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-25T12:00:00.000Z",
+    "sourceName": "The Verge AI",
     "notObserved": [
       "page_content",
       "page_author",
@@ -50,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -62,31 +56,29 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
-    "status": "unknown",
+    "evidenceDigest": "sha256:a04a2b209fe5146fcf5e3b8cfbb1c94b1bbbe7cfbec2c4150151384c985b45a8",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
     "matchedRecordDigest": null,
-    "passingRuleIds": [
-      "1-1"
-    ],
+    "passingRuleIds": [],
     "verdicts": [
       {
         "ruleId": "1-1",
         "ruleVersion": "2",
         "categoryId": "releases",
-        "status": "pass",
+        "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:71c9a0296c4ca9a24899990063a9301c840d3f70ecb4d0ecdd3f501d60a7a0a6",
-        "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+        "caseDigest": "sha256:62d543e54ce0e055502c542a92f1d74ffa4155db944cfb83bd0573583655c5f0",
+        "evidenceDigest": "sha256:a04a2b209fe5146fcf5e3b8cfbb1c94b1bbbe7cfbec2c4150151384c985b45a8",
         "missing": [],
         "unresolved": [],
         "resolutions": [
           {
             "tokenId": "substantive_ai_release",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -94,7 +86,7 @@
           {
             "tokenId": "maker_release_source",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -105,14 +97,12 @@
         "ruleId": "2-1",
         "ruleVersion": "2",
         "categoryId": "research",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:93333e118793d9f02a5d5061acf3074eb8400be2922aab6073c3bf1eddb5e04e",
-        "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+        "caseDigest": "sha256:dc4b6a45d2ed7f48474be9e99c3fbdf42ee5a199f1cf952995b94ae9420382c2",
+        "evidenceDigest": "sha256:a04a2b209fe5146fcf5e3b8cfbb1c94b1bbbe7cfbec2c4150151384c985b45a8",
         "missing": [],
-        "unresolved": [
-          "original_research_artifact"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "new_ai_research_contribution",
@@ -124,14 +114,11 @@
           },
           {
             "tokenId": "original_research_artifact",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -141,8 +128,8 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:7b261d633ea53e0a424aa550b4eaeb44de434f2d809b635a01480de4bf61d989",
-        "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+        "caseDigest": "sha256:2afe689478b9574c11284ca5070e179298deb7eb94d3df2096df93e0153af1e6",
+        "evidenceDigest": "sha256:a04a2b209fe5146fcf5e3b8cfbb1c94b1bbbe7cfbec2c4150151384c985b45a8",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -157,7 +144,7 @@
           {
             "tokenId": "first_party_business_source",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -178,8 +165,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:417d002ad7dc63fe098702816d4d63365403f9565e66d907a82323bb660435e9",
-        "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+        "caseDigest": "sha256:91e3f568a721ec3699256d6ab1663ec2dd97440629adec9a0cce0ac4fa30b034",
+        "evidenceDigest": "sha256:a04a2b209fe5146fcf5e3b8cfbb1c94b1bbbe7cfbec2c4150151384c985b45a8",
         "missing": [],
         "unresolved": [],
         "resolutions": [

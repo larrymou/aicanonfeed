@@ -1,0 +1,967 @@
+{
+  "runId": "run-1798212820293-7xuli3",
+  "evidenceClass": "record",
+  "urlHash": "13ace2eca80111a3",
+  "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+  "sourceName": "AWS Machine Learning Blog",
+  "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+  "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory s",
+  "pubDate": "2026-12-21T18:55:13.000Z",
+  "decidedAt": "2026-12-25T15:33:46.678Z",
+  "include": true,
+  "error": false,
+  "gateStatus": "matched",
+  "categoryId": "releases",
+  "matchedRuleId": "1-1",
+  "passingRuleIds": [
+    "1-1"
+  ],
+  "precedence": {
+    "policy": "record-precedence-v1",
+    "order": [
+      "research",
+      "releases",
+      "business",
+      "policy"
+    ],
+    "passingRuleIds": [
+      "1-1"
+    ]
+  },
+  "reason": "Rule 1-1@2 passed the CanonProof Gate.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "summary",
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory s",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+    "linkHost": "aws.amazon.com",
+    "pubDate": "2026-12-21T18:55:13.000Z",
+    "sourceName": "AWS Machine Learning Blog",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "06db1a193872",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 3,
+  "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+  "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+  "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 3,
+    "evidenceClass": "record",
+    "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+    "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+    "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+    "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+    "status": "matched",
+    "activeRuleCount": 4,
+    "matchedRuleId": "1-1",
+    "matchedRuleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+    "matchedRecordDigest": "sha256:3c72d28c5aad0c8c0bb1f0ebd175eb83207c3aca47a44b51b60c2ddbe6a837d2",
+    "passingRuleIds": [
+      "1-1"
+    ],
+    "precedence": {
+      "policy": "record-precedence-v1",
+      "order": [
+        "research",
+        "releases",
+        "business",
+        "policy"
+      ],
+      "passingRuleIds": [
+        "1-1"
+      ]
+    },
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "2",
+        "categoryId": "releases",
+        "status": "pass",
+        "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+        "caseDigest": "sha256:736fa81e73785616896cd1bd8c8725622ed2fb573b1d8a9ad835b984cd870721",
+        "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "substantive_ai_release",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "maker_release_source",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "2",
+        "categoryId": "research",
+        "status": "fail",
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "caseDigest": "sha256:5dcdce131f64ff769eeb52e60c4aa30ccd2802d067a8b1d202dde00fdb800a9a",
+        "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_contribution",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "2",
+        "categoryId": "business",
+        "status": "fail",
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "caseDigest": "sha256:1d4f7f423100ba38b5e54a30bd7f84f551df6ae2cfa77b3ccef792ed24c703b6",
+        "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "first_party_business_source",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "2",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "caseDigest": "sha256:22cc8854bc9f829dab9fc268c0eaf5880b8dedaf4c72f0af648f1434398cbcf3",
+        "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_public_power_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_policy_action_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  },
+  "gateRecord": {
+    "format": "canonproof.gate-record",
+    "formatVersion": "1",
+    "plan": {
+      "digest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+      "instruments": {
+        "ai_business_event": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "ai_public_power_action": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "first_party_business_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "maker_release_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "new_ai_research_contribution": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "official_policy_action_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "original_research_artifact": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "substantive_ai_release": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "substantive_approved_news_report": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ]
+      },
+      "schema": {
+        "digest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+        "tokens": {
+          "ai_business_event": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_business_event",
+            "question": "Does the title or summary report a company, capital, or strategic business event in AI: equity or debt financing, IPO/M&A, a named commercial partnership or contract, financial/market results, a material layoff or management change, or significant company litigation? Exclude model/product/tool releases, original research, public-policy actions, product reviews, pure commentary, and unsupported rumors. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "ai_public_power_action": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_public_power_action",
+            "question": "Does the title or summary report that a government, legislature, regulator, court, or intergovernmental body has already taken a concrete AI action: enacted legislation, adopted regulation, an executive order, a binding rule, an enforcement action or sanction, a court ruling, an adopted government strategy, or a concluded intergovernmental agreement? Unadopted proposals, consultations, advocacy, company self-regulation, reports or recommendations without adopted action, opinions, predictions, and general commentary are false. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "approved_news_source": {
+            "id": "approved_news_source",
+            "source": "external",
+            "type": "boolean"
+          },
+          "first_party_business_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "first_party_business_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a first-party announcement by the company, investor, or named counterparty involved in the reported business event? Third-party articles, newsletters, aggregators, social posts, generic homepages, and unrelated pages are false. Abstain only if the URL or its relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "maker_release_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "maker_release_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page the maker's own release artifact for the stated new object or capability: its official release post, model card, release notes, repository/release page, or product documentation? Third-party news, newsletters, aggregators, social posts, mirrors, resellers, generic homepages, and unrelated documentation are false. Abstain only if the title, URL, or their relation to the stated release is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "new_ai_research_contribution": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "new_ai_research_contribution",
+            "question": "Does the title or summary report a new AI research contribution: an original paper, preprint, technical report, or an original benchmark or dataset release? Surveys, reviews, position papers, opinion, tutorials, news summaries of papers, engineering posts without a research result, and model or commercial product announcements are false. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "official_policy_action_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "official_policy_action_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page an official publication of the reported action by the public authority that took it (government, legislature, court, regulator, or intergovernmental body)? Company or think-tank blogs, advocacy pages, social posts, generic homepages, and unrelated pages are false. Abstain only if the URL or its relation to the action is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "original_research_artifact": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "original_research_artifact",
+            "question": "Using the title, summary, URL, and linkHost, does the linked URL lead directly to the original research artifact: a paper/preprint page such as an arXiv abstract or PDF, OpenReview forum, proceedings/publisher article, technical report, or the original benchmark or dataset page? News articles, newsletters, blog summaries, social posts, code-only repositories without the reported artifact, project homepages, and unrelated pages are false. Abstain only if the URL or its relation to the stated result is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "substantive_ai_release": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "substantive_ai_release",
+            "question": "Does the title or summary announce a substantive new AI object or capability: a named AI model, model version, or major new model capability, or a new AI product, SDK, framework, library, CLI, runtime, or developer tool that materially adds a new object or ability? Exclude rumors, teasers, routine patches or maintenance, pure UI, pricing, packaging or rename changes, pure marketing, research papers or benchmarks without a released object, and third-party descriptions. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "substantive_approved_news_report": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "substantive_approved_news_report",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a substantive news report of the stated event by a news organization — original reporting that conveys the concrete event and its key facts, rather than an opinion column, newsletter, aggregator snippet, social post, press-release reprint, promotional page, or unrelated article? A host being on an approved list is checked separately; judge whether this page is actually a substantive report. Abstain only if the title, summary, URL, or their relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          }
+        }
+      },
+      "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930"
+    },
+    "result": {
+      "case": {
+        "evidence": {
+          "digest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+          "parts": [
+            {
+              "content": "Open source local AI for text, speech, and LLMs with memory on macOS",
+              "digest": "sha256:18481e0db08e99a849e17011dbc51e5dcdd74327266f5c66e824b825783aaa16",
+              "id": "title",
+              "kind": "title"
+            },
+            {
+              "content": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory s",
+              "digest": "sha256:3f4ab44038a8ff4f10f17bbcb9ff146318a1a8c55979f283dd703a242da7406b",
+              "id": "summary",
+              "kind": "summary"
+            },
+            {
+              "content": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+              "digest": "sha256:379f18be137671216e4132fc78f1c766f507e0188307516645db21a6df1a811d",
+              "id": "link",
+              "kind": "link"
+            },
+            {
+              "content": "aws.amazon.com",
+              "digest": "sha256:ccaf64449b57cf4bcd8abdb6241284d9accf5a2fc5af329c26e6a8a0555cb73b",
+              "id": "linkHost",
+              "kind": "linkHost"
+            },
+            {
+              "content": "2026-12-21T18:55:13.000Z",
+              "digest": "sha256:3de3d6358227f8446a446f7b743b63412c7af1657f65647229f89fc8c242513a",
+              "id": "pubDate",
+              "kind": "pubDate"
+            },
+            {
+              "content": "AWS Machine Learning Blog",
+              "digest": "sha256:68061691fb72a1f28bbfd8efac60caa9036c929cd0a738823b7e5d8b4e130f95",
+              "id": "sourceName",
+              "kind": "sourceName"
+            }
+          ]
+        },
+        "facts": {
+          "approved_news_source": {
+            "status": "observed",
+            "value": false
+          },
+          "maker_release_source": {
+            "provenance": "sha256:10939567a625ab62cee13e15642e6d840962f10e7f08ba1d1401e76a94544b10",
+            "status": "derived",
+            "value": true
+          },
+          "substantive_ai_release": {
+            "provenance": "sha256:772f62b359961f7ed81f792ec16c6c607b796cc8eb8be636746e15d476911768",
+            "status": "derived",
+            "value": true
+          }
+        },
+        "id": "13ace2eca80111a3"
+      },
+      "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+      "resolutions": [
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "summary",
+                  "quote": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey."
+                }
+              ],
+              "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:18b39def16f2f4a9a330378a623a77a16d27e7a5e72b004bea17ed3ede13962c",
+              "rawOutput": "{\"value\":true,\"evidence\":[{\"partId\":\"summary\",\"quote\":\"cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey.\"}]}",
+              "requestDigest": "sha256:c90216ce11c6f82d32cc6e0137d51dbb7a911ab69204a56e06ed81e97e384184",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "substantive_ai_release",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "substantive_ai_release",
+          "value": true
+        },
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "title",
+                  "quote": "Open source local AI for text, speech, and LLMs with memory on macOS"
+                },
+                {
+                  "partId": "summary",
+                  "quote": "cross-app-local-ai is an open source native macOS app"
+                },
+                {
+                  "partId": "link",
+                  "quote": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/"
+                },
+                {
+                  "partId": "linkHost",
+                  "quote": "aws.amazon.com"
+                }
+              ],
+              "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:5f60ccfbb3c893924f7767945bd974df1b727e71a64e6383dcba50e5478db5fd",
+              "rawOutput": "{\"value\":true,\"evidence\":[{\"partId\":\"title\",\"quote\":\"Open source local AI for text, speech, and LLMs with memory on macOS\"},{\"partId\":\"summary\",\"quote\":\"cross-app-local-ai is an open source native macOS app\"},{\"partId\":\"link\",\"quote\":\"https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/\"},{\"partId\":\"linkHost\",\"quote\":\"aws.amazon.com\"}]}",
+              "requestDigest": "sha256:27ed0e3d0841a3e4a977b1b95031de7e094e2b884d0979b1adb1daafb2422053",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "maker_release_source",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "maker_release_source",
+          "value": true
+        }
+      ],
+      "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+      "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+      "verdict": {
+        "caseDigest": "sha256:736fa81e73785616896cd1bd8c8725622ed2fb573b1d8a9ad835b984cd870721",
+        "checks": [
+          {
+            "cond": "substantive_ai_release|eq|true",
+            "result": true,
+            "via": "substantive_ai_release"
+          },
+          {
+            "cond": "maker_release_source|eq|true",
+            "result": true,
+            "via": "maker_release_source"
+          }
+        ],
+        "evidenceDigest": "sha256:411f589660ad22627b4968a14251a0f9c84eed7e0dd8ffc3b68f2ffc559f3bbb",
+        "missing": [],
+        "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+        "ruleId": "1-1",
+        "ruleVersion": "2",
+        "status": "pass",
+        "unresolved": []
+      }
+    },
+    "rule": {
+      "all": [
+        {
+          "fact": "substantive_ai_release",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "maker_release_source",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "any": [],
+      "id": "1-1",
+      "intent": "# Releases Include a record only when it announces a substantive new AI model, capability, product, SDK, framework, or tool and links to the maker's own release artifact. Rumors, teasers, routine maintenance, pure UI or price changes, pure marketing, and third-party reports are excluded. The readings below supply the operative definitions.",
+      "none": [],
+      "optional": [],
+      "requires": [
+        "substantive_ai_release",
+        "maker_release_source"
+      ],
+      "version": "2"
+    },
+    "digest": "sha256:3c72d28c5aad0c8c0bb1f0ebd175eb83207c3aca47a44b51b60c2ddbe6a837d2"
+  }
+}
