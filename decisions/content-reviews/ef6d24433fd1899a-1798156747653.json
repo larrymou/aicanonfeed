@@ -1,35 +1,36 @@
 {
-  "runId": "run-1798136979611-14gxq9",
+  "runId": "run-1798156738695-zltxlb",
   "evidenceClass": "record",
-  "urlHash": "35b22862b4a6296d",
-  "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-  "sourceName": "AWS Machine Learning Blog",
-  "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-  "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset ",
-  "pubDate": "2026-12-21T21:20:55.000Z",
-  "decidedAt": "2026-12-24T18:29:44.828Z",
+  "urlHash": "ef6d24433fd1899a",
+  "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+  "sourceName": "Ollama releases",
+  "title": "v0.40.26",
+  "summary": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca i",
+  "pubDate": "2026-12-24T23:30:32.000Z",
+  "decidedAt": "2026-12-24T23:59:03.985Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
+    "link",
     "linkHost"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset ",
+    "summary": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca i",
     "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-    "linkHost": "aws.amazon.com",
-    "pubDate": "2026-12-21T21:20:55.000Z",
-    "sourceName": "AWS Machine Learning Blog",
+    "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+    "linkHost": "github.com",
+    "pubDate": "2026-12-24T23:30:32.000Z",
+    "sourceName": "Ollama releases",
     "notObserved": [
       "page_content",
       "page_author",
@@ -47,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 2,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -59,8 +56,8 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:9d30b850018dfb4c3b243bb0d653d4c8c7c0ab2675bb40c54ffdf6a20b459e86",
-    "status": "unknown",
+    "evidenceDigest": "sha256:c96f6db9ad98b66b98f591c29463282013d3b2987c9d207528a302facfb21375",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -73,8 +70,8 @@
         "categoryId": "releases",
         "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:52a212d08be91667a78ed51d437cc42652e2bc8a60a7da30247eb34a79953654",
-        "evidenceDigest": "sha256:9d30b850018dfb4c3b243bb0d653d4c8c7c0ab2675bb40c54ffdf6a20b459e86",
+        "caseDigest": "sha256:b8c75a450ee0bba42e473c7901a547b30fd7a4f5211ebe6d6f2f99923600ec05",
+        "evidenceDigest": "sha256:c96f6db9ad98b66b98f591c29463282013d3b2987c9d207528a302facfb21375",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -100,14 +97,12 @@
         "ruleId": "2-1",
         "ruleVersion": "2",
         "categoryId": "research",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:443cf54316fb492acbb683f02e4df9d7eec15f12f29d785e0eb3d0ff3e9e575d",
-        "evidenceDigest": "sha256:9d30b850018dfb4c3b243bb0d653d4c8c7c0ab2675bb40c54ffdf6a20b459e86",
+        "caseDigest": "sha256:336a3f5d7f2d0c275ffb4ac679053e9042855033b1491f13d04b857ffc2b8a36",
+        "evidenceDigest": "sha256:c96f6db9ad98b66b98f591c29463282013d3b2987c9d207528a302facfb21375",
         "missing": [],
-        "unresolved": [
-          "original_research_artifact"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "new_ai_research_contribution",
@@ -119,14 +114,11 @@
           },
           {
             "tokenId": "original_research_artifact",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -136,8 +128,8 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:2df3f8e6b121d277297d61a3ad2dceac4a62bf40fc5acae7110da461d1235a5e",
-        "evidenceDigest": "sha256:9d30b850018dfb4c3b243bb0d653d4c8c7c0ab2675bb40c54ffdf6a20b459e86",
+        "caseDigest": "sha256:c80165ef28746174768c605d3e962c1cc882bc6360f1ade91564b32a54de400f",
+        "evidenceDigest": "sha256:c96f6db9ad98b66b98f591c29463282013d3b2987c9d207528a302facfb21375",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -173,8 +165,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:3d572ea6e9ec2aab1b4148c9817b6b208ebc84d8ada90c00cab1b4d25aed7604",
-        "evidenceDigest": "sha256:9d30b850018dfb4c3b243bb0d653d4c8c7c0ab2675bb40c54ffdf6a20b459e86",
+        "caseDigest": "sha256:2d498c48ac5d2adbbd9baeadfaada7a067379397478a58a48d7555186451b9df",
+        "evidenceDigest": "sha256:c96f6db9ad98b66b98f591c29463282013d3b2987c9d207528a302facfb21375",
         "missing": [],
         "unresolved": [
           "official_policy_action_source"
