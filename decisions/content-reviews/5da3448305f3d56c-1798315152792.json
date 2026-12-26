@@ -1,21 +1,21 @@
 {
-  "runId": "run-1798296387749-u92ixr",
+  "runId": "run-1798315124509-usb19i",
   "evidenceClass": "record",
-  "urlHash": "d150d00d60e421d4",
-  "url": "https://www.techmeme.com/261226/p5#a261226p5",
+  "urlHash": "5da3448305f3d56c",
+  "url": "https://www.techmeme.com/261226/p7#a261226p7",
   "sourceName": "Techmeme",
-  "title": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
-  "summary": "Wall Street Journal: A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US — Cyber fraud schemes have surpassed other illicit markets such as the trade in narcotics — It is th",
-  "pubDate": "2026-12-26T07:30:13.000Z",
-  "decidedAt": "2026-12-26T14:46:34.623Z",
+  "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+  "summary": "Ian Sample / The Guardian: Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back — Tests using several AI models found most provided safe advice when first prompted, but reve",
+  "pubDate": "2026-12-26T15:55:00.000Z",
+  "decidedAt": "2026-12-26T19:58:50.035Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
@@ -24,12 +24,12 @@
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Wall Street Journal: A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US — Cyber fraud schemes have surpassed other illicit markets such as the trade in narcotics — It is th",
+    "summary": "Ian Sample / The Guardian: Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back — Tests using several AI models found most provided safe advice when first prompted, but reve",
     "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://www.techmeme.com/261226/p5#a261226p5",
+    "link": "https://www.techmeme.com/261226/p7#a261226p7",
     "linkHost": "www.techmeme.com",
-    "pubDate": "2026-12-26T07:30:13.000Z",
+    "pubDate": "2026-12-26T15:55:00.000Z",
     "sourceName": "Techmeme",
     "notObserved": [
       "page_content",
@@ -48,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -60,8 +56,8 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:f0463f6f85ea57967693ce0d7ec83b864d0f4fc2f3c2e386a6f096210f44658c",
-    "status": "unknown",
+    "evidenceDigest": "sha256:85d7e53985b00c4c14f38e3883ed45731a90a5670898755fa3db2dcdb17440ae",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -72,14 +68,12 @@
         "ruleId": "1-1",
         "ruleVersion": "2",
         "categoryId": "releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:785132f779522c799457ba855149c2b95aa34e4aab30168526b03fcc534c3a5d",
-        "evidenceDigest": "sha256:f0463f6f85ea57967693ce0d7ec83b864d0f4fc2f3c2e386a6f096210f44658c",
+        "caseDigest": "sha256:1d0c58c97a2f4f8f1802a18c9dc04c7ac0abbb8936e08bff810fe9dc00b1014e",
+        "evidenceDigest": "sha256:85d7e53985b00c4c14f38e3883ed45731a90a5670898755fa3db2dcdb17440ae",
         "missing": [],
-        "unresolved": [
-          "maker_release_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "substantive_ai_release",
@@ -91,14 +85,11 @@
           },
           {
             "tokenId": "maker_release_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -108,8 +99,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:aebb0049835c6ad1671778cdb494bdf909e275d3e4bdba7dee4433fe6c047b61",
-        "evidenceDigest": "sha256:f0463f6f85ea57967693ce0d7ec83b864d0f4fc2f3c2e386a6f096210f44658c",
+        "caseDigest": "sha256:e4135218331bf526561ac0346d4140dca23826e57a0df3fa74e12994a136d661",
+        "evidenceDigest": "sha256:85d7e53985b00c4c14f38e3883ed45731a90a5670898755fa3db2dcdb17440ae",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -137,8 +128,8 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:fe84fed719dd661932a0ffebd2abfac0699d252a27f1b0e7a337f88927db21d2",
-        "evidenceDigest": "sha256:f0463f6f85ea57967693ce0d7ec83b864d0f4fc2f3c2e386a6f096210f44658c",
+        "caseDigest": "sha256:116fa45e926d779955fa328b304314623d6dc6fd7c24173021d831b618222fbe",
+        "evidenceDigest": "sha256:85d7e53985b00c4c14f38e3883ed45731a90a5670898755fa3db2dcdb17440ae",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -174,8 +165,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:cf3bfcf265b6e3884fd13f98bf96423c01251080b1aaefa17957fa7fe8196f83",
-        "evidenceDigest": "sha256:f0463f6f85ea57967693ce0d7ec83b864d0f4fc2f3c2e386a6f096210f44658c",
+        "caseDigest": "sha256:86b92341bf28efdd8592071181bf16524090d9449e9d30cdd95530d0c0e0c18f",
+        "evidenceDigest": "sha256:85d7e53985b00c4c14f38e3883ed45731a90a5670898755fa3db2dcdb17440ae",
         "missing": [],
         "unresolved": [],
         "resolutions": [
