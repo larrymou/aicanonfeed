@@ -1,0 +1,201 @@
+{
+  "runId": "run-1798296387749-u92ixr",
+  "evidenceClass": "record",
+  "urlHash": "d4fe7112a67ae41f",
+  "url": "https://100toolkit.com/blog/kh101-finland/",
+  "sourceName": "Hacker News Front Page",
+  "title": "One Flipped Bit Sent Russian Missile into Finland",
+  "summary": "Article URL: https://100toolkit.com/blog/kh101-finland/ Comments URL: https://news.ycombinator.com/item?id=51061201 Points: 18 # Comments: 4",
+  "pubDate": "2026-12-26T14:11:10.000Z",
+  "decidedAt": "2026-12-26T14:46:34.623Z",
+  "include": false,
+  "error": false,
+  "gateStatus": "no_matching_rule",
+  "categoryId": null,
+  "matchedRuleId": null,
+  "passingRuleIds": [],
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "link",
+    "linkHost",
+    "summary"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Article URL: https://100toolkit.com/blog/kh101-finland/ Comments URL: https://news.ycombinator.com/item?id=51061201 Points: 18 # Comments: 4",
+    "summaryChars": 140,
+    "summarySource": "summary",
+    "link": "https://100toolkit.com/blog/kh101-finland/",
+    "linkHost": "100toolkit.com",
+    "pubDate": "2026-12-26T14:11:10.000Z",
+    "sourceName": "Hacker News Front Page",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "06db1a193872",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 3,
+  "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+  "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+  "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 3,
+    "evidenceClass": "record",
+    "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+    "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+    "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+    "evidenceDigest": "sha256:2c57b87d92a0857c5a238aebfcfa916c856920459e5195a69c1d8f4dc3ecc976",
+    "status": "no_matching_rule",
+    "activeRuleCount": 4,
+    "matchedRuleId": null,
+    "matchedRuleDigest": null,
+    "matchedRecordDigest": null,
+    "passingRuleIds": [],
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "2",
+        "categoryId": "releases",
+        "status": "fail",
+        "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+        "caseDigest": "sha256:0da10ce7a609308159123ed7a669e06c11ca562005d56b742918db263125da09",
+        "evidenceDigest": "sha256:2c57b87d92a0857c5a238aebfcfa916c856920459e5195a69c1d8f4dc3ecc976",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "substantive_ai_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "maker_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "2",
+        "categoryId": "research",
+        "status": "fail",
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "caseDigest": "sha256:df586759b9cc49d22f525bfcd3d677b197dba36f1d5f9a78f4fbd313d9c99fd8",
+        "evidenceDigest": "sha256:2c57b87d92a0857c5a238aebfcfa916c856920459e5195a69c1d8f4dc3ecc976",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_contribution",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "2",
+        "categoryId": "business",
+        "status": "fail",
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "caseDigest": "sha256:34d261d3d98c2c331a65534dc32c7f189717d43236451fedb3ff375b6d44071e",
+        "evidenceDigest": "sha256:2c57b87d92a0857c5a238aebfcfa916c856920459e5195a69c1d8f4dc3ecc976",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "first_party_business_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "2",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "caseDigest": "sha256:3fdd3b92b7b7646c54b702d2d98b2ccc647cfb264b5b93ec0e184f65b74d1863",
+        "evidenceDigest": "sha256:2c57b87d92a0857c5a238aebfcfa916c856920459e5195a69c1d8f4dc3ecc976",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_public_power_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_policy_action_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  }
+}

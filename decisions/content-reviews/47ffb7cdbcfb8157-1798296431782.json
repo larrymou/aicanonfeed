@@ -1,0 +1,206 @@
+{
+  "runId": "run-1798296387749-u92ixr",
+  "evidenceClass": "record",
+  "urlHash": "47ffb7cdbcfb8157",
+  "url": "https://www.techmeme.com/261226/p3#a261226p3",
+  "sourceName": "Techmeme",
+  "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
+  "summary": "Lara O'Reilly / Business Insider: Filing: Meta spends “somewhere north of $100M in an annual run rate” for news content, including an October 2024 deal worth $11.2M/year for “real-time AI use” — What's a publisher's journalism worth to an AI company? A new court filing just offer",
+  "pubDate": "2026-12-26T06:40:01.000Z",
+  "decidedAt": "2026-12-26T14:46:34.623Z",
+  "include": false,
+  "error": false,
+  "gateStatus": "no_matching_rule",
+  "categoryId": null,
+  "matchedRuleId": null,
+  "passingRuleIds": [],
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Lara O'Reilly / Business Insider: Filing: Meta spends “somewhere north of $100M in an annual run rate” for news content, including an October 2024 deal worth $11.2M/year for “real-time AI use” — What's a publisher's journalism worth to an AI company? A new court filing just offer",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261226/p3#a261226p3",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-26T06:40:01.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "06db1a193872",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 3,
+  "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+  "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+  "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 3,
+    "evidenceClass": "record",
+    "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+    "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+    "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+    "evidenceDigest": "sha256:de4832514b51090bb45e0382a1289ea3a7124ebbe4ce6695d1083e12f0dd7fb3",
+    "status": "no_matching_rule",
+    "activeRuleCount": 4,
+    "matchedRuleId": null,
+    "matchedRuleDigest": null,
+    "matchedRecordDigest": null,
+    "passingRuleIds": [],
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "2",
+        "categoryId": "releases",
+        "status": "fail",
+        "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+        "caseDigest": "sha256:74bb0fbbbe995c59fc2e9cb1653bf5cddb7a2f6083c04fc5f30bc475fa54f220",
+        "evidenceDigest": "sha256:de4832514b51090bb45e0382a1289ea3a7124ebbe4ce6695d1083e12f0dd7fb3",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "substantive_ai_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "maker_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "2",
+        "categoryId": "research",
+        "status": "fail",
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "caseDigest": "sha256:0311331f484a7e7917b55e33082281a73d30a997ad1be3e0cf9228f3ad62ca42",
+        "evidenceDigest": "sha256:de4832514b51090bb45e0382a1289ea3a7124ebbe4ce6695d1083e12f0dd7fb3",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_contribution",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "2",
+        "categoryId": "business",
+        "status": "fail",
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "caseDigest": "sha256:c9b0bac95bd8829afad4a79711363ce8ab454e30f13191ddd61952f534ffc599",
+        "evidenceDigest": "sha256:de4832514b51090bb45e0382a1289ea3a7124ebbe4ce6695d1083e12f0dd7fb3",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_business_event",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "first_party_business_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "2",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "caseDigest": "sha256:04d5559d334cfcdac9a797e196ce2771a5ffb10f27057bfd22a619a5fa106c43",
+        "evidenceDigest": "sha256:de4832514b51090bb45e0382a1289ea3a7124ebbe4ce6695d1083e12f0dd7fb3",
+        "missing": [],
+        "unresolved": [
+          "official_policy_action_source"
+        ],
+        "resolutions": [
+          {
+            "tokenId": "ai_public_power_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_policy_action_source",
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
+            "abstentions": 0,
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  }
+}

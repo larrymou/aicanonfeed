@@ -1,0 +1,962 @@
+{
+  "runId": "run-1798296387749-u92ixr",
+  "evidenceClass": "record",
+  "urlHash": "e54dbea89503ff76",
+  "url": "https://arxiv.org/abs/2612.39836",
+  "sourceName": "arXiv cs.AI",
+  "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+  "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining perfo",
+  "pubDate": "2026-12-26T05:00:00.000Z",
+  "decidedAt": "2026-12-26T14:46:34.623Z",
+  "include": true,
+  "error": false,
+  "gateStatus": "matched",
+  "categoryId": "research",
+  "matchedRuleId": "2-1",
+  "passingRuleIds": [
+    "2-1"
+  ],
+  "precedence": {
+    "policy": "record-precedence-v1",
+    "order": [
+      "research",
+      "releases",
+      "business",
+      "policy"
+    ],
+    "passingRuleIds": [
+      "2-1"
+    ]
+  },
+  "reason": "Rule 2-1@2 passed the CanonProof Gate.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "link"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining perfo",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://arxiv.org/abs/2612.39836",
+    "linkHost": "arxiv.org",
+    "pubDate": "2026-12-26T05:00:00.000Z",
+    "sourceName": "arXiv cs.AI",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "06db1a193872",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 3,
+  "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+  "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+  "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 3,
+    "evidenceClass": "record",
+    "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+    "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+    "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+    "evidenceDigest": "sha256:b8b4b5e46c68f77b14e2af21e9ab78974a70ae38d54e7f18961fb93fa908b21c",
+    "status": "matched",
+    "activeRuleCount": 4,
+    "matchedRuleId": "2-1",
+    "matchedRuleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+    "matchedRecordDigest": "sha256:6c0bf7b9d1f86e309122330a90925eb762b1fc8c93b2f5b2c858db0cf64a653f",
+    "passingRuleIds": [
+      "2-1"
+    ],
+    "precedence": {
+      "policy": "record-precedence-v1",
+      "order": [
+        "research",
+        "releases",
+        "business",
+        "policy"
+      ],
+      "passingRuleIds": [
+        "2-1"
+      ]
+    },
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "2",
+        "categoryId": "releases",
+        "status": "fail",
+        "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+        "caseDigest": "sha256:7f67a29e4f477cd207ddb664efa5d4d71a0e6f5702b8a2507b394e1c3371f7cc",
+        "evidenceDigest": "sha256:b8b4b5e46c68f77b14e2af21e9ab78974a70ae38d54e7f18961fb93fa908b21c",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "substantive_ai_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "maker_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "2",
+        "categoryId": "research",
+        "status": "pass",
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "caseDigest": "sha256:60912c515ae1c070ca92a644eb513d6741b7fb05680a82c8118b36ee04b78bb2",
+        "evidenceDigest": "sha256:b8b4b5e46c68f77b14e2af21e9ab78974a70ae38d54e7f18961fb93fa908b21c",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_contribution",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "2",
+        "categoryId": "business",
+        "status": "fail",
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "caseDigest": "sha256:7e8328bfa2aeea44f93b6d8e6e15a311a7fc7cf1890ee03feb5ebb35c66cb211",
+        "evidenceDigest": "sha256:b8b4b5e46c68f77b14e2af21e9ab78974a70ae38d54e7f18961fb93fa908b21c",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "first_party_business_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "2",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "caseDigest": "sha256:a35c64e8a7acfe1b9eb7833a193bde5629e9433645ff17192c11522adc4f63b8",
+        "evidenceDigest": "sha256:b8b4b5e46c68f77b14e2af21e9ab78974a70ae38d54e7f18961fb93fa908b21c",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_public_power_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_policy_action_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  },
+  "gateRecord": {
+    "format": "canonproof.gate-record",
+    "formatVersion": "1",
+    "plan": {
+      "digest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+      "instruments": {
+        "ai_business_event": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "ai_public_power_action": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "first_party_business_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "maker_release_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "new_ai_research_contribution": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "official_policy_action_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "original_research_artifact": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "substantive_ai_release": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "substantive_approved_news_report": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ]
+      },
+      "schema": {
+        "digest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+        "tokens": {
+          "ai_business_event": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_business_event",
+            "question": "Does the title or summary report a company, capital, or strategic business event in AI: equity or debt financing, IPO/M&A, a named commercial partnership or contract, financial/market results, a material layoff or management change, or significant company litigation? Exclude model/product/tool releases, original research, public-policy actions, product reviews, pure commentary, and unsupported rumors. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "ai_public_power_action": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_public_power_action",
+            "question": "Does the title or summary report that a government, legislature, regulator, court, or intergovernmental body has already taken a concrete AI action: enacted legislation, adopted regulation, an executive order, a binding rule, an enforcement action or sanction, a court ruling, an adopted government strategy, or a concluded intergovernmental agreement? Unadopted proposals, consultations, advocacy, company self-regulation, reports or recommendations without adopted action, opinions, predictions, and general commentary are false. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "approved_news_source": {
+            "id": "approved_news_source",
+            "source": "external",
+            "type": "boolean"
+          },
+          "first_party_business_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "first_party_business_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a first-party announcement by the company, investor, or named counterparty involved in the reported business event? Third-party articles, newsletters, aggregators, social posts, generic homepages, and unrelated pages are false. Abstain only if the URL or its relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "maker_release_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "maker_release_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page the maker's own release artifact for the stated new object or capability: its official release post, model card, release notes, repository/release page, or product documentation? Third-party news, newsletters, aggregators, social posts, mirrors, resellers, generic homepages, and unrelated documentation are false. Abstain only if the title, URL, or their relation to the stated release is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "new_ai_research_contribution": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "new_ai_research_contribution",
+            "question": "Does the title or summary report a new AI research contribution: an original paper, preprint, technical report, or an original benchmark or dataset release? Surveys, reviews, position papers, opinion, tutorials, news summaries of papers, engineering posts without a research result, and model or commercial product announcements are false. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "official_policy_action_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "official_policy_action_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page an official publication of the reported action by the public authority that took it (government, legislature, court, regulator, or intergovernmental body)? Company or think-tank blogs, advocacy pages, social posts, generic homepages, and unrelated pages are false. Abstain only if the URL or its relation to the action is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "original_research_artifact": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "original_research_artifact",
+            "question": "Using the title, summary, URL, and linkHost, does the linked URL lead directly to the original research artifact: a paper/preprint page such as an arXiv abstract or PDF, OpenReview forum, proceedings/publisher article, technical report, or the original benchmark or dataset page? News articles, newsletters, blog summaries, social posts, code-only repositories without the reported artifact, project homepages, and unrelated pages are false. Abstain only if the URL or its relation to the stated result is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "substantive_ai_release": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "substantive_ai_release",
+            "question": "Does the title or summary announce a substantive new AI object or capability: a named AI model, model version, or major new model capability, or a new AI product, SDK, framework, library, CLI, runtime, or developer tool that materially adds a new object or ability? Exclude rumors, teasers, routine patches or maintenance, pure UI, pricing, packaging or rename changes, pure marketing, research papers or benchmarks without a released object, and third-party descriptions. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "substantive_approved_news_report": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "substantive_approved_news_report",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a substantive news report of the stated event by a news organization — original reporting that conveys the concrete event and its key facts, rather than an opinion column, newsletter, aggregator snippet, social post, press-release reprint, promotional page, or unrelated article? A host being on an approved list is checked separately; judge whether this page is actually a substantive report. Abstain only if the title, summary, URL, or their relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          }
+        }
+      },
+      "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930"
+    },
+    "result": {
+      "case": {
+        "evidence": {
+          "digest": "sha256:b8b4b5e46c68f77b14e2af21e9ab78974a70ae38d54e7f18961fb93fa908b21c",
+          "parts": [
+            {
+              "content": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+              "digest": "sha256:59aaf10e3da31d74ddf8e330f0957819ecfb5ceb1f3881e81a2e94c9ba18d5ea",
+              "id": "title",
+              "kind": "title"
+            },
+            {
+              "content": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining perfo",
+              "digest": "sha256:ebd98875def398e1034890e94538365d386ff3a448cb50f4ff06b783152cc1dd",
+              "id": "summary",
+              "kind": "summary"
+            },
+            {
+              "content": "https://arxiv.org/abs/2612.39836",
+              "digest": "sha256:76c327df2c94bf79caa500d8d1f3516236a99d6f195e499f287032e8100671ab",
+              "id": "link",
+              "kind": "link"
+            },
+            {
+              "content": "arxiv.org",
+              "digest": "sha256:4c0073333b5fcb8c89a3ad81b337bf376a93c5aaf9cb7d2dbeff41189d01b165",
+              "id": "linkHost",
+              "kind": "linkHost"
+            },
+            {
+              "content": "2026-12-26T05:00:00.000Z",
+              "digest": "sha256:fc80b6d86f59c44426cc91d02f2e15f2bbebb27c6e8aaa638d203cd5a2dca37e",
+              "id": "pubDate",
+              "kind": "pubDate"
+            },
+            {
+              "content": "arXiv cs.AI",
+              "digest": "sha256:ee0627e07dc033d3165d235cd42faa3d94fbfc0a81e868ceb03301c323cb18ad",
+              "id": "sourceName",
+              "kind": "sourceName"
+            }
+          ]
+        },
+        "facts": {
+          "approved_news_source": {
+            "status": "observed",
+            "value": false
+          },
+          "new_ai_research_contribution": {
+            "provenance": "sha256:c82f55b1aec729b16b2984a7cb3fb5e6150963311c3f6b8516f91991eb2d804d",
+            "status": "derived",
+            "value": true
+          },
+          "original_research_artifact": {
+            "provenance": "sha256:fbb7dbdc0cc30db437721a144161e65681232a074c71b8c2c9b36acf22096f0f",
+            "status": "derived",
+            "value": true
+          }
+        },
+        "id": "e54dbea89503ff76"
+      },
+      "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+      "resolutions": [
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "title",
+                  "quote": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves"
+                },
+                {
+                  "partId": "summary",
+                  "quote": "Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics."
+                }
+              ],
+              "evidenceDigest": "sha256:b8b4b5e46c68f77b14e2af21e9ab78974a70ae38d54e7f18961fb93fa908b21c",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:1daa3ea51ce14c1349511c73d1a7dd954ba9a291cd4d8c78f0e00ffe60e89855",
+              "rawOutput": "{\"value\": true, \"evidence\": [{\"partId\": \"title\", \"quote\": \"Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves\"}, {\"partId\": \"summary\", \"quote\": \"Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics.\"}]}",
+              "requestDigest": "sha256:83abac10f30b5913c3099f4b19737003b1debb876562ec1b9e19f7a451b7d4ad",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "new_ai_research_contribution",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:b8b4b5e46c68f77b14e2af21e9ab78974a70ae38d54e7f18961fb93fa908b21c",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "new_ai_research_contribution",
+          "value": true
+        },
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "link",
+                  "quote": "https://arxiv.org/abs/2612.39836"
+                },
+                {
+                  "partId": "title",
+                  "quote": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves"
+                }
+              ],
+              "evidenceDigest": "sha256:b8b4b5e46c68f77b14e2af21e9ab78974a70ae38d54e7f18961fb93fa908b21c",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:ee39005b561ebb746bfb6775ddcd9e22111fab02d8826479fc4c3e1dd9f7ef26",
+              "rawOutput": "{\"value\":true,\"evidence\":[{\"partId\":\"link\",\"quote\":\"https://arxiv.org/abs/2612.39836\"},{\"partId\":\"title\",\"quote\":\"Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves\"}]}",
+              "requestDigest": "sha256:d36f6c27201835f1ab976ddbce0bdd238ed26bfe2c79f93c074ce08b73798bbe",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "original_research_artifact",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:b8b4b5e46c68f77b14e2af21e9ab78974a70ae38d54e7f18961fb93fa908b21c",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "original_research_artifact",
+          "value": true
+        }
+      ],
+      "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+      "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+      "verdict": {
+        "caseDigest": "sha256:60912c515ae1c070ca92a644eb513d6741b7fb05680a82c8118b36ee04b78bb2",
+        "checks": [
+          {
+            "cond": "new_ai_research_contribution|eq|true",
+            "result": true,
+            "via": "new_ai_research_contribution"
+          },
+          {
+            "cond": "original_research_artifact|eq|true",
+            "result": true,
+            "via": "original_research_artifact"
+          }
+        ],
+        "evidenceDigest": "sha256:b8b4b5e46c68f77b14e2af21e9ab78974a70ae38d54e7f18961fb93fa908b21c",
+        "missing": [],
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "ruleId": "2-1",
+        "ruleVersion": "2",
+        "status": "pass",
+        "unresolved": []
+      }
+    },
+    "rule": {
+      "all": [
+        {
+          "fact": "new_ai_research_contribution",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "original_research_artifact",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "any": [],
+      "id": "2-1",
+      "intent": "# Research Include a record only when it reports a new AI research contribution or an original benchmark/dataset and links directly to the research artifact. Surveys, reviews, opinions, tutorials, press coverage, and code-only repositories are excluded. The readings below supply the operative definitions.",
+      "none": [],
+      "optional": [],
+      "requires": [
+        "new_ai_research_contribution",
+        "original_research_artifact"
+      ],
+      "version": "2"
+    },
+    "digest": "sha256:6c0bf7b9d1f86e309122330a90925eb762b1fc8c93b2f5b2c858db0cf64a653f"
+  }
+}
