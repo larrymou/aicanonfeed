@@ -1,35 +1,35 @@
 {
-  "runId": "run-1798315124509-usb19i",
+  "runId": "run-1798327976901-bjg694",
   "evidenceClass": "record",
-  "urlHash": "eba2a1f869277b90",
-  "url": "https://www.techmeme.com/261226/p2#a261226p2",
+  "urlHash": "da5b8e59325c9ea0",
+  "url": "https://www.techmeme.com/261225/p14#a261225p14",
   "sourceName": "Techmeme",
-  "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
-  "summary": "Bloomberg: Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference — China plans to accelerate the introduction of rules to support the use of legally obtained data for artificia",
-  "pubDate": "2026-12-26T06:05:00.000Z",
-  "decidedAt": "2026-12-26T19:58:50.035Z",
+  "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+  "summary": "Fang Wu / @wufang40615703: A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns — A serious warning for anyone using Claude Opus for scientific data preparation: During Prot",
+  "pubDate": "2026-12-25T22:40:00.000Z",
+  "decidedAt": "2026-12-26T23:33:01.511Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
-    "linkHost",
     "link",
+    "linkHost",
     "summary"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Bloomberg: Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference — China plans to accelerate the introduction of rules to support the use of legally obtained data for artificia",
+    "summary": "Fang Wu / @wufang40615703: A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns — A serious warning for anyone using Claude Opus for scientific data preparation: During Prot",
     "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://www.techmeme.com/261226/p2#a261226p2",
+    "link": "https://www.techmeme.com/261225/p14#a261225p14",
     "linkHost": "www.techmeme.com",
-    "pubDate": "2026-12-26T06:05:00.000Z",
+    "pubDate": "2026-12-25T22:40:00.000Z",
     "sourceName": "Techmeme",
     "notObserved": [
       "page_content",
@@ -48,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 2,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -60,8 +56,8 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:f3ff8f766d09a9c357475cc74b25f224859f99e4f7b1dc9907b39e20759369e5",
-    "status": "unknown",
+    "evidenceDigest": "sha256:c1ddc0c70cb4d00fac3507152e1157a99c000313de2df9b62a874e6c90c4b0b1",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -74,8 +70,8 @@
         "categoryId": "releases",
         "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:9b992f7b200210f38237ddee7125e05f8cd4d8abad889be2b97a7a68ae82e4d3",
-        "evidenceDigest": "sha256:f3ff8f766d09a9c357475cc74b25f224859f99e4f7b1dc9907b39e20759369e5",
+        "caseDigest": "sha256:67b0037b3320a27a8b969d6a157332381f0fccab05a37ae81eb9ff8e62d0fbec",
+        "evidenceDigest": "sha256:c1ddc0c70cb4d00fac3507152e1157a99c000313de2df9b62a874e6c90c4b0b1",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -101,25 +97,20 @@
         "ruleId": "2-1",
         "ruleVersion": "2",
         "categoryId": "research",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:d9eade509896e9f954dae2791ef48e1972fdfd7a0818390e8ff93a4f79fb9b36",
-        "evidenceDigest": "sha256:f3ff8f766d09a9c357475cc74b25f224859f99e4f7b1dc9907b39e20759369e5",
+        "caseDigest": "sha256:3f7c53ea9d3d028c0444dd9dda1eb0e6b4ddd0acc50fb1e4eee681c7603723e2",
+        "evidenceDigest": "sha256:c1ddc0c70cb4d00fac3507152e1157a99c000313de2df9b62a874e6c90c4b0b1",
         "missing": [],
-        "unresolved": [
-          "new_ai_research_contribution"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "new_ai_research_contribution",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           },
           {
             "tokenId": "original_research_artifact",
@@ -137,10 +128,12 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:fedcf08d89db26b9620de8a8bccb5479e28f2f090e21c3d9b1dd1bee69697f0a",
-        "evidenceDigest": "sha256:f3ff8f766d09a9c357475cc74b25f224859f99e4f7b1dc9907b39e20759369e5",
+        "caseDigest": "sha256:4964014f57ebd00485afa44dd51c8f0c72f7e0b8ac69ca549a7f0ce320faa2e4",
+        "evidenceDigest": "sha256:c1ddc0c70cb4d00fac3507152e1157a99c000313de2df9b62a874e6c90c4b0b1",
         "missing": [],
-        "unresolved": [],
+        "unresolved": [
+          "first_party_business_source"
+        ],
         "resolutions": [
           {
             "tokenId": "ai_business_event",
@@ -152,11 +145,14 @@
           },
           {
             "tokenId": "first_party_business_source",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
             "abstentions": 0,
-            "invalidAttempts": 0
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
           },
           {
             "tokenId": "substantive_approved_news_report",
@@ -174,8 +170,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:e078d5aeff5d15af6319237d267c1b569dda9f7fecfb2014806bc4c1e9f90ed3",
-        "evidenceDigest": "sha256:f3ff8f766d09a9c357475cc74b25f224859f99e4f7b1dc9907b39e20759369e5",
+        "caseDigest": "sha256:41f7d8628e254d6cdd5570bf012e46a19782f09ffe9431f471882b42ade15fe0",
+        "evidenceDigest": "sha256:c1ddc0c70cb4d00fac3507152e1157a99c000313de2df9b62a874e6c90c4b0b1",
         "missing": [],
         "unresolved": [],
         "resolutions": [

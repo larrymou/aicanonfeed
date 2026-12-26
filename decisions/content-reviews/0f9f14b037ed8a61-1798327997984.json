@@ -1,36 +1,35 @@
 {
-  "runId": "run-1798261987158-cklko8",
+  "runId": "run-1798327976901-bjg694",
   "evidenceClass": "record",
-  "urlHash": "da5b8e59325c9ea0",
-  "url": "https://www.techmeme.com/261225/p14#a261225p14",
-  "sourceName": "Techmeme",
-  "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
-  "summary": "Fang Wu / @wufang40615703: A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns — A serious warning for anyone using Claude Opus for scientific data preparation: During Prot",
-  "pubDate": "2026-12-25T22:40:00.000Z",
-  "decidedAt": "2026-12-26T05:13:12.918Z",
+  "urlHash": "0f9f14b037ed8a61",
+  "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "sourceName": "TechCrunch AI",
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+  "pubDate": "2026-12-26T21:30:32.000Z",
+  "decidedAt": "2026-12-26T23:33:01.511Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "linkHost",
-    "link",
     "summary"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Fang Wu / @wufang40615703: A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns — A serious warning for anyone using Claude Opus for scientific data preparation: During Prot",
-    "summaryChars": 280,
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "summaryChars": 208,
     "summarySource": "summary",
-    "link": "https://www.techmeme.com/261225/p14#a261225p14",
-    "linkHost": "www.techmeme.com",
-    "pubDate": "2026-12-25T22:40:00.000Z",
-    "sourceName": "Techmeme",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-26T21:30:32.000Z",
+    "sourceName": "TechCrunch AI",
     "notObserved": [
       "page_content",
       "page_author",
@@ -48,10 +47,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -60,8 +55,8 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:c1ddc0c70cb4d00fac3507152e1157a99c000313de2df9b62a874e6c90c4b0b1",
-    "status": "unknown",
+    "evidenceDigest": "sha256:1ef6c97f65557d42236ece341c6c68749ca5c1dc586fefaea8a587dd1cd3f7f1",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -74,8 +69,8 @@
         "categoryId": "releases",
         "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:310dd00d5981086e8921bd7272df295d2b50ff242f905fecb19f8a7cec278437",
-        "evidenceDigest": "sha256:c1ddc0c70cb4d00fac3507152e1157a99c000313de2df9b62a874e6c90c4b0b1",
+        "caseDigest": "sha256:e333dba8c56677ae600baa6f9935aae94cb7dd03f1f908075dded4af532e02f4",
+        "evidenceDigest": "sha256:1ef6c97f65557d42236ece341c6c68749ca5c1dc586fefaea8a587dd1cd3f7f1",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -101,14 +96,12 @@
         "ruleId": "2-1",
         "ruleVersion": "2",
         "categoryId": "research",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:42a952bb196cba5b418ddbdccf45224fddde916121a3adcc87430a618c78cdc7",
-        "evidenceDigest": "sha256:c1ddc0c70cb4d00fac3507152e1157a99c000313de2df9b62a874e6c90c4b0b1",
+        "caseDigest": "sha256:f4386551a736ac011b7c46b07468b63bf26bc5ee160fe63615195602c11d95cb",
+        "evidenceDigest": "sha256:1ef6c97f65557d42236ece341c6c68749ca5c1dc586fefaea8a587dd1cd3f7f1",
         "missing": [],
-        "unresolved": [
-          "original_research_artifact"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "new_ai_research_contribution",
@@ -120,14 +113,11 @@
           },
           {
             "tokenId": "original_research_artifact",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -137,8 +127,8 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:fef466ded35a122c5d4cb54d9c21b09ad1e8973d14e824f2ca5e003522501981",
-        "evidenceDigest": "sha256:c1ddc0c70cb4d00fac3507152e1157a99c000313de2df9b62a874e6c90c4b0b1",
+        "caseDigest": "sha256:32e3aff74dc21d3d19822c42fffcc8dfcbd9de267f7b3296ca7e60ea74734bb7",
+        "evidenceDigest": "sha256:1ef6c97f65557d42236ece341c6c68749ca5c1dc586fefaea8a587dd1cd3f7f1",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -161,7 +151,7 @@
           {
             "tokenId": "substantive_approved_news_report",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -174,8 +164,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:52efc73182e9fdc21012133f0909ce26da2f0f8a7832925c360bbe9db3ab2808",
-        "evidenceDigest": "sha256:c1ddc0c70cb4d00fac3507152e1157a99c000313de2df9b62a874e6c90c4b0b1",
+        "caseDigest": "sha256:5d47e293606e673f0fd8d5e38517523355e3067c048d32953f2c99c654cfdc28",
+        "evidenceDigest": "sha256:1ef6c97f65557d42236ece341c6c68749ca5c1dc586fefaea8a587dd1cd3f7f1",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -198,7 +188,7 @@
           {
             "tokenId": "substantive_approved_news_report",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
