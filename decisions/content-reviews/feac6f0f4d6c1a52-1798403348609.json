@@ -1,21 +1,21 @@
 {
-  "runId": "run-1798384275404-pu9xc8",
+  "runId": "run-1798403309989-2lllye",
   "evidenceClass": "record",
-  "urlHash": "dd647aa87e5347ad",
-  "url": "https://www.techmeme.com/261227/p8#a261227p8",
-  "sourceName": "Techmeme",
-  "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
-  "summary": "Humza Jilani / New York Times: Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions — The war is forcing the United Arab Emirates and others to defend their emerging A.I. infra",
-  "pubDate": "2026-12-27T13:00:13.000Z",
-  "decidedAt": "2026-12-27T15:11:21.355Z",
+  "urlHash": "feac6f0f4d6c1a52",
+  "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "sourceName": "TechCrunch AI",
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+  "pubDate": "2026-12-27T17:00:00.000Z",
+  "decidedAt": "2026-12-27T20:28:36.529Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 4-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
@@ -24,13 +24,13 @@
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Humza Jilani / New York Times: Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions — The war is forcing the United Arab Emirates and others to defend their emerging A.I. infra",
-    "summaryChars": 280,
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "summaryChars": 200,
     "summarySource": "summary",
-    "link": "https://www.techmeme.com/261227/p8#a261227p8",
-    "linkHost": "www.techmeme.com",
-    "pubDate": "2026-12-27T13:00:13.000Z",
-    "sourceName": "Techmeme",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "linkHost": "techcrunch.com",
+    "pubDate": "2026-12-27T17:00:00.000Z",
+    "sourceName": "TechCrunch AI",
     "notObserved": [
       "page_content",
       "page_author",
@@ -48,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -60,8 +56,8 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:3a17f5c413686dea22c0b21150e68b79cb2c871fe23da311605518c52032de9b",
-    "status": "unknown",
+    "evidenceDigest": "sha256:c0bc0dbbe478c06735dcf2edb07d0ea93b5133021a1781485a04b5c7fdd73d70",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -74,8 +70,8 @@
         "categoryId": "releases",
         "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:b83e3e909ad2a2e78fe53a2880bb27f151f451612e8d44674076b681937f4f14",
-        "evidenceDigest": "sha256:3a17f5c413686dea22c0b21150e68b79cb2c871fe23da311605518c52032de9b",
+        "caseDigest": "sha256:36a637c156e1b3aaa771ba5303466ffad3c83e6e642c43c8dcc8ab930ae4661a",
+        "evidenceDigest": "sha256:c0bc0dbbe478c06735dcf2edb07d0ea93b5133021a1781485a04b5c7fdd73d70",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -103,8 +99,8 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:c28689691203efff5646faad6cf6dbfb5c826bb90b46bf276c7b60bdd9d9b8ef",
-        "evidenceDigest": "sha256:3a17f5c413686dea22c0b21150e68b79cb2c871fe23da311605518c52032de9b",
+        "caseDigest": "sha256:1bc8252669a3205b5110794c900e1f76fb43315f6f552c99cdb1252932473c9f",
+        "evidenceDigest": "sha256:c0bc0dbbe478c06735dcf2edb07d0ea93b5133021a1781485a04b5c7fdd73d70",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -132,10 +128,12 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:57e8b48d15744da2f1e71e73149bfd0d0b169a6e5d8e5e1b27941c6f14cc4b08",
-        "evidenceDigest": "sha256:3a17f5c413686dea22c0b21150e68b79cb2c871fe23da311605518c52032de9b",
+        "caseDigest": "sha256:2af262ebe47a9dcdd843da6aa4a78d0090e1d53d5cb052f1d130998da4d46ce4",
+        "evidenceDigest": "sha256:c0bc0dbbe478c06735dcf2edb07d0ea93b5133021a1781485a04b5c7fdd73d70",
         "missing": [],
-        "unresolved": [],
+        "unresolved": [
+          "first_party_business_source"
+        ],
         "resolutions": [
           {
             "tokenId": "ai_business_event",
@@ -147,45 +145,6 @@
           },
           {
             "tokenId": "first_party_business_source",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
-            "abstentions": 0,
-            "invalidAttempts": 0
-          },
-          {
-            "tokenId": "substantive_approved_news_report",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
-            "abstentions": 0,
-            "invalidAttempts": 0
-          }
-        ]
-      },
-      {
-        "ruleId": "4-1",
-        "ruleVersion": "2",
-        "categoryId": "policy",
-        "status": "unknown",
-        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:f7c31f5d90103d87b89ccdb1685e16e299a88d7f105b3d7dd7185d29332dc2ae",
-        "evidenceDigest": "sha256:3a17f5c413686dea22c0b21150e68b79cb2c871fe23da311605518c52032de9b",
-        "missing": [],
-        "unresolved": [
-          "official_policy_action_source"
-        ],
-        "resolutions": [
-          {
-            "tokenId": "ai_public_power_action",
-            "status": "resolved",
-            "value": true,
-            "concreteReadings": 1,
-            "abstentions": 0,
-            "invalidAttempts": 0
-          },
-          {
-            "tokenId": "official_policy_action_source",
             "status": "unresolved",
             "reason": "insufficient_valid_readings",
             "concreteReadings": 0,
@@ -198,7 +157,44 @@
           {
             "tokenId": "substantive_approved_news_report",
             "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "2",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "caseDigest": "sha256:4346090369be9d1e5dff7297d74216ca2b1f3807104eea6753b84b61fd16806c",
+        "evidenceDigest": "sha256:c0bc0dbbe478c06735dcf2edb07d0ea93b5133021a1781485a04b5c7fdd73d70",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_public_power_action",
+            "status": "resolved",
             "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_policy_action_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0

@@ -1,5 +1,5 @@
 {
-  "runId": "run-1798384275404-pu9xc8",
+  "runId": "run-1798403309989-2lllye",
   "evidenceClass": "record",
   "urlHash": "a696edd28276d6cb",
   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -7,20 +7,20 @@
   "title": "Dedicated cryptanalysis safeguards for Gemini",
   "summary": "Dedicated cryptanalysis safeguards for Gemini",
   "pubDate": "2026-12-27T14:50:31.000Z",
-  "decidedAt": "2026-12-27T15:11:21.355Z",
+  "decidedAt": "2026-12-27T20:28:36.529Z",
   "include": false,
   "error": true,
   "gateStatus": "unknown",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings); 2-1 unknown (reasons: insufficient_valid_readings); 3-1 unknown (reasons: insufficient_valid_readings); 4-1 unknown (reasons: insufficient_valid_readings).",
+  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings); 4-1 unknown (reasons: insufficient_valid_readings).",
   "evidenceStatus": "needs_verification",
   "evidenceCitations": [
     "title",
-    "summary",
     "link",
-    "linkHost"
+    "linkHost",
+    "summary"
   ],
   "observedEvidence": {
     "titlePresent": true,
@@ -49,7 +49,7 @@
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
   "retryAttempts": {
-    "attempt": 1,
+    "attempt": 2,
     "maxAttempts": 3
   },
   "judgment": {
@@ -72,21 +72,19 @@
         "ruleId": "1-1",
         "ruleVersion": "2",
         "categoryId": "releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:549de5b71acc6365a5f62223fba6e495d51a8123fd61be414ea6e3cde538094e",
+        "caseDigest": "sha256:7e06708403b68866cc7069b98043831a3ce1a3f784afbafcab49d87b57715998",
         "evidenceDigest": "sha256:0e9b3aa0a77b01bd5894ac8628765d30c21015aec33b8e1396848800eb116d30",
         "missing": [],
-        "unresolved": [
-          "substantive_ai_release"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "substantive_ai_release",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
-            "abstentions": 1,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
             "invalidAttempts": 0
           },
           {
@@ -105,7 +103,7 @@
         "categoryId": "research",
         "status": "unknown",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:145ffd491ee413baef51680566024b2daa99ad06422678e4fe35c263db111303",
+        "caseDigest": "sha256:49f96a5b29f9123ebfe2d2e2038ef501f98a4e0f94dc3fa4db01acc3adda9314",
         "evidenceDigest": "sha256:0e9b3aa0a77b01bd5894ac8628765d30c21015aec33b8e1396848800eb116d30",
         "missing": [],
         "unresolved": [
@@ -134,21 +132,19 @@
         "ruleId": "3-1",
         "ruleVersion": "2",
         "categoryId": "business",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:146085a3b9cb43b61bcad97ffada6b2df076bcc491cafdd61b0a023322753bce",
+        "caseDigest": "sha256:6665a76409ef164a8c51e83c47651f0c4cc47193d9a5257b8929cb880c4ae08a",
         "evidenceDigest": "sha256:0e9b3aa0a77b01bd5894ac8628765d30c21015aec33b8e1396848800eb116d30",
         "missing": [],
-        "unresolved": [
-          "ai_business_event"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "ai_business_event",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
-            "abstentions": 1,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
             "invalidAttempts": 0
           },
           {
@@ -175,11 +171,12 @@
         "categoryId": "policy",
         "status": "unknown",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:df602dbe7d589b9b9338931ff9fcf4dd8001b37c19935206799a5a00842b31ad",
+        "caseDigest": "sha256:ba6c495ad11846a3b78fcd4742455d705b0a7af5f4e25e5dea844e0bdc2e3112",
         "evidenceDigest": "sha256:0e9b3aa0a77b01bd5894ac8628765d30c21015aec33b8e1396848800eb116d30",
         "missing": [],
         "unresolved": [
-          "ai_public_power_action"
+          "ai_public_power_action",
+          "official_policy_action_source"
         ],
         "resolutions": [
           {
@@ -192,11 +189,14 @@
           },
           {
             "tokenId": "official_policy_action_source",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
             "abstentions": 0,
-            "invalidAttempts": 0
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
           },
           {
             "tokenId": "substantive_approved_news_report",
