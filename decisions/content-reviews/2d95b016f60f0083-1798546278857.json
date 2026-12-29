@@ -1,5 +1,5 @@
 {
-  "runId": "run-1798512653126-3fi1ci",
+  "runId": "run-1798546083420-y6l4ma",
   "evidenceClass": "record",
   "urlHash": "2d95b016f60f0083",
   "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
@@ -7,20 +7,20 @@
   "title": "Brain-Like Computing Is Coming to Consumers in 2027",
   "summary": "Neuromorphic computers—which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach c",
   "pubDate": "2026-12-28T15:00:03.000Z",
-  "decidedAt": "2026-12-29T02:50:56.872Z",
+  "decidedAt": "2026-12-29T12:08:08.451Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 1-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
-    "link",
-    "linkHost"
+    "linkHost",
+    "link"
   ],
   "observedEvidence": {
     "titlePresent": true,
@@ -48,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 2,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -61,7 +57,7 @@
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
     "evidenceDigest": "sha256:87ee1befe1e6b6802db25ea239c80b266665923d3ee528e562ddb616a6f6e6f9",
-    "status": "unknown",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -72,14 +68,12 @@
         "ruleId": "1-1",
         "ruleVersion": "2",
         "categoryId": "releases",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:1bc3dd64eb45976f4ea00dabdc4f9f5d80dffe222e13c22a4aade810a88830d3",
+        "caseDigest": "sha256:86f7a89e2b9390804486046d2acd36bcc961803ebc4e7267405736ee4dcabf26",
         "evidenceDigest": "sha256:87ee1befe1e6b6802db25ea239c80b266665923d3ee528e562ddb616a6f6e6f9",
         "missing": [],
-        "unresolved": [
-          "maker_release_source"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "substantive_ai_release",
@@ -91,14 +85,11 @@
           },
           {
             "tokenId": "maker_release_source",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -108,7 +99,7 @@
         "categoryId": "research",
         "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:93d20f7a27863cc1d7c6ae91a2b7d9a668ab4ac61430b0ced8efb55e41954a88",
+        "caseDigest": "sha256:e2ae85eeeb74704db95c18a450bfe7ee9868b1af04893b829f22300be7fb446a",
         "evidenceDigest": "sha256:87ee1befe1e6b6802db25ea239c80b266665923d3ee528e562ddb616a6f6e6f9",
         "missing": [],
         "unresolved": [],
@@ -137,7 +128,7 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:de9f9ead1eef645025d27e2b97b4357db54b7ecc9f1d5906f577b7910cf30aee",
+        "caseDigest": "sha256:7c4e73198a02266a07a8673fadbf922e09e67d9eb9991b58fdc8998ac3d20287",
         "evidenceDigest": "sha256:87ee1befe1e6b6802db25ea239c80b266665923d3ee528e562ddb616a6f6e6f9",
         "missing": [],
         "unresolved": [],
@@ -161,7 +152,7 @@
           {
             "tokenId": "substantive_approved_news_report",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -174,7 +165,7 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:a8177061186249ab7bd3b70adc80f8017c60cc4f93bbabfbc58997c211142362",
+        "caseDigest": "sha256:2daf3659fde82203ef42e9e17a1c9153199d76c81d5e0a48753d81a0b1abb0b4",
         "evidenceDigest": "sha256:87ee1befe1e6b6802db25ea239c80b266665923d3ee528e562ddb616a6f6e6f9",
         "missing": [],
         "unresolved": [],
@@ -198,7 +189,7 @@
           {
             "tokenId": "substantive_approved_news_report",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
