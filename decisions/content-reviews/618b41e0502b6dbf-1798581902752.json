@@ -1,0 +1,201 @@
+{
+  "runId": "run-1798581869179-j1o5r9",
+  "evidenceClass": "record",
+  "urlHash": "618b41e0502b6dbf",
+  "url": "https://www.techmeme.com/261229/p16#a261229p16",
+  "sourceName": "Techmeme",
+  "title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
+  "summary": "Joseph Howlett / Scientific American: An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's “grand unified theory”; an ongoing audit has found no errors — An anonymous AI-using researcher just gave mathematicians a late Christmas gift",
+  "pubDate": "2026-12-29T19:45:11.000Z",
+  "decidedAt": "2026-12-29T22:04:44.191Z",
+  "include": false,
+  "error": false,
+  "gateStatus": "no_matching_rule",
+  "categoryId": null,
+  "matchedRuleId": null,
+  "passingRuleIds": [],
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
+  "evidenceCitations": [
+    "title",
+    "linkHost",
+    "summary",
+    "link"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Joseph Howlett / Scientific American: An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's “grand unified theory”; an ongoing audit has found no errors — An anonymous AI-using researcher just gave mathematicians a late Christmas gift",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.techmeme.com/261229/p16#a261229p16",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-29T19:45:11.000Z",
+    "sourceName": "Techmeme",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "06db1a193872",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 3,
+  "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+  "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+  "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 3,
+    "evidenceClass": "record",
+    "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+    "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+    "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+    "evidenceDigest": "sha256:d12399f04ec203e6ea8ba929b1c095991157a88f9dd574086127b6b27300aa07",
+    "status": "no_matching_rule",
+    "activeRuleCount": 4,
+    "matchedRuleId": null,
+    "matchedRuleDigest": null,
+    "matchedRecordDigest": null,
+    "passingRuleIds": [],
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "2",
+        "categoryId": "releases",
+        "status": "fail",
+        "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+        "caseDigest": "sha256:7bca040c41698eee9200eddac6e96986d14bba11f65d0638f2a9fc26cc6c6a15",
+        "evidenceDigest": "sha256:d12399f04ec203e6ea8ba929b1c095991157a88f9dd574086127b6b27300aa07",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "substantive_ai_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "maker_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "2",
+        "categoryId": "research",
+        "status": "fail",
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "caseDigest": "sha256:fd4cdadb2ec4f7afaa90d9f406baf9c6cf9b292ebb46319b73354f649fd82e84",
+        "evidenceDigest": "sha256:d12399f04ec203e6ea8ba929b1c095991157a88f9dd574086127b6b27300aa07",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_contribution",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "2",
+        "categoryId": "business",
+        "status": "fail",
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "caseDigest": "sha256:94d6ffee5c365ed8490e52685bef004f1b96d575f817bb84a9d3c819e43fcb53",
+        "evidenceDigest": "sha256:d12399f04ec203e6ea8ba929b1c095991157a88f9dd574086127b6b27300aa07",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "first_party_business_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "2",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "caseDigest": "sha256:586ee706804922da334fdd3cf7ff459db183435e0ab4774d8926340e7c956246",
+        "evidenceDigest": "sha256:d12399f04ec203e6ea8ba929b1c095991157a88f9dd574086127b6b27300aa07",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_public_power_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_policy_action_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  }
+}
