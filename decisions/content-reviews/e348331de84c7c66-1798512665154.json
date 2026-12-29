@@ -1,36 +1,36 @@
 {
-  "runId": "run-1798483561630-lp7m74",
+  "runId": "run-1798512653126-3fi1ci",
   "evidenceClass": "record",
-  "urlHash": "29a94ad86f3e6924",
-  "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-  "sourceName": "AWS Machine Learning Blog",
-  "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-  "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and S",
-  "pubDate": "2026-12-28T18:05:17.000Z",
-  "decidedAt": "2026-12-28T18:46:08.880Z",
+  "urlHash": "e348331de84c7c66",
+  "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "sourceName": "Hacker News Front Page",
+  "title": "Removing a fraud prevention test from Claude",
+  "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 87 # Comments: 59",
+  "pubDate": "2026-12-29T01:18:53.000Z",
+  "decidedAt": "2026-12-29T02:50:56.872Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
-    "summary",
+    "linkHost",
     "link",
-    "linkHost"
+    "summary"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and S",
-    "summaryChars": 280,
+    "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 87 # Comments: 59",
+    "summaryChars": 191,
     "summarySource": "summary",
-    "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-    "linkHost": "aws.amazon.com",
-    "pubDate": "2026-12-28T18:05:17.000Z",
-    "sourceName": "AWS Machine Learning Blog",
+    "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "linkHost": "support.claude.com",
+    "pubDate": "2026-12-29T01:18:53.000Z",
+    "sourceName": "Hacker News Front Page",
     "notObserved": [
       "page_content",
       "page_author",
@@ -48,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -60,8 +56,8 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:1dcf4c32be77a95d0e0351952cdd1ced0f214d8613d2401ccfd98972c521b5cb",
-    "status": "unknown",
+    "evidenceDigest": "sha256:456cd9053f0f8e940fea96a0f11d6f4adc1227d3978c59d85d6815ef57c94f9f",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -74,8 +70,8 @@
         "categoryId": "releases",
         "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:11fe671812aae78e5cded116626848e753ffb2ba7342fa97c64f61cbdd553510",
-        "evidenceDigest": "sha256:1dcf4c32be77a95d0e0351952cdd1ced0f214d8613d2401ccfd98972c521b5cb",
+        "caseDigest": "sha256:b92d8ccd9039d54d009bff5689bcac068aedb2dbbda146e3d7e459342e43dc20",
+        "evidenceDigest": "sha256:456cd9053f0f8e940fea96a0f11d6f4adc1227d3978c59d85d6815ef57c94f9f",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -90,7 +86,7 @@
           {
             "tokenId": "maker_release_source",
             "status": "resolved",
-            "value": false,
+            "value": true,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -101,14 +97,12 @@
         "ruleId": "2-1",
         "ruleVersion": "2",
         "categoryId": "research",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:096918c1c91aa95e214ac03e86f0c6b7efda4628df4cf84ba8f01ab5b0f3c472",
-        "evidenceDigest": "sha256:1dcf4c32be77a95d0e0351952cdd1ced0f214d8613d2401ccfd98972c521b5cb",
+        "caseDigest": "sha256:db285ebe72ea7617e55f598313b495600ad9eec7ced7e9425c2ef8361aa0bc05",
+        "evidenceDigest": "sha256:456cd9053f0f8e940fea96a0f11d6f4adc1227d3978c59d85d6815ef57c94f9f",
         "missing": [],
-        "unresolved": [
-          "original_research_artifact"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "new_ai_research_contribution",
@@ -120,14 +114,11 @@
           },
           {
             "tokenId": "original_research_artifact",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -137,8 +128,8 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:216d6c83cd538835709a6c9d3d6788269823d651cbbc5e76818f969f23c0e2e8",
-        "evidenceDigest": "sha256:1dcf4c32be77a95d0e0351952cdd1ced0f214d8613d2401ccfd98972c521b5cb",
+        "caseDigest": "sha256:9e8a96979f6871eeb568196434db688cde1d062dded695367b8b8f2df3390586",
+        "evidenceDigest": "sha256:456cd9053f0f8e940fea96a0f11d6f4adc1227d3978c59d85d6815ef57c94f9f",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -174,8 +165,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:177c4e287ac730b67dc7800c2d1653c4c5ef13d9bf7516d20c277e9ce4b5d695",
-        "evidenceDigest": "sha256:1dcf4c32be77a95d0e0351952cdd1ced0f214d8613d2401ccfd98972c521b5cb",
+        "caseDigest": "sha256:299da76cf0704b79bd2ef9ce66d7d6fd084055870703e54f94478f629bb619a8",
+        "evidenceDigest": "sha256:456cd9053f0f8e940fea96a0f11d6f4adc1227d3978c59d85d6815ef57c94f9f",
         "missing": [],
         "unresolved": [],
         "resolutions": [
