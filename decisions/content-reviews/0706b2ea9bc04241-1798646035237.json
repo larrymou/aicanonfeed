@@ -1,21 +1,21 @@
 {
-  "runId": "run-1798609138252-7btsgs",
+  "runId": "run-1798646026347-l12kz0",
   "evidenceClass": "record",
-  "urlHash": "6786eb116754e9ca",
-  "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-  "sourceName": "TechCrunch AI",
-  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-  "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-  "pubDate": "2026-12-30T00:02:26.000Z",
-  "decidedAt": "2026-12-30T05:39:04.355Z",
+  "urlHash": "0706b2ea9bc04241",
+  "url": "https://www.techmeme.com/261230/p26#a261230p26",
+  "sourceName": "Techmeme",
+  "title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained in November, SpaceX ended the projects and cut access (New York Times)",
+  "summary": "New York Times: Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained in November, SpaceX ended the projects and cut access — Engineers at Mr. Musk's SpaceX covertly used Anthropic's artificial intelligence models to train its ",
+  "pubDate": "2026-12-30T15:45:00.000Z",
+  "decidedAt": "2026-12-30T15:53:51.869Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
     "summary",
@@ -24,13 +24,13 @@
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-    "summaryChars": 81,
+    "summary": "New York Times: Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained in November, SpaceX ended the projects and cut access — Engineers at Mr. Musk's SpaceX covertly used Anthropic's artificial intelligence models to train its ",
+    "summaryChars": 280,
     "summarySource": "summary",
-    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-    "linkHost": "techcrunch.com",
-    "pubDate": "2026-12-30T00:02:26.000Z",
-    "sourceName": "TechCrunch AI",
+    "link": "https://www.techmeme.com/261230/p26#a261230p26",
+    "linkHost": "www.techmeme.com",
+    "pubDate": "2026-12-30T15:45:00.000Z",
+    "sourceName": "Techmeme",
     "notObserved": [
       "page_content",
       "page_author",
@@ -48,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -60,8 +56,8 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:f9f997618edc384e52ed893428e4e03575ec2f329e08b50814ff06363f40a1d8",
-    "status": "unknown",
+    "evidenceDigest": "sha256:44139cc6dd0b4726114ab35027ae70a1001420ee8b9ebf22694f2f27ea6eac43",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -74,8 +70,8 @@
         "categoryId": "releases",
         "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:6e8f44f9f67ea5707a950abde706c3c686c17db5845803224467b8a147c78c84",
-        "evidenceDigest": "sha256:f9f997618edc384e52ed893428e4e03575ec2f329e08b50814ff06363f40a1d8",
+        "caseDigest": "sha256:b54fd154b9d2a6b5ba061fd0bc9f4076449199ec4bd1b0704e76b48866622b57",
+        "evidenceDigest": "sha256:44139cc6dd0b4726114ab35027ae70a1001420ee8b9ebf22694f2f27ea6eac43",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -101,14 +97,12 @@
         "ruleId": "2-1",
         "ruleVersion": "2",
         "categoryId": "research",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:6036c79b853f262425f730b78cdb916c5281f3a2b19242225b955b9dcb5f7ea6",
-        "evidenceDigest": "sha256:f9f997618edc384e52ed893428e4e03575ec2f329e08b50814ff06363f40a1d8",
+        "caseDigest": "sha256:e8a6488c1499784b22fd9aca1550d1a1583e6313c0a7a62da70fd77bad9e1373",
+        "evidenceDigest": "sha256:44139cc6dd0b4726114ab35027ae70a1001420ee8b9ebf22694f2f27ea6eac43",
         "missing": [],
-        "unresolved": [
-          "original_research_artifact"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "new_ai_research_contribution",
@@ -120,14 +114,11 @@
           },
           {
             "tokenId": "original_research_artifact",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -137,10 +128,12 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:09a3971c25994c4446f7a3d801db2bcb1330015296036f3d2ac221b147e06ddf",
-        "evidenceDigest": "sha256:f9f997618edc384e52ed893428e4e03575ec2f329e08b50814ff06363f40a1d8",
+        "caseDigest": "sha256:4cefc14df8f698772c5ad91e9977fbbb1175d15d238eb5505065043bd40f09b5",
+        "evidenceDigest": "sha256:44139cc6dd0b4726114ab35027ae70a1001420ee8b9ebf22694f2f27ea6eac43",
         "missing": [],
-        "unresolved": [],
+        "unresolved": [
+          "first_party_business_source"
+        ],
         "resolutions": [
           {
             "tokenId": "ai_business_event",
@@ -152,16 +145,19 @@
           },
           {
             "tokenId": "first_party_business_source",
-            "status": "resolved",
-            "value": false,
-            "concreteReadings": 1,
+            "status": "unresolved",
+            "reason": "insufficient_valid_readings",
+            "concreteReadings": 0,
             "abstentions": 0,
-            "invalidAttempts": 0
+            "invalidAttempts": 1,
+            "failures": {
+              "ungrounded_citation": 1
+            }
           },
           {
             "tokenId": "substantive_approved_news_report",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -174,8 +170,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:3195cca8b9aad55b1c4dbc55db616656be32b5fb84b7920bc5ee0654ca3a9d6c",
-        "evidenceDigest": "sha256:f9f997618edc384e52ed893428e4e03575ec2f329e08b50814ff06363f40a1d8",
+        "caseDigest": "sha256:f1030fb07ff872b41962d80200963505976496998d1ee04192bcdd2bc375ae99",
+        "evidenceDigest": "sha256:44139cc6dd0b4726114ab35027ae70a1001420ee8b9ebf22694f2f27ea6eac43",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -198,7 +194,7 @@
           {
             "tokenId": "substantive_approved_news_report",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
