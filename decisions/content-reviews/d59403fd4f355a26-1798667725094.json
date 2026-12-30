@@ -1,0 +1,1083 @@
+{
+  "runId": "run-1798667668238-tw4zjo",
+  "evidenceClass": "record",
+  "urlHash": "d59403fd4f355a26",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "sourceName": "The Verge AI",
+  "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe,",
+  "pubDate": "2026-12-30T13:00:00.000Z",
+  "decidedAt": "2026-12-30T21:54:37.142Z",
+  "include": true,
+  "error": false,
+  "gateStatus": "matched",
+  "categoryId": "business",
+  "matchedRuleId": "3-1",
+  "passingRuleIds": [
+    "3-1"
+  ],
+  "precedence": {
+    "policy": "record-precedence-v1",
+    "order": [
+      "research",
+      "releases",
+      "business",
+      "policy"
+    ],
+    "passingRuleIds": [
+      "3-1"
+    ]
+  },
+  "reason": "Rule 3-1@2 passed the CanonProof Gate.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "title",
+    "summary",
+    "linkHost",
+    "link"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe,",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2026-12-30T13:00:00.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "06db1a193872",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 3,
+  "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+  "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+  "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 3,
+    "evidenceClass": "record",
+    "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+    "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+    "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+    "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+    "status": "matched",
+    "activeRuleCount": 4,
+    "matchedRuleId": "3-1",
+    "matchedRuleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+    "matchedRecordDigest": "sha256:164fd216dd99adc7f2c9b31783a6207c74e6335e29b1ac02c567d917ded096ae",
+    "passingRuleIds": [
+      "3-1"
+    ],
+    "precedence": {
+      "policy": "record-precedence-v1",
+      "order": [
+        "research",
+        "releases",
+        "business",
+        "policy"
+      ],
+      "passingRuleIds": [
+        "3-1"
+      ]
+    },
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "2",
+        "categoryId": "releases",
+        "status": "fail",
+        "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+        "caseDigest": "sha256:49b2524044cd38db633062540d45649b8b57b5be94a6ea26cdc1b153497dbc05",
+        "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "substantive_ai_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "maker_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "2",
+        "categoryId": "research",
+        "status": "fail",
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "caseDigest": "sha256:8984c34455155860000967fbf2b71718eb7957a4056feaac6dcedd2a740d6416",
+        "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_contribution",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "2",
+        "categoryId": "business",
+        "status": "pass",
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "caseDigest": "sha256:961a9a9abe5780e3231c412e82236f35a8c11b93093fcce5688bbee42ef0bbc4",
+        "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_business_event",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "first_party_business_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "2",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "caseDigest": "sha256:31c61b7b9fb6e0dbce74471eb5a129e6d45e9857d964842cd709db39f70c898e",
+        "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_public_power_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_policy_action_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  },
+  "gateRecord": {
+    "format": "canonproof.gate-record",
+    "formatVersion": "1",
+    "plan": {
+      "digest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+      "instruments": {
+        "ai_business_event": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "ai_public_power_action": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "first_party_business_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "maker_release_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "new_ai_research_contribution": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "official_policy_action_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "original_research_artifact": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "substantive_ai_release": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "substantive_approved_news_report": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ]
+      },
+      "schema": {
+        "digest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+        "tokens": {
+          "ai_business_event": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_business_event",
+            "question": "Does the title or summary report a company, capital, or strategic business event in AI: equity or debt financing, IPO/M&A, a named commercial partnership or contract, financial/market results, a material layoff or management change, or significant company litigation? Exclude model/product/tool releases, original research, public-policy actions, product reviews, pure commentary, and unsupported rumors. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "ai_public_power_action": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_public_power_action",
+            "question": "Does the title or summary report that a government, legislature, regulator, court, or intergovernmental body has already taken a concrete AI action: enacted legislation, adopted regulation, an executive order, a binding rule, an enforcement action or sanction, a court ruling, an adopted government strategy, or a concluded intergovernmental agreement? Unadopted proposals, consultations, advocacy, company self-regulation, reports or recommendations without adopted action, opinions, predictions, and general commentary are false. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "approved_news_source": {
+            "id": "approved_news_source",
+            "source": "external",
+            "type": "boolean"
+          },
+          "first_party_business_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "first_party_business_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a first-party announcement by the company, investor, or named counterparty involved in the reported business event? Third-party articles, newsletters, aggregators, social posts, generic homepages, and unrelated pages are false. Abstain only if the URL or its relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "maker_release_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "maker_release_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page the maker's own release artifact for the stated new object or capability: its official release post, model card, release notes, repository/release page, or product documentation? Third-party news, newsletters, aggregators, social posts, mirrors, resellers, generic homepages, and unrelated documentation are false. Abstain only if the title, URL, or their relation to the stated release is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "new_ai_research_contribution": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "new_ai_research_contribution",
+            "question": "Does the title or summary report a new AI research contribution: an original paper, preprint, technical report, or an original benchmark or dataset release? Surveys, reviews, position papers, opinion, tutorials, news summaries of papers, engineering posts without a research result, and model or commercial product announcements are false. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "official_policy_action_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "official_policy_action_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page an official publication of the reported action by the public authority that took it (government, legislature, court, regulator, or intergovernmental body)? Company or think-tank blogs, advocacy pages, social posts, generic homepages, and unrelated pages are false. Abstain only if the URL or its relation to the action is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "original_research_artifact": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "original_research_artifact",
+            "question": "Using the title, summary, URL, and linkHost, does the linked URL lead directly to the original research artifact: a paper/preprint page such as an arXiv abstract or PDF, OpenReview forum, proceedings/publisher article, technical report, or the original benchmark or dataset page? News articles, newsletters, blog summaries, social posts, code-only repositories without the reported artifact, project homepages, and unrelated pages are false. Abstain only if the URL or its relation to the stated result is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "substantive_ai_release": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "substantive_ai_release",
+            "question": "Does the title or summary announce a substantive new AI object or capability: a named AI model, model version, or major new model capability, or a new AI product, SDK, framework, library, CLI, runtime, or developer tool that materially adds a new object or ability? Exclude rumors, teasers, routine patches or maintenance, pure UI, pricing, packaging or rename changes, pure marketing, research papers or benchmarks without a released object, and third-party descriptions. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "substantive_approved_news_report": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "substantive_approved_news_report",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a substantive news report of the stated event by a news organization — original reporting that conveys the concrete event and its key facts, rather than an opinion column, newsletter, aggregator snippet, social post, press-release reprint, promotional page, or unrelated article? A host being on an approved list is checked separately; judge whether this page is actually a substantive report. Abstain only if the title, summary, URL, or their relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          }
+        }
+      },
+      "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930"
+    },
+    "result": {
+      "case": {
+        "evidence": {
+          "digest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+          "parts": [
+            {
+              "content": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+              "digest": "sha256:5dee6ba3701fd7b83536f859481bbb93fbaf25d1d90f6789db0673c647d1ade0",
+              "id": "title",
+              "kind": "title"
+            },
+            {
+              "content": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe,",
+              "digest": "sha256:4ac3c53d970f16fd22f03db05918e2722d668a5b60608a9f43bcb9a76675b7ce",
+              "id": "summary",
+              "kind": "summary"
+            },
+            {
+              "content": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+              "digest": "sha256:4549ead201f7e419f62e23860d3ef8fb151ebf4b0680edb2d18329e9cb4a8730",
+              "id": "link",
+              "kind": "link"
+            },
+            {
+              "content": "www.theverge.com",
+              "digest": "sha256:d7ea565708a228072d0a5d056846a8174ba192968649e58d35fdab8ed558a67c",
+              "id": "linkHost",
+              "kind": "linkHost"
+            },
+            {
+              "content": "2026-12-30T13:00:00.000Z",
+              "digest": "sha256:807e5cbc1dfff15038fbd16554b997e8bce13a50372e5f91a45bb6620329ba72",
+              "id": "pubDate",
+              "kind": "pubDate"
+            },
+            {
+              "content": "The Verge AI",
+              "digest": "sha256:366419ff78e048b2cc65f4b4ab2966713470f4dc6e1f4adfeb5a5a230e58ee8c",
+              "id": "sourceName",
+              "kind": "sourceName"
+            }
+          ]
+        },
+        "facts": {
+          "ai_business_event": {
+            "provenance": "sha256:bd3801b4f556732133b37bdee0f2f972e900e1c464b31a7fdb44a05c52fea048",
+            "status": "derived",
+            "value": true
+          },
+          "approved_news_source": {
+            "status": "observed",
+            "value": true
+          },
+          "first_party_business_source": {
+            "provenance": "sha256:7440ad63e0c71a982197bba12737534f9b3a1decdc27c79e47489afe7591ba3b",
+            "status": "derived",
+            "value": false
+          },
+          "substantive_approved_news_report": {
+            "provenance": "sha256:794acf0643ed2ce4aad096a9b305962d22ee05453c6d4804c0a7659ac1a9db5a",
+            "status": "derived",
+            "value": true
+          }
+        },
+        "id": "d59403fd4f355a26"
+      },
+      "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+      "resolutions": [
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "title",
+                  "quote": "Nvidia funded an explosion of AI companies"
+                },
+                {
+                  "partId": "summary",
+                  "quote": "The chipmaker has invested in neoclouds such as CoreWeave, Crusoe,"
+                }
+              ],
+              "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:50700be922b837f16b6c6560ef87e20326dfe1a8e656dd618b5b37af329c2241",
+              "rawOutput": "{\"value\": true, \"evidence\": [{\"partId\": \"title\", \"quote\": \"Nvidia funded an explosion of AI companies\"}, {\"partId\": \"summary\", \"quote\": \"The chipmaker has invested in neoclouds such as CoreWeave, Crusoe,\"}]}",
+              "requestDigest": "sha256:a3c3fad25d1a965b1f681f405ab42c892ecb5fc8faa5f59185ef000ec2b88184",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "ai_business_event",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "ai_business_event",
+          "value": true
+        },
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "linkHost",
+                  "quote": "www.theverge.com"
+                },
+                {
+                  "partId": "link",
+                  "quote": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+                },
+                {
+                  "partId": "title",
+                  "quote": "Nvidia funded an explosion of AI companies — now it might leave them hanging"
+                }
+              ],
+              "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:5148f5d269c482dbf21391b8415cdd0d13278a7277545b0aeb17013c97364a9b",
+              "rawOutput": "{\"value\": false, \"evidence\": [{\"partId\": \"linkHost\", \"quote\": \"www.theverge.com\"}, {\"partId\": \"link\", \"quote\": \"https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing\"}, {\"partId\": \"title\", \"quote\": \"Nvidia funded an explosion of AI companies — now it might leave them hanging\"}]}",
+              "requestDigest": "sha256:e73bfbe356cfce7007a69218f07337d600ec44c87ba7d30461de501f2b47849e",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "first_party_business_source",
+              "valid": true,
+              "value": false
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": false
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": false
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "first_party_business_source",
+          "value": false
+        },
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "title",
+                  "quote": "Nvidia funded an explosion of AI companies — now it might leave them hanging"
+                },
+                {
+                  "partId": "summary",
+                  "quote": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe,"
+                },
+                {
+                  "partId": "linkHost",
+                  "quote": "www.theverge.com"
+                }
+              ],
+              "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:d7716eb6f7dbe789ce18153477a2dfcf4bdc4fb013b1dbf1fe244d684f7ef3bb",
+              "rawOutput": "{\"value\":true,\"evidence\":[{\"partId\":\"title\",\"quote\":\"Nvidia funded an explosion of AI companies — now it might leave them hanging\"},{\"partId\":\"summary\",\"quote\":\"Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe,\"},{\"partId\":\"linkHost\",\"quote\":\"www.theverge.com\"}]}",
+              "requestDigest": "sha256:684d91ef3d55bcfbcbe3344e96d8ad2028e8cfb3e0c63f897f1c50b2493520ce",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "substantive_approved_news_report",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "substantive_approved_news_report",
+          "value": true
+        }
+      ],
+      "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+      "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+      "verdict": {
+        "caseDigest": "sha256:961a9a9abe5780e3231c412e82236f35a8c11b93093fcce5688bbee42ef0bbc4",
+        "checks": [
+          {
+            "cond": "ai_business_event|eq|true",
+            "result": true,
+            "via": "ai_business_event"
+          },
+          {
+            "cond": "first_party_business_source|eq|true",
+            "result": false,
+            "via": "first_party_business_source"
+          },
+          {
+            "cond": "substantive_approved_news_report|eq|true",
+            "result": true,
+            "via": "substantive_approved_news_report"
+          },
+          {
+            "cond": "approved_news_source|eq|true",
+            "result": true,
+            "via": "approved_news_source"
+          }
+        ],
+        "evidenceDigest": "sha256:8e3d188cdfd3a49fffb1977bc151d0095f5d3142c78fe4796b968d6383bed503",
+        "missing": [],
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "ruleId": "3-1",
+        "ruleVersion": "2",
+        "status": "pass",
+        "unresolved": []
+      }
+    },
+    "rule": {
+      "all": [
+        {
+          "fact": "ai_business_event",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "any": [
+        [
+          {
+            "fact": "first_party_business_source",
+            "op": "eq",
+            "value": true
+          }
+        ],
+        [
+          {
+            "fact": "substantive_approved_news_report",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "fact": "approved_news_source",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      ],
+      "id": "3-1",
+      "intent": "# Business Include a record only when it reports a company, capital, or strategic AI business event from the involved first party or from a substantive report by an approved news organization. Product releases, research, policy, pure commentary, and unsupported rumors are excluded. The readings and approved-media host check supply the operative definitions.",
+      "none": [],
+      "optional": [
+        "first_party_business_source",
+        "substantive_approved_news_report",
+        "approved_news_source"
+      ],
+      "requires": [
+        "ai_business_event"
+      ],
+      "version": "2"
+    },
+    "digest": "sha256:164fd216dd99adc7f2c9b31783a6207c74e6335e29b1ac02c567d917ded096ae"
+  }
+}
