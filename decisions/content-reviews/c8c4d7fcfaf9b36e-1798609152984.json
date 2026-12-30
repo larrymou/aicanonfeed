@@ -1,35 +1,36 @@
 {
-  "runId": "run-1798581869179-j1o5r9",
+  "runId": "run-1798609138252-7btsgs",
   "evidenceClass": "record",
-  "urlHash": "9946bd40ebdad60e",
-  "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-  "sourceName": "AWS Machine Learning Blog",
-  "title": "Reuse Layer: What compounds when AI engineers leave the room",
-  "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and ",
-  "pubDate": "2026-12-29T16:52:04.000Z",
-  "decidedAt": "2026-12-29T22:04:44.191Z",
+  "urlHash": "c8c4d7fcfaf9b36e",
+  "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+  "sourceName": "Hacker News Front Page",
+  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 24 # Comments: 7",
+  "pubDate": "2026-12-30T04:39:27.000Z",
+  "decidedAt": "2026-12-30T05:39:04.355Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
-    "summary",
     "title",
-    "linkHost"
+    "link",
+    "linkHost",
+    "summary"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and ",
-    "summaryChars": 280,
+    "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 24 # Comments: 7",
+    "summaryChars": 160,
     "summarySource": "summary",
-    "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-    "linkHost": "aws.amazon.com",
-    "pubDate": "2026-12-29T16:52:04.000Z",
-    "sourceName": "AWS Machine Learning Blog",
+    "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "linkHost": "twitter.com",
+    "pubDate": "2026-12-30T04:39:27.000Z",
+    "sourceName": "Hacker News Front Page",
     "notObserved": [
       "page_content",
       "page_author",
@@ -47,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -59,8 +56,8 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:ce857a1b519690b939304efc9f37a3e0d9ec51811714efbf226b3bc1418ff161",
-    "status": "unknown",
+    "evidenceDigest": "sha256:63b3c1706c151560123dc58a89bdc4b8a39884c641287ac846ecd2594d22e05e",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -73,8 +70,8 @@
         "categoryId": "releases",
         "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:1a4363fd91ca104ac38d70e05f41c8797839012470bb5d4e5ee7cb6198b20ce4",
-        "evidenceDigest": "sha256:ce857a1b519690b939304efc9f37a3e0d9ec51811714efbf226b3bc1418ff161",
+        "caseDigest": "sha256:0fa9e68b5df8db23f4f97c6acc345c9a250a05f8967df4c5a6023b042ae7ea8b",
+        "evidenceDigest": "sha256:63b3c1706c151560123dc58a89bdc4b8a39884c641287ac846ecd2594d22e05e",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -89,7 +86,7 @@
           {
             "tokenId": "maker_release_source",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -100,14 +97,12 @@
         "ruleId": "2-1",
         "ruleVersion": "2",
         "categoryId": "research",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:4e86c5536dc8ceba386754c5e553a9942910fed04aa6193fb1cd6da1c823daea",
-        "evidenceDigest": "sha256:ce857a1b519690b939304efc9f37a3e0d9ec51811714efbf226b3bc1418ff161",
+        "caseDigest": "sha256:1968379bef8add910dd11ee8cfe6df76ade4d131ae3a7cf88a6193b1221d1efc",
+        "evidenceDigest": "sha256:63b3c1706c151560123dc58a89bdc4b8a39884c641287ac846ecd2594d22e05e",
         "missing": [],
-        "unresolved": [
-          "original_research_artifact"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "new_ai_research_contribution",
@@ -119,14 +114,11 @@
           },
           {
             "tokenId": "original_research_artifact",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -136,8 +128,8 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:68443d72c83d7a0b6544ee119c495f38a3d84bf07ec9de6a3dab2afbe95f7df4",
-        "evidenceDigest": "sha256:ce857a1b519690b939304efc9f37a3e0d9ec51811714efbf226b3bc1418ff161",
+        "caseDigest": "sha256:221f7d2c731280ec656b16ab6926c90e99740adb255abfb7b4304516e88a90f7",
+        "evidenceDigest": "sha256:63b3c1706c151560123dc58a89bdc4b8a39884c641287ac846ecd2594d22e05e",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -173,8 +165,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:f52f2f696d9b52f48c3acddd2bd6718acaeb5f85520c35ba20dadfbd19b44125",
-        "evidenceDigest": "sha256:ce857a1b519690b939304efc9f37a3e0d9ec51811714efbf226b3bc1418ff161",
+        "caseDigest": "sha256:d862c808cc8cd2bb0b022b0ecd5be114030ce9711bf2c13db4b2ffecdc48eb77",
+        "evidenceDigest": "sha256:63b3c1706c151560123dc58a89bdc4b8a39884c641287ac846ecd2594d22e05e",
         "missing": [],
         "unresolved": [],
         "resolutions": [
