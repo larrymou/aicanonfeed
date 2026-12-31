@@ -1,35 +1,36 @@
 {
-  "runId": "run-1798667668238-tw4zjo",
+  "runId": "run-1798695620671-32143n",
   "evidenceClass": "record",
-  "urlHash": "6df6252a1e14e6ce",
-  "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
-  "sourceName": "AWS Machine Learning Blog",
-  "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
-  "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how",
-  "pubDate": "2026-12-30T19:26:23.000Z",
-  "decidedAt": "2026-12-30T21:54:37.142Z",
+  "urlHash": "41623f2ea231444b",
+  "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+  "sourceName": "Hacker News Front Page",
+  "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+  "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 302 # Comments: 82",
+  "pubDate": "2026-12-31T01:14:32.000Z",
+  "decidedAt": "2026-12-31T05:40:29.371Z",
   "include": false,
-  "error": true,
-  "gateStatus": "unknown",
+  "error": false,
+  "gateStatus": "no_matching_rule",
   "categoryId": null,
   "matchedRuleId": null,
   "passingRuleIds": [],
-  "reason": "Gate unknown: 2-1 unknown (reasons: insufficient_valid_readings).",
-  "evidenceStatus": "needs_verification",
+  "reason": "No active rule passed: 1-1 fail, 2-1 fail, 3-1 fail, 4-1 fail.",
+  "evidenceStatus": "insufficient",
   "evidenceCitations": [
     "title",
-    "summary",
-    "linkHost"
+    "linkHost",
+    "link",
+    "summary"
   ],
   "observedEvidence": {
     "titlePresent": true,
-    "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how",
-    "summaryChars": 280,
+    "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 302 # Comments: 82",
+    "summaryChars": 196,
     "summarySource": "summary",
-    "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
-    "linkHost": "aws.amazon.com",
-    "pubDate": "2026-12-30T19:26:23.000Z",
-    "sourceName": "AWS Machine Learning Blog",
+    "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "linkHost": "www.reddit.com",
+    "pubDate": "2026-12-31T01:14:32.000Z",
+    "sourceName": "Hacker News Front Page",
     "notObserved": [
       "page_content",
       "page_author",
@@ -47,10 +48,6 @@
   "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
   "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
   "samplesPerJudge": 1,
-  "retryAttempts": {
-    "attempt": 1,
-    "maxAttempts": 3
-  },
   "judgment": {
     "engine": "@canon/proof",
     "version": "0.4.0",
@@ -59,8 +56,8 @@
     "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
     "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
     "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
-    "evidenceDigest": "sha256:bd10655e1f3c7b7458f227e535e95da07750ad0bcfee0156f886c69c33bf1a55",
-    "status": "unknown",
+    "evidenceDigest": "sha256:a3c1cba79aadb2ec682b2d214f66adbc819d52aff64e7ecc1107930fca967f31",
+    "status": "no_matching_rule",
     "activeRuleCount": 4,
     "matchedRuleId": null,
     "matchedRuleDigest": null,
@@ -73,8 +70,8 @@
         "categoryId": "releases",
         "status": "fail",
         "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
-        "caseDigest": "sha256:370e1f87a99477fd8d91126d1aa941c83c19e30852d56ace6f4128271f3d3a40",
-        "evidenceDigest": "sha256:bd10655e1f3c7b7458f227e535e95da07750ad0bcfee0156f886c69c33bf1a55",
+        "caseDigest": "sha256:8e403764661f66f7b17bc8350b7c776f0d96883341e59f5bc071ab8abed5a290",
+        "evidenceDigest": "sha256:a3c1cba79aadb2ec682b2d214f66adbc819d52aff64e7ecc1107930fca967f31",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -100,14 +97,12 @@
         "ruleId": "2-1",
         "ruleVersion": "2",
         "categoryId": "research",
-        "status": "unknown",
+        "status": "fail",
         "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
-        "caseDigest": "sha256:aeaf9bac6b4a797adf920ad7c82db990df0adb1a1866830eb6b3547a11f5e36e",
-        "evidenceDigest": "sha256:bd10655e1f3c7b7458f227e535e95da07750ad0bcfee0156f886c69c33bf1a55",
+        "caseDigest": "sha256:9e5b0e6789f7511dd368bb3831e1f81d1d2fa2212b874a7fb11f7aadd522e3f5",
+        "evidenceDigest": "sha256:a3c1cba79aadb2ec682b2d214f66adbc819d52aff64e7ecc1107930fca967f31",
         "missing": [],
-        "unresolved": [
-          "original_research_artifact"
-        ],
+        "unresolved": [],
         "resolutions": [
           {
             "tokenId": "new_ai_research_contribution",
@@ -119,14 +114,11 @@
           },
           {
             "tokenId": "original_research_artifact",
-            "status": "unresolved",
-            "reason": "insufficient_valid_readings",
-            "concreteReadings": 0,
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
             "abstentions": 0,
-            "invalidAttempts": 1,
-            "failures": {
-              "ungrounded_citation": 1
-            }
+            "invalidAttempts": 0
           }
         ]
       },
@@ -136,8 +128,8 @@
         "categoryId": "business",
         "status": "fail",
         "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
-        "caseDigest": "sha256:a5c6852f64f2a76adbc4a5ba934cbb05f4bf28e986eae0d159948d99b42598e7",
-        "evidenceDigest": "sha256:bd10655e1f3c7b7458f227e535e95da07750ad0bcfee0156f886c69c33bf1a55",
+        "caseDigest": "sha256:fb597ade56540e83b91a98b8cd6af0ab75df1ad8ef51f7042ffe6d36596491e5",
+        "evidenceDigest": "sha256:a3c1cba79aadb2ec682b2d214f66adbc819d52aff64e7ecc1107930fca967f31",
         "missing": [],
         "unresolved": [],
         "resolutions": [
@@ -152,7 +144,7 @@
           {
             "tokenId": "first_party_business_source",
             "status": "resolved",
-            "value": true,
+            "value": false,
             "concreteReadings": 1,
             "abstentions": 0,
             "invalidAttempts": 0
@@ -173,8 +165,8 @@
         "categoryId": "policy",
         "status": "fail",
         "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
-        "caseDigest": "sha256:87577d04d3ee47cdf7215b93d2a8e97d9dcb5a167915a12499d4be071e511800",
-        "evidenceDigest": "sha256:bd10655e1f3c7b7458f227e535e95da07750ad0bcfee0156f886c69c33bf1a55",
+        "caseDigest": "sha256:8b095e694149ee9ca38a1f45cc371e8bf7d09399c1c6890dde6676266ef8839b",
+        "evidenceDigest": "sha256:a3c1cba79aadb2ec682b2d214f66adbc819d52aff64e7ecc1107930fca967f31",
         "missing": [],
         "unresolved": [],
         "resolutions": [
