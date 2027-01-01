@@ -1,0 +1,1074 @@
+{
+  "runId": "run-1798840882609-lfrx9j",
+  "evidenceClass": "record",
+  "urlHash": "739a2bee42024203",
+  "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "sourceName": "The Verge AI",
+  "title": "Meet the new tech laws of 2027",
+  "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for fr",
+  "pubDate": "2027-01-01T13:00:00.000Z",
+  "decidedAt": "2027-01-01T22:01:25.977Z",
+  "include": true,
+  "error": false,
+  "gateStatus": "matched",
+  "categoryId": "policy",
+  "matchedRuleId": "4-1",
+  "passingRuleIds": [
+    "4-1"
+  ],
+  "precedence": {
+    "policy": "record-precedence-v1",
+    "order": [
+      "research",
+      "releases",
+      "business",
+      "policy"
+    ],
+    "passingRuleIds": [
+      "4-1"
+    ]
+  },
+  "reason": "Rule 4-1@2 passed the CanonProof Gate.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "summary",
+    "title",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for fr",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "linkHost": "www.theverge.com",
+    "pubDate": "2027-01-01T13:00:00.000Z",
+    "sourceName": "The Verge AI",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "06db1a193872",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 3,
+  "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+  "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+  "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 3,
+    "evidenceClass": "record",
+    "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+    "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+    "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+    "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+    "status": "matched",
+    "activeRuleCount": 4,
+    "matchedRuleId": "4-1",
+    "matchedRuleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+    "matchedRecordDigest": "sha256:6f203442861ec2ec6b70a82dcaa093fea128d4d047f82285e40ea2ab198ef6f4",
+    "passingRuleIds": [
+      "4-1"
+    ],
+    "precedence": {
+      "policy": "record-precedence-v1",
+      "order": [
+        "research",
+        "releases",
+        "business",
+        "policy"
+      ],
+      "passingRuleIds": [
+        "4-1"
+      ]
+    },
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "2",
+        "categoryId": "releases",
+        "status": "fail",
+        "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+        "caseDigest": "sha256:4d78cbecf3b67360acbbad2f2bd62a5a578cb9ba40178f1973cf451c694e0ae3",
+        "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "substantive_ai_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "maker_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "2",
+        "categoryId": "research",
+        "status": "fail",
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "caseDigest": "sha256:e5db14beaffd83d972a917dd1d8a7c7750b85a78f387c3ff2b32669fbd760c59",
+        "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_contribution",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "2",
+        "categoryId": "business",
+        "status": "fail",
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "caseDigest": "sha256:3781432635095fb40079301a68355c51fecb3bce314e899fbe202adb378cb909",
+        "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "first_party_business_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "2",
+        "categoryId": "policy",
+        "status": "pass",
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "caseDigest": "sha256:91b8ac73f754c40567f5a2b37b62c09074cd018e3fbf05e892577ba8c00b1f0a",
+        "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_public_power_action",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_policy_action_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  },
+  "gateRecord": {
+    "format": "canonproof.gate-record",
+    "formatVersion": "1",
+    "plan": {
+      "digest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+      "instruments": {
+        "ai_business_event": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "ai_public_power_action": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "first_party_business_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "maker_release_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "new_ai_research_contribution": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "official_policy_action_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "original_research_artifact": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "substantive_ai_release": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "substantive_approved_news_report": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ]
+      },
+      "schema": {
+        "digest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+        "tokens": {
+          "ai_business_event": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_business_event",
+            "question": "Does the title or summary report a company, capital, or strategic business event in AI: equity or debt financing, IPO/M&A, a named commercial partnership or contract, financial/market results, a material layoff or management change, or significant company litigation? Exclude model/product/tool releases, original research, public-policy actions, product reviews, pure commentary, and unsupported rumors. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "ai_public_power_action": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_public_power_action",
+            "question": "Does the title or summary report that a government, legislature, regulator, court, or intergovernmental body has already taken a concrete AI action: enacted legislation, adopted regulation, an executive order, a binding rule, an enforcement action or sanction, a court ruling, an adopted government strategy, or a concluded intergovernmental agreement? Unadopted proposals, consultations, advocacy, company self-regulation, reports or recommendations without adopted action, opinions, predictions, and general commentary are false. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "approved_news_source": {
+            "id": "approved_news_source",
+            "source": "external",
+            "type": "boolean"
+          },
+          "first_party_business_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "first_party_business_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a first-party announcement by the company, investor, or named counterparty involved in the reported business event? Third-party articles, newsletters, aggregators, social posts, generic homepages, and unrelated pages are false. Abstain only if the URL or its relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "maker_release_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "maker_release_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page the maker's own release artifact for the stated new object or capability: its official release post, model card, release notes, repository/release page, or product documentation? Third-party news, newsletters, aggregators, social posts, mirrors, resellers, generic homepages, and unrelated documentation are false. Abstain only if the title, URL, or their relation to the stated release is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "new_ai_research_contribution": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "new_ai_research_contribution",
+            "question": "Does the title or summary report a new AI research contribution: an original paper, preprint, technical report, or an original benchmark or dataset release? Surveys, reviews, position papers, opinion, tutorials, news summaries of papers, engineering posts without a research result, and model or commercial product announcements are false. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "official_policy_action_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "official_policy_action_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page an official publication of the reported action by the public authority that took it (government, legislature, court, regulator, or intergovernmental body)? Company or think-tank blogs, advocacy pages, social posts, generic homepages, and unrelated pages are false. Abstain only if the URL or its relation to the action is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "original_research_artifact": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "original_research_artifact",
+            "question": "Using the title, summary, URL, and linkHost, does the linked URL lead directly to the original research artifact: a paper/preprint page such as an arXiv abstract or PDF, OpenReview forum, proceedings/publisher article, technical report, or the original benchmark or dataset page? News articles, newsletters, blog summaries, social posts, code-only repositories without the reported artifact, project homepages, and unrelated pages are false. Abstain only if the URL or its relation to the stated result is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "substantive_ai_release": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "substantive_ai_release",
+            "question": "Does the title or summary announce a substantive new AI object or capability: a named AI model, model version, or major new model capability, or a new AI product, SDK, framework, library, CLI, runtime, or developer tool that materially adds a new object or ability? Exclude rumors, teasers, routine patches or maintenance, pure UI, pricing, packaging or rename changes, pure marketing, research papers or benchmarks without a released object, and third-party descriptions. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "substantive_approved_news_report": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "substantive_approved_news_report",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a substantive news report of the stated event by a news organization — original reporting that conveys the concrete event and its key facts, rather than an opinion column, newsletter, aggregator snippet, social post, press-release reprint, promotional page, or unrelated article? A host being on an approved list is checked separately; judge whether this page is actually a substantive report. Abstain only if the title, summary, URL, or their relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          }
+        }
+      },
+      "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930"
+    },
+    "result": {
+      "case": {
+        "evidence": {
+          "digest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+          "parts": [
+            {
+              "content": "Meet the new tech laws of 2027",
+              "digest": "sha256:cb6ca21ac68cb06688d3b45fdcc3cf1a99be0ab6146aed6fe310e42e2385f1f4",
+              "id": "title",
+              "kind": "title"
+            },
+            {
+              "content": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for fr",
+              "digest": "sha256:b738114f8e622eab46684022fb53bc6841f49e57add2794a596f1f51dadbbcef",
+              "id": "summary",
+              "kind": "summary"
+            },
+            {
+              "content": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+              "digest": "sha256:d0d94aaf3bee4dbb2914de3230ec4fa43430ea91d5663c07e8bfda0b18bceac5",
+              "id": "link",
+              "kind": "link"
+            },
+            {
+              "content": "www.theverge.com",
+              "digest": "sha256:d7ea565708a228072d0a5d056846a8174ba192968649e58d35fdab8ed558a67c",
+              "id": "linkHost",
+              "kind": "linkHost"
+            },
+            {
+              "content": "2027-01-01T13:00:00.000Z",
+              "digest": "sha256:efacd0d62276c49d3f3371159411cdf7b4628ddc2798f86dbe465667713b6654",
+              "id": "pubDate",
+              "kind": "pubDate"
+            },
+            {
+              "content": "The Verge AI",
+              "digest": "sha256:366419ff78e048b2cc65f4b4ab2966713470f4dc6e1f4adfeb5a5a230e58ee8c",
+              "id": "sourceName",
+              "kind": "sourceName"
+            }
+          ]
+        },
+        "facts": {
+          "ai_public_power_action": {
+            "provenance": "sha256:b2a93bb711222e18cd6df7341a79f78da59bf0ed82a9cab444f8a44ddce34aab",
+            "status": "derived",
+            "value": true
+          },
+          "approved_news_source": {
+            "status": "observed",
+            "value": true
+          },
+          "official_policy_action_source": {
+            "provenance": "sha256:68b4c277c9e8f67926fad1628403251c204da4775ed6fab5aedcdf8d11d6bb03",
+            "status": "derived",
+            "value": false
+          },
+          "substantive_approved_news_report": {
+            "provenance": "sha256:08dd9d06988a48b016e65a444874978705761f06565d386e8e4636c15cde9cc9",
+            "status": "derived",
+            "value": true
+          }
+        },
+        "id": "739a2bee42024203"
+      },
+      "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+      "resolutions": [
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "summary",
+                  "quote": "AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids"
+                }
+              ],
+              "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:640d3f1af20dce8e103300fa8562b1f88640372bb9c7760f6681d7abc0b23934",
+              "rawOutput": "{\"value\":true,\"evidence\":[{\"partId\":\"summary\",\"quote\":\"AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids\"}]}",
+              "requestDigest": "sha256:0b6f1defa3a20a17475d0bc0964ff6228251be61a8c86592263938002ce99e87",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "ai_public_power_action",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "ai_public_power_action",
+          "value": true
+        },
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "title",
+                  "quote": "Meet the new tech laws of 2027"
+                },
+                {
+                  "partId": "linkHost",
+                  "quote": "www.theverge.com"
+                }
+              ],
+              "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:92861e75adb5aa4677904005f93e28c0d791c5df897c5e06c3ece8edba16751d",
+              "rawOutput": "{\"value\":false,\"evidence\":[{\"partId\":\"title\",\"quote\":\"Meet the new tech laws of 2027\"},{\"partId\":\"linkHost\",\"quote\":\"www.theverge.com\"}]}",
+              "requestDigest": "sha256:68ded0c10fac15f249de0b0219dc9e1f94791f9270b0b5a09a0fff74ecf119f9",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "official_policy_action_source",
+              "valid": true,
+              "value": false
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": false
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": false
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "official_policy_action_source",
+          "value": false
+        },
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "title",
+                  "quote": "Meet the new tech laws of 2027"
+                },
+                {
+                  "partId": "summary",
+                  "quote": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more."
+                },
+                {
+                  "partId": "linkHost",
+                  "quote": "www.theverge.com"
+                }
+              ],
+              "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:548ed5624b1824ed8901a16173cab81993c121b646bca5246f535767d0a9fad3",
+              "rawOutput": "{\"value\":true,\"evidence\":[{\"partId\":\"title\",\"quote\":\"Meet the new tech laws of 2027\"},{\"partId\":\"summary\",\"quote\":\"As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.\"},{\"partId\":\"linkHost\",\"quote\":\"www.theverge.com\"}]}",
+              "requestDigest": "sha256:1808fc091185ff08a4020c2ae49ef951edf0c64e816fc67cf94e61d7e7236f29",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "substantive_approved_news_report",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "substantive_approved_news_report",
+          "value": true
+        }
+      ],
+      "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+      "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+      "verdict": {
+        "caseDigest": "sha256:91b8ac73f754c40567f5a2b37b62c09074cd018e3fbf05e892577ba8c00b1f0a",
+        "checks": [
+          {
+            "cond": "ai_public_power_action|eq|true",
+            "result": true,
+            "via": "ai_public_power_action"
+          },
+          {
+            "cond": "official_policy_action_source|eq|true",
+            "result": false,
+            "via": "official_policy_action_source"
+          },
+          {
+            "cond": "substantive_approved_news_report|eq|true",
+            "result": true,
+            "via": "substantive_approved_news_report"
+          },
+          {
+            "cond": "approved_news_source|eq|true",
+            "result": true,
+            "via": "approved_news_source"
+          }
+        ],
+        "evidenceDigest": "sha256:ec2e906efe2c46d0716a390bbb09f6e63087d136b651440b977bcc187796ffc8",
+        "missing": [],
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "ruleId": "4-1",
+        "ruleVersion": "2",
+        "status": "pass",
+        "unresolved": []
+      }
+    },
+    "rule": {
+      "all": [
+        {
+          "fact": "ai_public_power_action",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "any": [
+        [
+          {
+            "fact": "official_policy_action_source",
+            "op": "eq",
+            "value": true
+          }
+        ],
+        [
+          {
+            "fact": "substantive_approved_news_report",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "fact": "approved_news_source",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      ],
+      "id": "4-1",
+      "intent": "# Policy Include a record only when a government, court, regulator, or intergovernmental body has already taken the stated AI action and the link is either the authority's official publication or a substantive report by an approved news organization. Unadopted proposals, consultations, advocacy, corporate self-regulation, reports without action, and predictions are excluded. The readings and approved-media host check supply the operative definitions.",
+      "none": [],
+      "optional": [
+        "official_policy_action_source",
+        "substantive_approved_news_report",
+        "approved_news_source"
+      ],
+      "requires": [
+        "ai_public_power_action"
+      ],
+      "version": "2"
+    },
+    "digest": "sha256:6f203442861ec2ec6b70a82dcaa093fea128d4d047f82285e40ea2ab198ef6f4"
+  }
+}
