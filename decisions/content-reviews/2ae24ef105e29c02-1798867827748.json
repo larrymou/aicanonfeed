@@ -1,0 +1,967 @@
+{
+  "runId": "run-1798867772522-fpz8v8",
+  "evidenceClass": "record",
+  "urlHash": "2ae24ef105e29c02",
+  "url": "https://arxiv.org/abs/2612.49295",
+  "sourceName": "arXiv cs.AI",
+  "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+  "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source pat",
+  "pubDate": "2027-01-02T05:00:00.000Z",
+  "decidedAt": "2027-01-02T05:29:34.880Z",
+  "include": true,
+  "error": false,
+  "gateStatus": "matched",
+  "categoryId": "research",
+  "matchedRuleId": "2-1",
+  "passingRuleIds": [
+    "2-1"
+  ],
+  "precedence": {
+    "policy": "record-precedence-v1",
+    "order": [
+      "research",
+      "releases",
+      "business",
+      "policy"
+    ],
+    "passingRuleIds": [
+      "2-1"
+    ]
+  },
+  "reason": "Rule 2-1@2 passed the CanonProof Gate.",
+  "evidenceStatus": "sufficient",
+  "evidenceCitations": [
+    "summary",
+    "title",
+    "link",
+    "linkHost"
+  ],
+  "observedEvidence": {
+    "titlePresent": true,
+    "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source pat",
+    "summaryChars": 280,
+    "summarySource": "summary",
+    "link": "https://arxiv.org/abs/2612.49295",
+    "linkHost": "arxiv.org",
+    "pubDate": "2027-01-02T05:00:00.000Z",
+    "sourceName": "arXiv cs.AI",
+    "notObserved": [
+      "page_content",
+      "page_author",
+      "page_version_label",
+      "official_domain"
+    ]
+  },
+  "ruleFingerprint": "06db1a193872",
+  "model": "deepseek-flash",
+  "modelVersion": "deepseek-flash",
+  "judgmentEngine": "@canon/proof",
+  "judgmentEngineVersion": "0.4.0",
+  "judgmentRulebookVersion": 3,
+  "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+  "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+  "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+  "samplesPerJudge": 1,
+  "judgment": {
+    "engine": "@canon/proof",
+    "version": "0.4.0",
+    "rulebookVersion": 3,
+    "evidenceClass": "record",
+    "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+    "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+    "rulebookDigest": "sha256:358dbb8967294844d948434e5fd651eef406f112ff99a7a26f388515c8922e4e",
+    "evidenceDigest": "sha256:86817afaf1c8c65dce7561182dcf8cd50288b98f0a127a0bcfb1e8b22f7beb3a",
+    "status": "matched",
+    "activeRuleCount": 4,
+    "matchedRuleId": "2-1",
+    "matchedRuleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+    "matchedRecordDigest": "sha256:fcebbcec93c987e7e674bf92d88913af92f238c7391ad24b55d5df2046d66564",
+    "passingRuleIds": [
+      "2-1"
+    ],
+    "precedence": {
+      "policy": "record-precedence-v1",
+      "order": [
+        "research",
+        "releases",
+        "business",
+        "policy"
+      ],
+      "passingRuleIds": [
+        "2-1"
+      ]
+    },
+    "verdicts": [
+      {
+        "ruleId": "1-1",
+        "ruleVersion": "2",
+        "categoryId": "releases",
+        "status": "fail",
+        "ruleDigest": "sha256:e6bf2bb30bcdad0ac7aad0572e43031afb9f5c12705f8c3b3f7a34476cc8a491",
+        "caseDigest": "sha256:488fe78a4bfb611e6caefb06b1529bdb03d70000bbbe366ed1fe61d5bd9f83a3",
+        "evidenceDigest": "sha256:86817afaf1c8c65dce7561182dcf8cd50288b98f0a127a0bcfb1e8b22f7beb3a",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "substantive_ai_release",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "maker_release_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "2-1",
+        "ruleVersion": "2",
+        "categoryId": "research",
+        "status": "pass",
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "caseDigest": "sha256:9422061cdd9ce5c25f518bc734cfe828782829165c144d911376d81c6aaadb46",
+        "evidenceDigest": "sha256:86817afaf1c8c65dce7561182dcf8cd50288b98f0a127a0bcfb1e8b22f7beb3a",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "new_ai_research_contribution",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "original_research_artifact",
+            "status": "resolved",
+            "value": true,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "3-1",
+        "ruleVersion": "2",
+        "categoryId": "business",
+        "status": "fail",
+        "ruleDigest": "sha256:312d0f4f97266b39dfd2bf5ea49f2dbb33c426b3dd32819273e5cfee2f077cfe",
+        "caseDigest": "sha256:71ba549f5968f1b8aabcecc6748a205f9d2cf934e1e76792403c62cbdc1918d7",
+        "evidenceDigest": "sha256:86817afaf1c8c65dce7561182dcf8cd50288b98f0a127a0bcfb1e8b22f7beb3a",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_business_event",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "first_party_business_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      },
+      {
+        "ruleId": "4-1",
+        "ruleVersion": "2",
+        "categoryId": "policy",
+        "status": "fail",
+        "ruleDigest": "sha256:4e7c0465b7745a04471161e5665d9124bdaf1fdbdad2054f766e8c66de6e1a74",
+        "caseDigest": "sha256:755748e6ba6bd32247c011a1befd49a1ace6ded0f1a3e3801f461eb347e4877d",
+        "evidenceDigest": "sha256:86817afaf1c8c65dce7561182dcf8cd50288b98f0a127a0bcfb1e8b22f7beb3a",
+        "missing": [],
+        "unresolved": [],
+        "resolutions": [
+          {
+            "tokenId": "ai_public_power_action",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "official_policy_action_source",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          },
+          {
+            "tokenId": "substantive_approved_news_report",
+            "status": "resolved",
+            "value": false,
+            "concreteReadings": 1,
+            "abstentions": 0,
+            "invalidAttempts": 0
+          }
+        ]
+      }
+    ]
+  },
+  "gateRecord": {
+    "format": "canonproof.gate-record",
+    "formatVersion": "1",
+    "plan": {
+      "digest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+      "instruments": {
+        "ai_business_event": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "ai_public_power_action": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "first_party_business_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "maker_release_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "new_ai_research_contribution": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "official_policy_action_source": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "original_research_artifact": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "substantive_ai_release": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ],
+        "substantive_approved_news_report": [
+          {
+            "id": "aicanonfeed-content-judge",
+            "kind": "model",
+            "model": "deepseek-flash",
+            "modelVersion": "deepseek-flash",
+            "outputSchema": {
+              "digest": "sha256:cb79031241d31ed19833909491c278872e5ff0149ee43b55afc6fcb4fb1630b4",
+              "id": "canonproof.gate-token-output",
+              "version": "1"
+            },
+            "params": {
+              "seed": 17,
+              "temperature": 0
+            },
+            "parser": {
+              "digest": "sha256:f3a34a91fa9de5f07b121bff38f9b33d1b6dd3144eb9d5ad8f39d51a3fecd2c9",
+              "id": "canonproof.structured-parser",
+              "version": "1"
+            },
+            "promptDigest": "sha256:f07b4dc13d2e8c91870ec0eccee37b877874d29b2674d4b1278137bfaf6861b3",
+            "promptId": "canonproof.gate-token",
+            "version": "3"
+          }
+        ]
+      },
+      "schema": {
+        "digest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+        "tokens": {
+          "ai_business_event": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_business_event",
+            "question": "Does the title or summary report a company, capital, or strategic business event in AI: equity or debt financing, IPO/M&A, a named commercial partnership or contract, financial/market results, a material layoff or management change, or significant company litigation? Exclude model/product/tool releases, original research, public-policy actions, product reviews, pure commentary, and unsupported rumors. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "ai_public_power_action": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "ai_public_power_action",
+            "question": "Does the title or summary report that a government, legislature, regulator, court, or intergovernmental body has already taken a concrete AI action: enacted legislation, adopted regulation, an executive order, a binding rule, an enforcement action or sanction, a court ruling, an adopted government strategy, or a concluded intergovernmental agreement? Unadopted proposals, consultations, advocacy, company self-regulation, reports or recommendations without adopted action, opinions, predictions, and general commentary are false. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "approved_news_source": {
+            "id": "approved_news_source",
+            "source": "external",
+            "type": "boolean"
+          },
+          "first_party_business_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "first_party_business_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a first-party announcement by the company, investor, or named counterparty involved in the reported business event? Third-party articles, newsletters, aggregators, social posts, generic homepages, and unrelated pages are false. Abstain only if the URL or its relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "maker_release_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "maker_release_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page the maker's own release artifact for the stated new object or capability: its official release post, model card, release notes, repository/release page, or product documentation? Third-party news, newsletters, aggregators, social posts, mirrors, resellers, generic homepages, and unrelated documentation are false. Abstain only if the title, URL, or their relation to the stated release is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "new_ai_research_contribution": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "new_ai_research_contribution",
+            "question": "Does the title or summary report a new AI research contribution: an original paper, preprint, technical report, or an original benchmark or dataset release? Surveys, reviews, position papers, opinion, tutorials, news summaries of papers, engineering posts without a research result, and model or commercial product announcements are false. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "official_policy_action_source": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "official_policy_action_source",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page an official publication of the reported action by the public authority that took it (government, legislature, court, regulator, or intergovernmental body)? Company or think-tank blogs, advocacy pages, social posts, generic homepages, and unrelated pages are false. Abstain only if the URL or its relation to the action is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "original_research_artifact": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "original_research_artifact",
+            "question": "Using the title, summary, URL, and linkHost, does the linked URL lead directly to the original research artifact: a paper/preprint page such as an arXiv abstract or PDF, OpenReview forum, proceedings/publisher article, technical report, or the original benchmark or dataset page? News articles, newsletters, blog summaries, social posts, code-only repositories without the reported artifact, project homepages, and unrelated pages are false. Abstain only if the URL or its relation to the stated result is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "substantive_ai_release": {
+            "evidence": [
+              "title",
+              "summary"
+            ],
+            "id": "substantive_ai_release",
+            "question": "Does the title or summary announce a substantive new AI object or capability: a named AI model, model version, or major new model capability, or a new AI product, SDK, framework, library, CLI, runtime, or developer tool that materially adds a new object or ability? Exclude rumors, teasers, routine patches or maintenance, pure UI, pricing, packaging or rename changes, pure marketing, research papers or benchmarks without a released object, and third-party descriptions. Abstain only if the title or summary is missing or unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          },
+          "substantive_approved_news_report": {
+            "evidence": [
+              "title",
+              "summary",
+              "link",
+              "linkHost"
+            ],
+            "id": "substantive_approved_news_report",
+            "question": "Using the title, summary, URL, and linkHost, is the linked page a substantive news report of the stated event by a news organization — original reporting that conveys the concrete event and its key facts, rather than an opinion column, newsletter, aggregator snippet, social post, press-release reprint, promotional page, or unrelated article? A host being on an approved list is checked separately; judge whether this page is actually a substantive report. Abstain only if the title, summary, URL, or their relation to the event is unreadable.",
+            "resolution": {
+              "agreement": [
+                {
+                  "op": "gte",
+                  "stat": "agreement",
+                  "value": 1
+                }
+              ],
+              "id": "content-unanimous",
+              "minValid": 1,
+              "samplesPerJudge": 1,
+              "version": "1"
+            },
+            "source": "llm",
+            "type": "boolean"
+          }
+        }
+      },
+      "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930"
+    },
+    "result": {
+      "case": {
+        "evidence": {
+          "digest": "sha256:86817afaf1c8c65dce7561182dcf8cd50288b98f0a127a0bcfb1e8b22f7beb3a",
+          "parts": [
+            {
+              "content": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+              "digest": "sha256:ae6e5cf5d4315fb07f6de9a3d41ead67620ee4d90b5c3e9790a4f254c99e3f1a",
+              "id": "title",
+              "kind": "title"
+            },
+            {
+              "content": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source pat",
+              "digest": "sha256:448d4991f8eb049c2891c4b24385bb566a5086b79517ecab9246f09db0fb665b",
+              "id": "summary",
+              "kind": "summary"
+            },
+            {
+              "content": "https://arxiv.org/abs/2612.49295",
+              "digest": "sha256:7ac0397bd3fc20ece157ec81b51fb033a21c76c00b145ee8d7203de271b095c2",
+              "id": "link",
+              "kind": "link"
+            },
+            {
+              "content": "arxiv.org",
+              "digest": "sha256:4c0073333b5fcb8c89a3ad81b337bf376a93c5aaf9cb7d2dbeff41189d01b165",
+              "id": "linkHost",
+              "kind": "linkHost"
+            },
+            {
+              "content": "2027-01-02T05:00:00.000Z",
+              "digest": "sha256:b95db60ed47bdf85503c24678b4e2c8e7f22c1727cda43e5c9aa034a8af92fb7",
+              "id": "pubDate",
+              "kind": "pubDate"
+            },
+            {
+              "content": "arXiv cs.AI",
+              "digest": "sha256:ee0627e07dc033d3165d235cd42faa3d94fbfc0a81e868ceb03301c323cb18ad",
+              "id": "sourceName",
+              "kind": "sourceName"
+            }
+          ]
+        },
+        "facts": {
+          "approved_news_source": {
+            "status": "observed",
+            "value": false
+          },
+          "new_ai_research_contribution": {
+            "provenance": "sha256:e48351afc31e8dce5d0291161ee93ca553038164caee8aaa6da272a013b0c8d5",
+            "status": "derived",
+            "value": true
+          },
+          "original_research_artifact": {
+            "provenance": "sha256:9e78506cec7ec10fc93dc135300a67cc98d1b5fa22f107e345bde803399814dd",
+            "status": "derived",
+            "value": true
+          }
+        },
+        "id": "2ae24ef105e29c02"
+      },
+      "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+      "resolutions": [
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "summary",
+                  "quote": "We used this ambiguity to test how language model agents gather evidence before reaching a conclusion."
+                },
+                {
+                  "partId": "title",
+                  "quote": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns"
+                }
+              ],
+              "evidenceDigest": "sha256:86817afaf1c8c65dce7561182dcf8cd50288b98f0a127a0bcfb1e8b22f7beb3a",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:9c89b4d4a7a6cbe26a43bf20f462f009eb87866fab55aa4f57ee155b5663bb51",
+              "rawOutput": "{\"value\": true, \"evidence\": [{\"partId\": \"summary\", \"quote\": \"We used this ambiguity to test how language model agents gather evidence before reaching a conclusion.\"}, {\"partId\": \"title\", \"quote\": \"Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns\"}]}",
+              "requestDigest": "sha256:ff538bb92ab00280abdb0fb37fb01b2d718fb6c7d6fe5609072f40b63ae5f785",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "new_ai_research_contribution",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:86817afaf1c8c65dce7561182dcf8cd50288b98f0a127a0bcfb1e8b22f7beb3a",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "new_ai_research_contribution",
+          "value": true
+        },
+        {
+          "attempts": [
+            {
+              "actualModelVersion": "deepseek-flash",
+              "evidence": [
+                {
+                  "partId": "link",
+                  "quote": "https://arxiv.org/abs/2612.49295"
+                },
+                {
+                  "partId": "linkHost",
+                  "quote": "arxiv.org"
+                },
+                {
+                  "partId": "summary",
+                  "quote": "arXiv:2612.49295v1 Announce Type: new Abstract:"
+                }
+              ],
+              "evidenceDigest": "sha256:86817afaf1c8c65dce7561182dcf8cd50288b98f0a127a0bcfb1e8b22f7beb3a",
+              "judgeProfileId": "aicanonfeed-content-judge",
+              "judgeProfileVersion": "3",
+              "rawDigest": "sha256:d5087a0fc8f05c9d447343cbb8d565488de0ced151d01638cb636758f8ac026c",
+              "rawOutput": "{\"value\": true, \"evidence\": [{\"partId\": \"link\", \"quote\": \"https://arxiv.org/abs/2612.49295\"}, {\"partId\": \"linkHost\", \"quote\": \"arxiv.org\"}, {\"partId\": \"summary\", \"quote\": \"arXiv:2612.49295v1 Announce Type: new Abstract:\"}]}",
+              "requestDigest": "sha256:3d2a135d506b90de4ff50ba4c47624d31244f694fba8d7e182891d1b0c8849aa",
+              "sampleIndex": 0,
+              "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+              "seed": 4277729689,
+              "targetKind": "gate_token",
+              "tokenId": "original_research_artifact",
+              "valid": true,
+              "value": true
+            }
+          ],
+          "checks": [
+            {
+              "cond": "agreement|gte|1",
+              "expected": 1,
+              "group": "resolution",
+              "observed": 1,
+              "op": "gte",
+              "result": true,
+              "stat": "agreement"
+            }
+          ],
+          "evidenceDigest": "sha256:86817afaf1c8c65dce7561182dcf8cd50288b98f0a127a0bcfb1e8b22f7beb3a",
+          "planDigest": "sha256:0687e1c2944934f276d9b64961e121f21bb6625b2ff71f12e4786c216b5e0b00",
+          "policyId": "content-unanimous",
+          "policyVersion": "1",
+          "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+          "status": "resolved",
+          "summary": {
+            "abstentions": 0,
+            "byProfile": {
+              "aicanonfeed-content-judge": {
+                "abstentions": 0,
+                "concreteReadings": 1,
+                "distribution": [
+                  {
+                    "count": 1,
+                    "value": true
+                  }
+                ],
+                "invalidAttempts": 0,
+                "profileId": "aicanonfeed-content-judge",
+                "profileVersion": "3"
+              }
+            },
+            "concreteReadings": 1,
+            "distribution": [
+              {
+                "count": 1,
+                "value": true
+              }
+            ],
+            "invalidAttempts": 0,
+            "statistics": {
+              "agreement": 1
+            },
+            "validReadings": 1
+          },
+          "tokenId": "original_research_artifact",
+          "value": true
+        }
+      ],
+      "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+      "schemaDigest": "sha256:9746893e27b3297f438635a157decf7081de532e63b5c03427d85f4000e62930",
+      "verdict": {
+        "caseDigest": "sha256:9422061cdd9ce5c25f518bc734cfe828782829165c144d911376d81c6aaadb46",
+        "checks": [
+          {
+            "cond": "new_ai_research_contribution|eq|true",
+            "result": true,
+            "via": "new_ai_research_contribution"
+          },
+          {
+            "cond": "original_research_artifact|eq|true",
+            "result": true,
+            "via": "original_research_artifact"
+          }
+        ],
+        "evidenceDigest": "sha256:86817afaf1c8c65dce7561182dcf8cd50288b98f0a127a0bcfb1e8b22f7beb3a",
+        "missing": [],
+        "ruleDigest": "sha256:9d4869f9080191a0b58cc445d40bc0df2efb5f1b95048577e037e152a5db965d",
+        "ruleId": "2-1",
+        "ruleVersion": "2",
+        "status": "pass",
+        "unresolved": []
+      }
+    },
+    "rule": {
+      "all": [
+        {
+          "fact": "new_ai_research_contribution",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "original_research_artifact",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "any": [],
+      "id": "2-1",
+      "intent": "# Research Include a record only when it reports a new AI research contribution or an original benchmark/dataset and links directly to the research artifact. Surveys, reviews, opinions, tutorials, press coverage, and code-only repositories are excluded. The readings below supply the operative definitions.",
+      "none": [],
+      "optional": [],
+      "requires": [
+        "new_ai_research_contribution",
+        "original_research_artifact"
+      ],
+      "version": "2"
+    },
+    "digest": "sha256:fcebbcec93c987e7e674bf92d88913af92f238c7391ad24b55d5df2046d66564"
+  }
+}
